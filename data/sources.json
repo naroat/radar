@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-11-28T19:32:25+08:00",
+ "updated_at": "2026-11-29T15:33:54+08:00",
  "window_days": 30,
- "since": "2026-10-30",
+ "since": "2026-10-31",
  "switches": {
   "github": true,
   "producthunt": true,
@@ -29,7 +29,7 @@
  "totals": {
   "sources": 22,
   "enabled": 22,
-  "collected": 2878,
+  "collected": 2890,
   "error_sources": 3
  },
  "sources": [
@@ -38,8 +38,8 @@
    "name": "GitHub",
    "category": "热门产品",
    "enabled": true,
-   "collected": 145,
-   "days_active": 26,
+   "collected": 142,
+   "days_active": 25,
    "last_date": "2026-11-28",
    "last_count": 7,
    "recent": [
@@ -142,10 +142,6 @@
     {
      "date": "2026-10-31",
      "count": 23
-    },
-    {
-     "date": "2026-10-30",
-     "count": 3
     }
    ],
    "last_error": "抓取失败 https://github.com/trending?since=daily (HTTP 504 (len=92))",
@@ -220,9 +216,13 @@
    "enabled": true,
    "collected": 47,
    "days_active": 25,
-   "last_date": "2026-11-28",
+   "last_date": "2026-11-29",
    "last_count": 2,
    "recent": [
+    {
+     "date": "2026-11-29",
+     "count": 2
+    },
     {
      "date": "2026-11-28",
      "count": 2
@@ -318,10 +318,6 @@
     {
      "date": "2026-10-31",
      "count": 2
-    },
-    {
-     "date": "2026-10-30",
-     "count": 2
     }
    ],
    "last_error": null,
@@ -334,11 +330,15 @@
    "name": "Hacker News",
    "category": "热门产品",
    "enabled": true,
-   "collected": 289,
+   "collected": 290,
    "days_active": 30,
-   "last_date": "2026-11-28",
+   "last_date": "2026-11-29",
    "last_count": 10,
    "recent": [
+    {
+     "date": "2026-11-29",
+     "count": 10
+    },
     {
      "date": "2026-11-28",
      "count": 10
@@ -454,10 +454,6 @@
     {
      "date": "2026-10-31",
      "count": 9
-    },
-    {
-     "date": "2026-10-30",
-     "count": 9
     }
    ],
    "last_error": null,
@@ -502,8 +498,8 @@
    "name": "Firefox 插件",
    "category": "热门产品",
    "enabled": true,
-   "collected": 59,
-   "days_active": 21,
+   "collected": 56,
+   "days_active": 20,
    "last_date": "2026-11-28",
    "last_count": 3,
    "recent": [
@@ -586,10 +582,6 @@
     {
      "date": "2026-11-03",
      "count": 2
-    },
-    {
-     "date": "2026-10-30",
-     "count": 3
     }
    ],
    "last_error": null,
@@ -608,8 +600,8 @@
    "last_count": 0,
    "recent": [],
    "last_error": "抓取失败 https://greasyfork.org/en/scripts?sort=hot (HTTP 403 (len=5807))",
-   "last_error_date": "2026-11-28",
-   "error_count": 40,
+   "last_error_date": "2026-11-29",
+   "error_count": 41,
    "carried": 0
   },
   {
@@ -617,11 +609,15 @@
    "name": "App Store",
    "category": "热门产品",
    "enabled": true,
-   "collected": 78,
+   "collected": 77,
    "days_active": 22,
-   "last_date": "2026-11-28",
-   "last_count": 4,
+   "last_date": "2026-11-29",
+   "last_count": 1,
    "recent": [
+    {
+     "date": "2026-11-29",
+     "count": 1
+    },
     {
      "date": "2026-11-28",
      "count": 4
@@ -705,10 +701,6 @@
     {
      "date": "2026-10-31",
      "count": 2
-    },
-    {
-     "date": "2026-10-30",
-     "count": 2
     }
    ],
    "last_error": null,
@@ -721,8 +713,8 @@
    "name": "少数派",
    "category": "热门产品",
    "enabled": true,
-   "collected": 103,
-   "days_active": 30,
+   "collected": 97,
+   "days_active": 29,
    "last_date": "2026-11-28",
    "last_count": 2,
    "recent": [
@@ -841,10 +833,6 @@
     {
      "date": "2026-10-31",
      "count": 3
-    },
-    {
-     "date": "2026-10-30",
-     "count": 6
     }
    ],
    "last_error": null,
@@ -857,11 +845,15 @@
    "name": "今日头条",
    "category": "热门话题",
    "enabled": true,
-   "collected": 296,
+   "collected": 295,
    "days_active": 30,
-   "last_date": "2026-11-28",
-   "last_count": 10,
+   "last_date": "2026-11-29",
+   "last_count": 9,
    "recent": [
+    {
+     "date": "2026-11-29",
+     "count": 9
+    },
     {
      "date": "2026-11-28",
      "count": 10
@@ -977,10 +969,6 @@
     {
      "date": "2026-10-31",
      "count": 10
-    },
-    {
-     "date": "2026-10-30",
-     "count": 10
     }
    ],
    "last_error": null,
@@ -1017,11 +1005,15 @@
    "name": "哔哩哔哩",
    "category": "热门话题",
    "enabled": true,
-   "collected": 291,
+   "collected": 290,
    "days_active": 30,
-   "last_date": "2026-11-28",
-   "last_count": 10,
+   "last_date": "2026-11-29",
+   "last_count": 9,
    "recent": [
+    {
+     "date": "2026-11-29",
+     "count": 9
+    },
     {
      "date": "2026-11-28",
      "count": 10
@@ -1137,10 +1129,6 @@
     {
      "date": "2026-10-31",
      "count": 10
-    },
-    {
-     "date": "2026-10-30",
-     "count": 10
     }
    ],
    "last_error": null,
@@ -1153,11 +1141,15 @@
    "name": "掘金",
    "category": "热门话题",
    "enabled": true,
-   "collected": 179,
+   "collected": 180,
    "days_active": 30,
-   "last_date": "2026-11-28",
-   "last_count": 3,
+   "last_date": "2026-11-29",
+   "last_count": 7,
    "recent": [
+    {
+     "date": "2026-11-29",
+     "count": 7
+    },
     {
      "date": "2026-11-28",
      "count": 3
@@ -1273,10 +1265,6 @@
     {
      "date": "2026-10-31",
      "count": 7
-    },
-    {
-     "date": "2026-10-30",
-     "count": 6
     }
    ],
    "last_error": null,
@@ -1289,11 +1277,15 @@
    "name": "Lobsters",
    "category": "热门话题",
    "enabled": true,
-   "collected": 255,
+   "collected": 254,
    "days_active": 30,
-   "last_date": "2026-11-28",
-   "last_count": 8,
+   "last_date": "2026-11-29",
+   "last_count": 9,
    "recent": [
+    {
+     "date": "2026-11-29",
+     "count": 9
+    },
     {
      "date": "2026-11-28",
      "count": 8
@@ -1409,10 +1401,6 @@
     {
      "date": "2026-10-31",
      "count": 8
-    },
-    {
-     "date": "2026-10-30",
-     "count": 10
     }
    ],
    "last_error": null,
@@ -1427,9 +1415,13 @@
    "enabled": true,
    "collected": 263,
    "days_active": 30,
-   "last_date": "2026-11-28",
-   "last_count": 8,
+   "last_date": "2026-11-29",
+   "last_count": 9,
    "recent": [
+    {
+     "date": "2026-11-29",
+     "count": 9
+    },
     {
      "date": "2026-11-28",
      "count": 8
@@ -1545,10 +1537,6 @@
     {
      "date": "2026-10-31",
      "count": 10
-    },
-    {
-     "date": "2026-10-30",
-     "count": 9
     }
    ],
    "last_error": null,
@@ -1561,8 +1549,8 @@
    "name": "V2EX",
    "category": "项目需求",
    "enabled": true,
-   "collected": 19,
-   "days_active": 11,
+   "collected": 17,
+   "days_active": 10,
    "last_date": "2026-11-28",
    "last_count": 1,
    "recent": [
@@ -1605,10 +1593,6 @@
     {
      "date": "2026-10-31",
      "count": 1
-    },
-    {
-     "date": "2026-10-30",
-     "count": 2
     }
    ],
    "last_error": null,
@@ -1623,9 +1607,13 @@
    "enabled": true,
    "collected": 300,
    "days_active": 30,
-   "last_date": "2026-11-28",
+   "last_date": "2026-11-29",
    "last_count": 10,
    "recent": [
+    {
+     "date": "2026-11-29",
+     "count": 10
+    },
     {
      "date": "2026-11-28",
      "count": 10
@@ -1741,10 +1729,6 @@
     {
      "date": "2026-10-31",
      "count": 10
-    },
-    {
-     "date": "2026-10-30",
-     "count": 10
     }
    ],
    "last_error": null,
@@ -1757,11 +1741,15 @@
    "name": "w2solo",
    "category": "热门话题",
    "enabled": true,
-   "collected": 44,
+   "collected": 46,
    "days_active": 24,
-   "last_date": "2026-11-28",
-   "last_count": 2,
+   "last_date": "2026-11-29",
+   "last_count": 3,
    "recent": [
+    {
+     "date": "2026-11-29",
+     "count": 3
+    },
     {
      "date": "2026-11-28",
      "count": 2
@@ -1853,10 +1841,6 @@
     {
      "date": "2026-10-31",
      "count": 1
-    },
-    {
-     "date": "2026-10-30",
-     "count": 1
     }
    ],
    "last_error": null,
@@ -1869,11 +1853,15 @@
    "name": "36氪",
    "category": "热门话题",
    "enabled": true,
-   "collected": 110,
-   "days_active": 11,
-   "last_date": "2026-11-28",
+   "collected": 120,
+   "days_active": 12,
+   "last_date": "2026-11-29",
    "last_count": 10,
    "recent": [
+    {
+     "date": "2026-11-29",
+     "count": 10
+    },
     {
      "date": "2026-11-28",
      "count": 10
@@ -1929,11 +1917,15 @@
    "name": "虎嗅",
    "category": "热门话题",
    "enabled": true,
-   "collected": 110,
-   "days_active": 11,
-   "last_date": "2026-11-28",
+   "collected": 120,
+   "days_active": 12,
+   "last_date": "2026-11-29",
    "last_count": 10,
    "recent": [
+    {
+     "date": "2026-11-29",
+     "count": 10
+    },
     {
      "date": "2026-11-28",
      "count": 10
@@ -1989,11 +1981,15 @@
    "name": "Betalist",
    "category": "热门产品",
    "enabled": true,
-   "collected": 38,
-   "days_active": 11,
-   "last_date": "2026-11-28",
-   "last_count": 3,
+   "collected": 42,
+   "days_active": 12,
+   "last_date": "2026-11-29",
+   "last_count": 4,
    "recent": [
+    {
+     "date": "2026-11-29",
+     "count": 4
+    },
     {
      "date": "2026-11-28",
      "count": 3
@@ -2049,11 +2045,15 @@
    "name": "Uneed",
    "category": "热门产品",
    "enabled": true,
-   "collected": 110,
-   "days_active": 11,
-   "last_date": "2026-11-28",
-   "last_count": 10,
+   "collected": 112,
+   "days_active": 12,
+   "last_date": "2026-11-29",
+   "last_count": 2,
    "recent": [
+    {
+     "date": "2026-11-29",
+     "count": 2
+    },
     {
      "date": "2026-11-28",
      "count": 10
