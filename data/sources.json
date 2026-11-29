@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-29T15:33:54+08:00",
+ "updated_at": "2026-11-29T17:23:33+08:00",
  "window_days": 30,
  "since": "2026-10-31",
  "switches": {
@@ -29,7 +29,7 @@
  "totals": {
   "sources": 22,
   "enabled": 22,
-  "collected": 2890,
+  "collected": 2901,
   "error_sources": 3
  },
  "sources": [
@@ -154,11 +154,15 @@
    "name": "Product Hunt",
    "category": "热门产品",
    "enabled": true,
-   "collected": 94,
-   "days_active": 11,
-   "last_date": "2026-11-28",
+   "collected": 99,
+   "days_active": 12,
+   "last_date": "2026-11-29",
    "last_count": 5,
    "recent": [
+    {
+     "date": "2026-11-29",
+     "count": 5
+    },
     {
      "date": "2026-11-28",
      "count": 5
@@ -713,11 +717,15 @@
    "name": "少数派",
    "category": "热门产品",
    "enabled": true,
-   "collected": 97,
-   "days_active": 29,
-   "last_date": "2026-11-28",
-   "last_count": 2,
+   "collected": 98,
+   "days_active": 30,
+   "last_date": "2026-11-29",
+   "last_count": 1,
    "recent": [
+    {
+     "date": "2026-11-29",
+     "count": 1
+    },
     {
      "date": "2026-11-28",
      "count": 2
@@ -845,14 +853,14 @@
    "name": "今日头条",
    "category": "热门话题",
    "enabled": true,
-   "collected": 295,
+   "collected": 296,
    "days_active": 30,
    "last_date": "2026-11-29",
-   "last_count": 9,
+   "last_count": 10,
    "recent": [
     {
      "date": "2026-11-29",
-     "count": 9
+     "count": 10
     },
     {
      "date": "2026-11-28",
@@ -1005,14 +1013,14 @@
    "name": "哔哩哔哩",
    "category": "热门话题",
    "enabled": true,
-   "collected": 290,
+   "collected": 291,
    "days_active": 30,
    "last_date": "2026-11-29",
-   "last_count": 9,
+   "last_count": 10,
    "recent": [
     {
      "date": "2026-11-29",
-     "count": 9
+     "count": 10
     },
     {
      "date": "2026-11-28",
@@ -1141,14 +1149,14 @@
    "name": "掘金",
    "category": "热门话题",
    "enabled": true,
-   "collected": 180,
+   "collected": 181,
    "days_active": 30,
    "last_date": "2026-11-29",
-   "last_count": 7,
+   "last_count": 8,
    "recent": [
     {
      "date": "2026-11-29",
-     "count": 7
+     "count": 8
     },
     {
      "date": "2026-11-28",
@@ -1981,14 +1989,14 @@
    "name": "Betalist",
    "category": "热门产品",
    "enabled": true,
-   "collected": 42,
+   "collected": 44,
    "days_active": 12,
    "last_date": "2026-11-29",
-   "last_count": 4,
+   "last_count": 6,
    "recent": [
     {
      "date": "2026-11-29",
-     "count": 4
+     "count": 6
     },
     {
      "date": "2026-11-28",
