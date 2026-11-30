@@ -1,7 +1,7 @@
 {
  "date": "2026-11-30",
  "period": "monthly",
- "generated_at": "2026-11-30T16:30:43+08:00",
+ "generated_at": "2026-11-30T18:32:40+08:00",
  "count": 7,
  "sources": {
   "GitHub": 7
@@ -19,13 +19,13 @@
    "category": "热门产品",
    "source": "GitHub",
    "count": 7,
-   "text": "7 条 · 榜首「milind-soni/OpenMausBot」+22104 this month · 总计 29,185★ · TypeScript · 高频：skills(3)、agents(2)、api(2)"
+   "text": "7 条 · 榜首「milind-soni/OpenMausBot」+22104 this month · 总计 29,210★ · TypeScript · 高频：skills(3)、agents(2)、api(2)"
   },
   {
    "category": "热门产品",
    "source": "全部",
    "count": 7,
-   "text": "7 条 · 榜首「milind-soni/OpenMausBot」+22104 this month · 总计 29,185★ · TypeScript · 高频：skills(3)、agents(2)、api(2) · 覆盖 GitHub"
+   "text": "7 条 · 榜首「milind-soni/OpenMausBot」+22104 this month · 总计 29,210★ · TypeScript · 高频：skills(3)、agents(2)、api(2) · 覆盖 GitHub"
   }
  ],
  "items": [
@@ -34,7 +34,7 @@
    "title": "milind-soni/OpenMausBot",
    "url": "https://github.com/milind-soni/OpenMausBot",
    "desc": "Open-source Grok Bot alternative with a virtual machine that bots can use",
-   "heat": "+22104 this month · 总计 29,185★ · TypeScript",
+   "heat": "+22104 this month · 总计 29,210★ · TypeScript",
    "source": "GitHub",
    "board": "月榜",
    "category": "热门产品",
@@ -46,7 +46,7 @@
    "title": "pingdotgg/t3code",
    "url": "https://github.com/pingdotgg/t3code",
    "desc": "The best way to control Claude Code, Codex and more from any computer or phone",
-   "heat": "+52556 this month · 总计 84,357★ · TypeScript",
+   "heat": "+52556 this month · 总计 84,464★ · TypeScript",
    "source": "GitHub",
    "board": "月榜",
    "category": "热门产品",
@@ -58,7 +58,7 @@
    "title": "anthropics/skills",
    "url": "https://github.com/anthropics/skills",
    "desc": "Public repository for Agent Skills",
-   "heat": "+18120 this month · 总计 202,491★ · Python",
+   "heat": "+18120 this month · 总计 202,537★ · Python",
    "source": "GitHub",
    "board": "月榜",
    "category": "热门产品",
@@ -70,7 +70,7 @@
    "title": "Jakeschincariol/instagram-agent-skill",
    "url": "https://github.com/Jakeschincariol/instagram-agent-skill",
    "desc": "Thirteen Claude skills that run an Instagram account: Reels off 26 scored hook formulas, a viral research skill, a caption linter, and a humanizer. Free, MIT.",
-   "heat": "+6697 this month · 总计 10,496★ · Python",
+   "heat": "+6697 this month · 总计 10,523★ · Python",
    "source": "GitHub",
    "board": "月榜",
    "category": "热门产品",
@@ -82,7 +82,7 @@
    "title": "backnotprop/plannotator",
    "url": "https://github.com/backnotprop/plannotator",
    "desc": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click.",
-   "heat": "+5980 this month · 总计 15,759★ · TypeScript",
+   "heat": "+5980 this month · 总计 15,780★ · TypeScript",
    "source": "GitHub",
    "board": "月榜",
    "category": "热门产品",
@@ -94,7 +94,7 @@
    "title": "Ebony-Vinyl/dsh-our-free-model",
    "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
    "desc": "在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模型——完全免费，不限量。 All you do is install this plugin in dsh: no login, no sign-up, no API key — the frontier models are just there, DeepSeek V4.1 Flash and Kimi K3 among them. Completely free, with no usage cap.",
-   "heat": "+43076 this month · 总计 91,012★ · JavaScript",
+   "heat": "+43076 this month · 总计 91,114★ · JavaScript",
    "source": "GitHub",
    "board": "月榜",
    "category": "热门产品",
@@ -106,7 +106,7 @@
    "title": "HKUDS/DeepTutor",
    "url": "https://github.com/HKUDS/DeepTutor",
    "desc": "DeepTutor: Lifelong Personalized Tutoring. https://deeptutor.info/ .",
-   "heat": "+15346 this month · 总计 64,409★ · Python",
+   "heat": "+15346 this month · 总计 64,439★ · Python",
    "source": "GitHub",
    "board": "月榜",
    "category": "热门产品",
