@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-02T02:04:29+08:00",
+ "updated_at": "2026-12-02T04:43:32+08:00",
  "window_days": 30,
  "since": "2026-11-03",
  "switches": {
@@ -29,7 +29,7 @@
  "totals": {
   "sources": 22,
   "enabled": 22,
-  "collected": 2910,
+  "collected": 2912,
   "error_sources": 3
  },
  "sources": [
@@ -222,14 +222,14 @@
    "name": "Hugging Face",
    "category": "热门产品",
    "enabled": true,
-   "collected": 48,
+   "collected": 49,
    "days_active": 25,
    "last_date": "2026-12-02",
-   "last_count": 3,
+   "last_count": 4,
    "recent": [
     {
      "date": "2026-12-02",
-     "count": 3
+     "count": 4
     },
     {
      "date": "2026-11-30",
@@ -338,14 +338,14 @@
    "name": "Hacker News",
    "category": "热门产品",
    "enabled": true,
-   "collected": 282,
+   "collected": 281,
    "days_active": 29,
    "last_date": "2026-12-02",
-   "last_count": 10,
+   "last_count": 9,
    "recent": [
     {
      "date": "2026-12-02",
-     "count": 10
+     "count": 9
     },
     {
      "date": "2026-11-30",
@@ -613,14 +613,14 @@
    "name": "App Store",
    "category": "热门产品",
    "enabled": true,
-   "collected": 73,
+   "collected": 74,
    "days_active": 21,
    "last_date": "2026-12-02",
-   "last_count": 2,
+   "last_count": 3,
    "recent": [
     {
      "date": "2026-12-02",
-     "count": 2
+     "count": 3
     },
     {
      "date": "2026-11-30",
@@ -1969,14 +1969,14 @@
    "name": "Betalist",
    "category": "热门产品",
    "enabled": true,
-   "collected": 49,
+   "collected": 50,
    "days_active": 14,
    "last_date": "2026-12-02",
-   "last_count": 3,
+   "last_count": 4,
    "recent": [
     {
      "date": "2026-12-02",
-     "count": 3
+     "count": 4
     },
     {
      "date": "2026-11-30",
