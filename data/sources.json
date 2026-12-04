@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-04T10:32:09+08:00",
+ "updated_at": "2026-12-04T12:03:06+08:00",
  "window_days": 30,
  "since": "2026-11-05",
  "switches": {
@@ -29,7 +29,7 @@
  "totals": {
   "sources": 22,
   "enabled": 22,
-  "collected": 3045,
+  "collected": 3048,
   "error_sources": 3
  },
  "sources": [
@@ -230,14 +230,14 @@
    "name": "Hugging Face",
    "category": "热门产品",
    "enabled": true,
-   "collected": 50,
+   "collected": 51,
    "days_active": 25,
    "last_date": "2026-12-04",
-   "last_count": 2,
+   "last_count": 3,
    "recent": [
     {
      "date": "2026-12-04",
-     "count": 2
+     "count": 3
     },
     {
      "date": "2026-12-03",
@@ -729,14 +729,14 @@
    "name": "少数派",
    "category": "热门产品",
    "enabled": true,
-   "collected": 101,
+   "collected": 102,
    "days_active": 29,
    "last_date": "2026-12-04",
-   "last_count": 4,
+   "last_count": 5,
    "recent": [
     {
      "date": "2026-12-04",
-     "count": 4
+     "count": 5
     },
     {
      "date": "2026-12-03",
@@ -2009,14 +2009,14 @@
    "name": "Betalist",
    "category": "热门产品",
    "enabled": true,
-   "collected": 55,
+   "collected": 56,
    "days_active": 16,
    "last_date": "2026-12-04",
-   "last_count": 4,
+   "last_count": 5,
    "recent": [
     {
      "date": "2026-12-04",
-     "count": 4
+     "count": 5
     },
     {
      "date": "2026-12-03",
