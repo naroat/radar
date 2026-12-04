@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-04T09:08:41+08:00",
+ "updated_at": "2026-12-04T10:32:09+08:00",
  "window_days": 30,
  "since": "2026-11-05",
  "switches": {
@@ -29,7 +29,7 @@
  "totals": {
   "sources": 22,
   "enabled": 22,
-  "collected": 3039,
+  "collected": 3045,
   "error_sources": 3
  },
  "sources": [
@@ -1153,14 +1153,14 @@
    "name": "掘金",
    "category": "热门话题",
    "enabled": true,
-   "collected": 182,
+   "collected": 183,
    "days_active": 29,
    "last_date": "2026-12-04",
-   "last_count": 6,
+   "last_count": 7,
    "recent": [
     {
      "date": "2026-12-04",
-     "count": 6
+     "count": 7
     },
     {
      "date": "2026-12-03",
@@ -1285,14 +1285,14 @@
    "name": "Lobsters",
    "category": "热门话题",
    "enabled": true,
-   "collected": 248,
+   "collected": 249,
    "days_active": 29,
    "last_date": "2026-12-04",
-   "last_count": 8,
+   "last_count": 9,
    "recent": [
     {
      "date": "2026-12-04",
-     "count": 8
+     "count": 9
     },
     {
      "date": "2026-12-03",
@@ -1417,14 +1417,14 @@
    "name": "V2EX",
    "category": "热门话题",
    "enabled": true,
-   "collected": 251,
+   "collected": 254,
    "days_active": 29,
    "last_date": "2026-12-04",
-   "last_count": 7,
+   "last_count": 10,
    "recent": [
     {
      "date": "2026-12-04",
-     "count": 7
+     "count": 10
     },
     {
      "date": "2026-12-03",
@@ -1733,14 +1733,14 @@
    "name": "w2solo",
    "category": "热门话题",
    "enabled": true,
-   "collected": 52,
+   "collected": 53,
    "days_active": 25,
    "last_date": "2026-12-04",
-   "last_count": 1,
+   "last_count": 2,
    "recent": [
     {
      "date": "2026-12-04",
-     "count": 1
+     "count": 2
     },
     {
      "date": "2026-12-03",
