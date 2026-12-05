@@ -1,0 +1,129 @@
+{
+ "date": "2026-12-05",
+ "period": "weekly",
+ "generated_at": "2026-12-05T15:53:57+08:00",
+ "count": 8,
+ "sources": {
+  "GitHub": 8
+ },
+ "dedupe": {
+  "window_days": 28,
+  "checked": 27,
+  "removed": 2
+ },
+ "errors": [
+  "GreasyFork: 抓取失败 https://greasyfork.org/en/scripts?sort=hot (HTTP 403 (len=5517))"
+ ],
+ "summaries": [
+  {
+   "category": "热门产品",
+   "source": "GitHub",
+   "count": 8,
+   "text": "8 条 · 榜首「anthropics/formal-math」+761 this week · 总计 1,961★ · Lean · 高频：autoclip(2)、claude(2)、cli-anything(2)"
+  },
+  {
+   "category": "热门产品",
+   "source": "全部",
+   "count": 8,
+   "text": "8 条 · 榜首「anthropics/formal-math」+761 this week · 总计 1,961★ · Lean · 高频：autoclip(2)、claude(2)、cli-anything(2) · 覆盖 GitHub"
+  }
+ ],
+ "items": [
+  {
+   "rank": 1,
+   "title": "anthropics/formal-math",
+   "url": "https://github.com/anthropics/formal-math",
+   "desc": "",
+   "heat": "+761 this week · 总计 1,961★ · Lean",
+   "source": "GitHub",
+   "board": "周榜",
+   "category": "热门产品",
+   "note": "从仓库名看，这是围绕形式化数学展开的项目，具体内容简介未给出。",
+   "scene": "研究形式化证明的数学与 AI 研究者"
+  },
+  {
+   "rank": 2,
+   "title": "p-e-w/heretic",
+   "url": "https://github.com/p-e-w/heretic",
+   "desc": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
+   "heat": "+2050 this week · 总计 45,567★ · Python",
+   "source": "GitHub",
+   "board": "周榜",
+   "category": "热门产品",
+   "note": "无需重新训练就能调整语言模型行为，去掉审查、减少套话和一味迎合。",
+   "scene": "想自定义模型风格的研究者和开发者"
+  },
+  {
+   "rank": 3,
+   "title": "elementalsouls/Claude-BugHunter",
+   "url": "https://github.com/elementalsouls/Claude-BugHunter",
+   "desc": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+   "heat": "+9864 this week · 总计 35,437★ · Python",
+   "source": "GitHub",
+   "board": "周榜",
+   "category": "热门产品",
+   "note": "给 Claude Code 用的漏洞挖掘技能包，把常见漏洞类型和攻击路径整理成可调用的指令。",
+   "scene": "做红队测试和漏洞挖掘的安全人员"
+  },
+  {
+   "rank": 4,
+   "title": "zhouxiaoka/autoclip",
+   "url": "https://github.com/zhouxiaoka/autoclip",
+   "desc": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
+   "heat": "+4676 this week · 总计 22,179★ · Python",
+   "source": "GitHub",
+   "board": "周榜",
+   "category": "热门产品",
+   "note": "把播客、访谈、课程这类长视频自动切成短视频，顺带生成字幕、封面和发布文案，本地运行、不用订阅，对标 OpusClip。",
+   "scene": "做播客或访谈、需要批量产出短视频的创作者"
+  },
+  {
+   "rank": 6,
+   "title": "VoltAgent/awesome-design-md",
+   "url": "https://github.com/VoltAgent/awesome-design-md",
+   "desc": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+   "heat": "+3289 this week · 总计 133,783★",
+   "source": "GitHub",
+   "board": "周榜",
+   "category": "热门产品",
+   "note": "收集了各大品牌设计系统的 DESIGN.md 文件，丢进项目里，编码助手就能照着生成风格一致的界面。",
+   "scene": "用 AI 写前端、想让界面有品牌感的开发者"
+  },
+  {
+   "rank": 7,
+   "title": "cathrynlavery/diagram-design",
+   "url": "https://github.com/cathrynlavery/diagram-design",
+   "desc": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
+   "heat": "+4880 this week · 总计 79,304★ · HTML",
+   "source": "GitHub",
+   "board": "周榜",
+   "category": "热门产品",
+   "note": "给编码助手准备的一套图表设计规范，覆盖 54 种图表，输出自带 HTML 和 SVG，不靠 Mermaid 那种粗糙渲染。",
+   "scene": "需要在文档或页面里插入精致图表的开发者"
+  },
+  {
+   "rank": 8,
+   "title": "HKUDS/CLI-Anything",
+   "url": "https://github.com/HKUDS/CLI-Anything",
+   "desc": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
+   "heat": "+4236 this week · 总计 71,091★ · Python",
+   "source": "GitHub",
+   "board": "周榜",
+   "category": "热门产品",
+   "note": "从标题看，目标是让各种软件都能被 AI 智能体直接调用，通过命令行接口把工具接进智能体工作流。",
+   "scene": "给 AI 智能体搭建工具链的开发者"
+  },
+  {
+   "rank": 9,
+   "title": "obra/superpowers",
+   "url": "https://github.com/obra/superpowers",
+   "desc": "An agentic skills framework & software development methodology that works.",
+   "heat": "+6175 this week · 总计 332,981★ · Shell",
+   "source": "GitHub",
+   "board": "周榜",
+   "category": "热门产品",
+   "note": "一套面向 AI 智能体的技能框架和开发方法论，从标题看是给智能体开发提供可复用的能力组织方式。",
+   "scene": "正在搭建 AI 智能体工作流的开发者"
+  }
+ ]
+}

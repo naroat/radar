@@ -1,6 +1,18 @@
 {
- "updated_at": "2026-12-04T12:03:31+08:00",
+ "updated_at": "2026-12-05T15:54:49+08:00",
  "days": [
+  {
+   "date": "2026-12-05",
+   "periods": [
+    "daily",
+    "weekly"
+   ],
+   "counts": {
+    "weekly": 8,
+    "daily": 147
+   },
+   "total": 155
+  },
   {
    "date": "2026-12-04",
    "periods": [
