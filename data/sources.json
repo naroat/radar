@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-05T15:53:57+08:00",
+ "updated_at": "2026-12-05T17:45:23+08:00",
  "window_days": 30,
  "since": "2026-11-06",
  "switches": {
@@ -29,7 +29,7 @@
  "totals": {
   "sources": 22,
   "enabled": 22,
-  "collected": 3107,
+  "collected": 3112,
   "error_sources": 3
  },
  "sources": [
@@ -482,11 +482,15 @@
    "name": "Chrome 应用商店",
    "category": "热门产品",
    "enabled": true,
-   "collected": 34,
-   "days_active": 4,
-   "last_date": "2026-12-04",
-   "last_count": 10,
+   "collected": 38,
+   "days_active": 5,
+   "last_date": "2026-12-05",
+   "last_count": 4,
    "recent": [
+    {
+     "date": "2026-12-05",
+     "count": 4
+    },
     {
      "date": "2026-12-04",
      "count": 10
@@ -619,7 +623,7 @@
    "last_date": null,
    "last_count": 0,
    "recent": [],
-   "last_error": "抓取失败 https://greasyfork.org/en/scripts?sort=hot (HTTP 403 (len=5517))",
+   "last_error": "抓取失败 https://greasyfork.org/en/scripts?sort=hot (HTTP 403 (len=5511))",
    "last_error_date": "2026-12-05",
    "error_count": 39,
    "carried": 0
@@ -737,14 +741,14 @@
    "name": "少数派",
    "category": "热门产品",
    "enabled": true,
-   "collected": 99,
+   "collected": 101,
    "days_active": 29,
    "last_date": "2026-12-05",
-   "last_count": 2,
+   "last_count": 4,
    "recent": [
     {
      "date": "2026-12-05",
-     "count": 2
+     "count": 4
     },
     {
      "date": "2026-12-04",
@@ -2025,14 +2029,14 @@
    "name": "Betalist",
    "category": "热门产品",
    "enabled": true,
-   "collected": 59,
+   "collected": 58,
    "days_active": 17,
    "last_date": "2026-12-05",
-   "last_count": 3,
+   "last_count": 2,
    "recent": [
     {
      "date": "2026-12-05",
-     "count": 3
+     "count": 2
     },
     {
      "date": "2026-12-04",
