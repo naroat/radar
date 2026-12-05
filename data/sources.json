@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-05T17:45:23+08:00",
+ "updated_at": "2026-12-05T19:43:08+08:00",
  "window_days": 30,
  "since": "2026-11-06",
  "switches": {
@@ -29,8 +29,8 @@
  "totals": {
   "sources": 22,
   "enabled": 22,
-  "collected": 3112,
-  "error_sources": 3
+  "collected": 3114,
+  "error_sources": 4
  },
  "sources": [
   {
@@ -623,7 +623,7 @@
    "last_date": null,
    "last_count": 0,
    "recent": [],
-   "last_error": "抓取失败 https://greasyfork.org/en/scripts?sort=hot (HTTP 403 (len=5511))",
+   "last_error": "抓取失败 https://greasyfork.org/en/scripts?sort=hot (HTTP 403 (len=5517))",
    "last_error_date": "2026-12-05",
    "error_count": 39,
    "carried": 0
@@ -1297,14 +1297,14 @@
    "name": "Lobsters",
    "category": "热门话题",
    "enabled": true,
-   "collected": 250,
+   "collected": 251,
    "days_active": 29,
    "last_date": "2026-12-05",
-   "last_count": 9,
+   "last_count": 10,
    "recent": [
     {
      "date": "2026-12-05",
-     "count": 9
+     "count": 10
     },
     {
      "date": "2026-12-04",
@@ -1851,9 +1851,9 @@
      "count": 2
     }
    ],
-   "last_error": null,
-   "last_error_date": null,
-   "error_count": 0,
+   "last_error": "抓取失败 https://w2solo.com/api/v3/topics.json?limit=15&node_id=9 (HTTP 000 (len=0))",
+   "last_error_date": "2026-12-05",
+   "error_count": 2,
    "carried": 0
   },
   {
@@ -2029,14 +2029,14 @@
    "name": "Betalist",
    "category": "热门产品",
    "enabled": true,
-   "collected": 58,
+   "collected": 59,
    "days_active": 17,
    "last_date": "2026-12-05",
-   "last_count": 2,
+   "last_count": 3,
    "recent": [
     {
      "date": "2026-12-05",
-     "count": 2
+     "count": 3
     },
     {
      "date": "2026-12-04",
