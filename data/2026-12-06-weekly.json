@@ -1,0 +1,18 @@
+{
+ "date": "2026-12-06",
+ "period": "weekly",
+ "generated_at": "2026-12-06T15:41:39+08:00",
+ "count": 0,
+ "sources": {},
+ "dedupe": {
+  "window_days": 28,
+  "checked": 29,
+  "removed": 10
+ },
+ "errors": [
+  "GreasyFork: 抓取失败 https://greasyfork.org/en/scripts?sort=hot (HTTP 403 (len=5510))",
+  "w2solo: 抓取失败 https://w2solo.com/api/v3/topics.json?limit=15&node_id=9 (HTTP 000 (len=0))"
+ ],
+ "summaries": [],
+ "items": []
+}
