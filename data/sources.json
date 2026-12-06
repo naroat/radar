@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-06T17:30:12+08:00",
+ "updated_at": "2026-12-06T19:40:19+08:00",
  "window_days": 30,
  "since": "2026-11-07",
  "switches": {
@@ -29,7 +29,7 @@
  "totals": {
   "sources": 22,
   "enabled": 22,
-  "collected": 3139,
+  "collected": 3149,
   "error_sources": 4
  },
  "sources": [
@@ -38,14 +38,14 @@
    "name": "GitHub",
    "category": "热门产品",
    "enabled": true,
-   "collected": 122,
+   "collected": 128,
    "days_active": 24,
    "last_date": "2026-12-06",
-   "last_count": 1,
+   "last_count": 7,
    "recent": [
     {
      "date": "2026-12-06",
-     "count": 1
+     "count": 7
     },
     {
      "date": "2026-12-05",
@@ -358,14 +358,14 @@
    "name": "Hacker News",
    "category": "热门产品",
    "enabled": true,
-   "collected": 281,
+   "collected": 282,
    "days_active": 29,
    "last_date": "2026-12-06",
-   "last_count": 9,
+   "last_count": 10,
    "recent": [
     {
      "date": "2026-12-06",
-     "count": 9
+     "count": 10
     },
     {
      "date": "2026-12-05",
@@ -881,14 +881,14 @@
    "name": "今日头条",
    "category": "热门话题",
    "enabled": true,
-   "collected": 285,
+   "collected": 287,
    "days_active": 29,
    "last_date": "2026-12-06",
-   "last_count": 8,
+   "last_count": 10,
    "recent": [
     {
      "date": "2026-12-06",
-     "count": 8
+     "count": 10
     },
     {
      "date": "2026-12-05",
@@ -1437,14 +1437,14 @@
    "name": "V2EX",
    "category": "热门话题",
    "enabled": true,
-   "collected": 254,
+   "collected": 255,
    "days_active": 29,
    "last_date": "2026-12-06",
-   "last_count": 9,
+   "last_count": 10,
    "recent": [
     {
      "date": "2026-12-06",
-     "count": 9
+     "count": 10
     },
     {
      "date": "2026-12-05",
