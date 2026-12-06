@@ -1,18 +1,46 @@
 {
  "date": "2026-12-06",
  "period": "weekly",
- "generated_at": "2026-12-06T15:41:39+08:00",
- "count": 0,
- "sources": {},
+ "generated_at": "2026-12-06T17:30:12+08:00",
+ "count": 1,
+ "sources": {
+  "GitHub": 1
+ },
  "dedupe": {
   "window_days": 28,
   "checked": 29,
-  "removed": 10
+  "removed": 9
  },
  "errors": [
-  "GreasyFork: 抓取失败 https://greasyfork.org/en/scripts?sort=hot (HTTP 403 (len=5510))",
+  "GreasyFork: 抓取失败 https://greasyfork.org/en/scripts?sort=hot (HTTP 403 (len=5518))",
   "w2solo: 抓取失败 https://w2solo.com/api/v3/topics.json?limit=15&node_id=9 (HTTP 000 (len=0))"
  ],
- "summaries": [],
- "items": []
+ "summaries": [
+  {
+   "category": "热门产品",
+   "source": "GitHub",
+   "count": 1,
+   "text": "1 条 · 榜首「elementalsouls/Claude-BugHunter」+8163 this week · 总计 35,648★ · Python · 高频：across(1)、attack(1)、bug(1)"
+  },
+  {
+   "category": "热门产品",
+   "source": "全部",
+   "count": 1,
+   "text": "1 条 · 榜首「elementalsouls/Claude-BugHunter」+8163 this week · 总计 35,648★ · Python · 高频：across(1)、attack(1)、bug(1) · 覆盖 GitHub"
+  }
+ ],
+ "items": [
+  {
+   "rank": 5,
+   "title": "elementalsouls/Claude-BugHunter",
+   "url": "https://github.com/elementalsouls/Claude-BugHunter",
+   "desc": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+   "heat": "+8163 this week · 总计 35,648★ · Python",
+   "source": "GitHub",
+   "board": "周榜",
+   "category": "热门产品",
+   "note": "给Claude Code用的漏洞挖掘技能包，打包了成套技能、命令和真实报告模式，覆盖常见漏洞类型。",
+   "scene": "做外部红队和漏洞挖掘的安全研究员"
+  }
+ ]
 }
