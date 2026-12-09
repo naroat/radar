@@ -1,0 +1,697 @@
+{
+ "date": "2026-12-10",
+ "period": "daily",
+ "generated_at": "2026-12-10T00:19:05+08:00",
+ "count": 48,
+ "sources": {
+  "今日头条": 6,
+  "Stack Overflow": 7,
+  "虎嗅": 10,
+  "Betalist": 3,
+  "Hacker News": 9,
+  "Lobsters": 4,
+  "Hugging Face": 2,
+  "V2EX": 4,
+  "哔哩哔哩": 2,
+  "Uneed": 1
+ },
+ "dedupe": {
+  "window_days": 7,
+  "checked": 961,
+  "removed": 167
+ },
+ "errors": [
+  "GreasyFork: 抓取失败 https://greasyfork.org/en/scripts?sort=hot (HTTP 403 (len=5522))",
+  "w2solo: 抓取失败 https://w2solo.com/api/v3/topics.json?limit=15&node_id=9 (HTTP 000 (len=0))"
+ ],
+ "summaries": [
+  {
+   "category": "热门产品",
+   "source": "Betalist",
+   "count": 3,
+   "text": "3 条 · 榜首「Texthyper」Betalist 新品 · 高频：agents(1)、articles(1)、brandpush.co(1)"
+  },
+  {
+   "category": "热门产品",
+   "source": "Hacker News",
+   "count": 8,
+   "text": "8 条 · 榜首「Show HN: Entity MCP for AI agents – schema, 」13 points · 0 comments · 高频：electron(3)、need(3)、run(3)"
+  },
+  {
+   "category": "热门产品",
+   "source": "Hugging Face",
+   "count": 2,
+   "text": "2 条 · 榜首「Amazon-FMR/Ergo」趋势 933 · 2.8k likes · 35.2k 下载 · transformers / safetensors / ergo · 高频：amazon-fmr(1)、baidu(1)、ergo(1)"
+  },
+  {
+   "category": "热门产品",
+   "source": "Uneed",
+   "count": 1,
+   "text": "1 条 · 榜首「TurnShift」39 票 · Project Management / Calendar · Uneed · 高频：calendar(1)、google(1)、teams(1)"
+  },
+  {
+   "category": "热门话题",
+   "source": "Hacker News",
+   "count": 1,
+   "text": "1 条 · 榜首「Kodak Revives Microfilm for Long-Term Record」344 points · 151 comments · 高频：kodak(1)、long-term(1)、microfilm(1)"
+  },
+  {
+   "category": "热门话题",
+   "source": "Lobsters",
+   "count": 4,
+   "text": "4 条 · 榜首「Proofs for free」14 points · 0 comments · programming · 高频：cryptography(1)、deriving(1)、engineers(1)"
+  },
+  {
+   "category": "热门话题",
+   "source": "V2EX",
+   "count": 2,
+   "text": "2 条 · 榜首「在 apple 官网美区礼品卡已经无法购买，付款时用招商 visa 卡提示验证失败，是我」54 回复 · 程序员 · 高频：appstore(1)、visa(1)、下场封禁了吗(1)"
+  },
+  {
+   "category": "热门话题",
+   "source": "今日头条",
+   "count": 6,
+   "text": "6 条 · 榜首「评论员：中国已拿回钓鱼岛实际控制权」热度 3638万 · 高频：今日头条热榜事件(4)"
+  },
+  {
+   "category": "热门话题",
+   "source": "哔哩哔哩",
+   "count": 2,
+   "text": "2 条 · 榜首「《宇宙级运动员》」95万 播放 · 9.7万 点赞 · 1638 评论 · 高频：伤心欲茄(1)、宇宙级运动员(1)、我们春节见(1)"
+  },
+  {
+   "category": "热门话题",
+   "source": "虎嗅",
+   "count": 10,
+   "text": "10 条 · 榜首「伊朗女性可申领摩托驾照，近半个世纪以来首次」虎嗅 · 高频：duo(3)、iphone(3)、spv(3)"
+  },
+  {
+   "category": "项目需求",
+   "source": "Stack Overflow",
+   "count": 7,
+   "text": "7 条 · 榜首「Finding the combination that returns the low」44 浏览 · -5 赞 · 0 回答 · 高频：python(4)、var(4)、error(3)"
+  },
+  {
+   "category": "项目需求",
+   "source": "V2EX",
+   "count": 2,
+   "text": "2 条 · 榜首「请教如何拿到股票的行情数据？」5 回复 · 10 天前发布 · V2EX 创意 · 高频：claud(1)、google(1)、lean(1)"
+  },
+  {
+   "category": "热门产品",
+   "source": "全部",
+   "count": 14,
+   "text": "14 条 · 榜首「Texthyper」Betalist 新品 · 高频：electron(3)、need(3)、run(3) · 覆盖 Betalist、Hacker News、Hugging Face、Uneed"
+  },
+  {
+   "category": "热门话题",
+   "source": "全部",
+   "count": 25,
+   "text": "25 条 · 榜首「评论员：中国已拿回钓鱼岛实际控制权」热度 3638万 · 高频：今日头条热榜事件(4)、apple(3)、duo(3) · 覆盖 Hacker News、Lobsters、V2EX、今日头条、哔哩哔哩、虎嗅"
+  },
+  {
+   "category": "项目需求",
+   "source": "全部",
+   "count": 9,
+   "text": "9 条 · 榜首「Finding the combination that returns the low」44 浏览 · -5 赞 · 0 回答 · 高频：python(4)、var(4)、error(3) · 覆盖 Stack Overflow、V2EX"
+  }
+ ],
+ "items": [
+  {
+   "rank": 1,
+   "title": "评论员：中国已拿回钓鱼岛实际控制权",
+   "url": "https://www.toutiao.com/trending/7717268189817684531/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%226%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227717268189817684531%22%2C%22hot_board_impr_id%22%3A%2220261210001713A8E7F92A02688CAC1349%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E8%AF%84%E8%AE%BA%E5%91%98%EF%BC%9A%E4%B8%AD%E5%9B%BD%E5%B7%B2%E6%8B%BF%E5%9B%9E%E9%92%93%E9%B1%BC%E5%B2%9B%E5%AE%9E%E9%99%85%E6%8E%A7%E5%88%B6%E6%9D%83%22%7D&rank=&style_id=40132&topic_id=7717268189817684531",
+   "desc": "今日头条热榜事件",
+   "heat": "热度 3638万",
+   "source": "今日头条",
+   "board": "热榜",
+   "category": "热门话题",
+   "note": "评论员就钓鱼岛实际控制权表态，涉及中日敏感议题，从标题看属舆论层面的主张，关注领土与中日关系的人会留意。",
+   "scene": "关注中日关系与领土议题的时政读者"
+  },
+  {
+   "rank": 1,
+   "title": "Finding the combination that returns the lowest max sum of n Gaussian curves",
+   "url": "https://stackoverflow.com/questions/80021144/finding-the-combination-that-returns-the-lowest-max-sum-of-n-gaussian-curves",
+   "desc": "Suppose we have n Gaussian curves, each with a different peak and standard deviation (reminder a Gaussian curve has the following equation that are all offset b…",
+   "heat": "44 浏览 · -5 赞 · 0 回答",
+   "source": "Stack Overflow",
+   "board": "需求榜",
+   "category": "项目需求",
+   "note": "用户想从多组高斯曲线里挑出一种组合，让叠加后的最大峰值尽量低，本质是个带约束的数值优化问题，可做成求解器或可视化调参工具。",
+   "scene": "做数学优化或科研计算的开发者"
+  },
+  {
+   "rank": 1,
+   "title": "伊朗女性可申领摩托驾照，近半个世纪以来首次",
+   "url": "https://www.huxiu.com/moment/1304024",
+   "desc": "伊朗于2026年12月6日，正式启动向女性发放摩托车驾驶证的程序，打破了近半个世纪以来，仅向男性核发该类驾照的限制。当地时间12月6日，首批申领驾照的女性在德黑兰参加路考，女教练和女警负责培训、考试，常规发证从12月22日开始。 马尔齐耶·拉赫马提在通过路考后成为近50年来伊朗首位持证驾驶摩托车的女性。她说：我感到自己被赋予了力量。",
+   "heat": "虎嗅",
+   "source": "虎嗅",
+   "board": "热榜",
+   "category": "热门话题",
+   "note": "伊朗首次向女性开放摩托车驾照申领，打破近半世纪只发男性的限制，首批女性已在德黑兰参加路考。",
+   "scene": "关注中东社会与女性权益的观察者"
+  },
+  {
+   "rank": 1,
+   "title": "Texthyper",
+   "url": "https://betalist.com/startups/texthyper",
+   "desc": "Read and organize saved articles on a clean, distraction-free page",
+   "heat": "Betalist 新品",
+   "source": "Betalist",
+   "board": "新品榜",
+   "category": "热门产品",
+   "note": "把收藏的文章集中到一个干净页面里阅读和整理，省去在浏览器标签和广告之间来回切换的麻烦。",
+   "scene": "收藏了一堆文章却总没空读的人"
+  },
+  {
+   "rank": 2,
+   "title": "Show HN: Entity MCP for AI agents – schema, UI, and RLS/FLS, not raw SQL",
+   "url": "https://github.com/yourappspace/yourappspace-mcp",
+   "desc": "Show HN 新品首发",
+   "heat": "13 points · 0 comments",
+   "source": "Hacker News",
+   "board": "热榜",
+   "category": "热门产品",
+   "note": "让 AI 代理通过受控的 schema 和权限规则访问数据，而不是直接写 SQL，降低越权操作的风险。",
+   "scene": "给 AI 代理接入企业数据库的开发者"
+  },
+  {
+   "rank": 2,
+   "title": "Proofs for free",
+   "url": "https://elm-lang.org/news/proofs-for-free",
+   "desc": "技术社区热帖",
+   "heat": "14 points · 0 comments · programming",
+   "source": "Lobsters",
+   "board": "热榜",
+   "category": "热门话题",
+   "note": "技术社区在讨论如何免费获得形式化证明，从标题看偏向程序验证与数学证明的自动化，属小众硬核话题。",
+   "scene": "做程序验证与形式化方法的技术人员"
+  },
+  {
+   "rank": 2,
+   "title": "How to properly setup local Application Insights in VS 2026 with OpenTelemetry?",
+   "url": "https://stackoverflow.com/questions/80021141/how-to-properly-setup-local-application-insights-in-vs-2026-with-opentelemetry",
+   "desc": "I have a .NET 11 solution composed of multiple projects (Web apps and Azure Functions) already hosted on Azure with Application Insights enabled by Open Telemet…",
+   "heat": "40 浏览 · 2 赞 · 0 回答",
+   "source": "Stack Overflow",
+   "board": "需求榜",
+   "category": "项目需求",
+   "note": "用户想在本地开发环境里用 OpenTelemetry 把 Application Insights 跑通，解决多项目 .NET 方案的遥测配置问题，可做成配置模板或排错指南。",
+   "scene": "维护 .NET 云原生项目的后端工程师"
+  },
+  {
+   "rank": 2,
+   "title": "热传视频“基金会催捐”是段子，原创作者称标注了演绎并已隐藏，已提交批量侵权举报",
+   "url": "https://www.huxiu.com/moment/1304023",
+   "desc": "别再传了！“基金会催捐”系演绎段子，原创作者已隐藏视频，正批量举报侵权造谣者。 “得癌症无力再捐，基金会却电话催捐”，12月9日，网上多人发布这段对话录音，引发网友义愤填膺。 该录音的创作者@王智慧 告诉红星新闻记者，该视频是自己创作的段子，标注了“剧情演绎、虚构故事”，大量流传的视频是其他账号截取片段去掉虚构标注，二次剪辑传播的谣言，目…",
+   "heat": "虎嗅",
+   "source": "虎嗅",
+   "board": "热榜",
+   "category": "热门话题",
+   "note": "网传基金会催捐录音实为剧情演绎段子，被他人去掉虚构标注二次传播成谣言，原作者已隐藏视频并举报侵权。",
+   "scene": "关注网络谣言与内容二次传播的从业者"
+  },
+  {
+   "rank": 3,
+   "title": "Amazon-FMR/Ergo",
+   "url": "https://huggingface.co/Amazon-FMR/Ergo",
+   "desc": "AI 模型 · text-generation",
+   "heat": "趋势 933 · 2.8k likes · 35.2k 下载 · transformers / safetensors / ergo",
+   "source": "Hugging Face",
+   "board": "热榜",
+   "category": "热门产品",
+   "note": "一个文本生成类 AI 模型，从标题看是面向文本生成任务的模型发布。",
+   "scene": "需要文本生成能力的开发者"
+  },
+  {
+   "rank": 3,
+   "title": "Show HN: Trunk Dynamic CI – Only run the jobs you need",
+   "url": "https://trunk.io/dynamic-ci",
+   "desc": "Hi HN, I'm Eli, co-founder of trunk.io. Today we're launching Dynamic CI. On every push to a PR, it agentically decides which CI jobs need to run now and which are unlike…",
+   "heat": "7 points · 1 comments",
+   "source": "Hacker News",
+   "board": "热榜",
+   "category": "热门产品",
+   "note": "每次提交代码时自动判断哪些 CI 任务必须跑、哪些可以跳过，减少等待时间。",
+   "scene": "CI 流程冗长的开发团队"
+  },
+  {
+   "rank": 3,
+   "title": "请教如何拿到股票的行情数据？",
+   "url": "https://www.v2ex.com/t/1261090",
+   "desc": "同花顺有数据，但需要付费使用，而且非常贵，我看之前 V2 有些大佬自己搞了一些行情软件，不知道数据从哪拿到的",
+   "heat": "5 回复 · 10 天前发布 · V2EX 创意",
+   "source": "V2EX",
+   "board": "需求榜",
+   "category": "项目需求",
+   "note": "用户想低成本获取股票行情数据，嫌商业接口太贵，在找替代数据源，可做成行情数据聚合或开源数据接口整理工具。",
+   "scene": "做量化或股票工具的独立开发者"
+  },
+  {
+   "rank": 3,
+   "title": "How do you allow a nodejs project/package to be optionally built and integrated into another nodejs project?",
+   "url": "https://stackoverflow.com/questions/80021139/how-do-you-allow-a-nodejs-project-package-to-be-optionally-built-and-integrated",
+   "desc": "I'm building some open-source projects and in one of these projects I am trying to allow anyone who installs it as a dependency or devdependency to use it in mu…",
+   "heat": "40 浏览 · -1 赞 · 0 回答",
+   "source": "Stack Overflow",
+   "board": "需求榜",
+   "category": "项目需求",
+   "note": "用户想让自己的 Node.js 包能被别人按需选择性地构建和集成，涉及依赖安装时的可选构建机制，可做成插件式打包方案。",
+   "scene": "维护开源 npm 包的作者"
+  },
+  {
+   "rank": 3,
+   "title": "日本男子在街头殴打一名中国女子致其重伤，已被警方逮捕，此前两人并不认识，嫌犯已承认罪行；女子目前伤情稳定，暂无生命危险",
+   "url": "https://www.huxiu.com/moment/1304022",
+   "desc": "日本神奈川县南警署日前以伤害嫌疑逮捕了一名44岁的日本男子。该男子涉嫌在横滨市南区街头拳打脚踢一名中国籍女性，致其面部等部位受伤。据办案相关人士透露，这名女性头部出血并被送往医院救治。目前伤情稳定，暂无生命危险。 此次殴打事件发生在12月3日。这名61岁的中国籍女性在日本横滨桥通商店街购物途中，遭陌生男子尾随并殴打至严重颅脑损伤，被紧急送…",
+   "heat": "1 赞 · 虎嗅",
+   "source": "虎嗅",
+   "board": "热榜",
+   "category": "热门话题",
+   "note": "一名中国女性在日本横滨街头遭陌生男子尾随殴打致重伤，嫌犯已被捕并认罪，伤者目前伤情稳定。",
+   "scene": "关注海外中国公民安全与在日华人处境的读者"
+  },
+  {
+   "rank": 4,
+   "title": "Show HN: A LinkedIn MCP server that puts 190 actions behind three tools",
+   "url": "https://github.com/gtm-api/linkedin-mcp",
+   "desc": "Show HN 新品首发",
+   "heat": "5 points · 1 comments",
+   "source": "Hacker News",
+   "board": "热榜",
+   "category": "热门产品",
+   "note": "把 LinkedIn 的大量操作收进三个工具里，让 AI 代理能统一调用，不用逐个接口对接。",
+   "scene": "想用 AI 代理操作 LinkedIn 的开发者"
+  },
+  {
+   "rank": 4,
+   "title": "顺丰回应货到付款事件",
+   "url": "https://www.toutiao.com/trending/7717150419612778537/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%221%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227717150419612778537%22%2C%22hot_board_impr_id%22%3A%2220261210001713A8E7F92A02688CAC1349%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E9%A1%BA%E4%B8%B0%E5%9B%9E%E5%BA%94%E8%B4%A7%E5%88%B0%E4%BB%98%E6%AC%BE%E4%BA%8B%E4%BB%B6%22%7D&rank=&style_id=40132&topic_id=7717150419612778537",
+   "desc": "今日头条热榜事件",
+   "heat": "热度 2695万",
+   "source": "今日头条",
+   "board": "热榜",
+   "category": "热门话题",
+   "note": "顺丰就货到付款相关争议作出回应，从标题看是围绕快递收款环节的纠纷，具体细节需看官方说明。",
+   "scene": "关注快递服务与消费者权益的用户"
+  },
+  {
+   "rank": 4,
+   "title": "Does modulefinder recognise lazy imports in Python 3.15+",
+   "url": "https://stackoverflow.com/questions/80021128/does-modulefinder-recognise-lazy-imports-in-python-3-15",
+   "desc": "Python has a handy utility called modulefinder which can determine the set of modules imported by a script. From its docs, it supports all kinds of explicit imp…",
+   "heat": "86 浏览 · 0 赞 · 1 回答",
+   "source": "Stack Overflow",
+   "board": "需求榜",
+   "category": "项目需求",
+   "note": "用户想确认 Python 3.15 的惰性导入能否被 modulefinder 识别，属于新特性兼容性验证，可做成依赖分析工具的适配补丁。",
+   "scene": "做 Python 静态分析工具的开发者"
+  },
+  {
+   "rank": 4,
+   "title": "伊朗：一艘违规进入霍尔木兹海峡东部禁区的油轮，在关闭定位系统、隐瞒位置并无视先前警告后，因海上地雷爆炸起火并被拦截",
+   "url": "https://www.huxiu.com/moment/1304021",
+   "desc": "虎嗅 24 小时动态",
+   "heat": "虎嗅",
+   "source": "虎嗅",
+   "board": "热榜",
+   "category": "热门话题",
+   "note": "伊朗称一艘油轮关闭定位、隐瞒位置并无视警告闯入霍尔木兹海峡禁区，触雷起火后被拦截。",
+   "scene": "关注中东局势与能源航运的分析人士"
+  },
+  {
+   "rank": 5,
+   "title": "Show HN: Swiftplot – canvas charts that stay fast at a million points",
+   "url": "https://swiftplot.dev/",
+   "desc": "Show HN 新品首发",
+   "heat": "4 points · 0 comments",
+   "source": "Hacker News",
+   "board": "热榜",
+   "category": "热门产品",
+   "note": "用 canvas 画图表，数据量到百万级仍保持流畅，适合需要实时渲染大量点的场景。",
+   "scene": "做大数据可视化的前端开发者"
+  },
+  {
+   "rank": 5,
+   "title": "以后的顶尖科研会不会越来越依靠算力，AI 会不会发现新的科学规律？",
+   "url": "https://www.v2ex.com/t/1259054",
+   "desc": "看到这个新闻，Anthropic 的数学家莱文特·阿尔珀格借助 Claud，发现了一个黎曼猜想的证明方法，这套证明已经通过了 Lean 的形式化验证，但是阿尔珀格坦言说他自己都还没有吃透这个证明的全部数学原理。 现在 Anthropic 在证黎曼猜想，OpenAI 造蛋白质，Google 找新材料，这几家头部公司都没在单纯提升模型能力，而…",
+   "heat": "2 回复 · 17 天前发布 · V2EX 创意",
+   "source": "V2EX",
+   "board": "需求榜",
+   "category": "项目需求",
+   "note": "用户关心顶尖科研是否越来越依赖算力、AI 能否发现新规律，想讨论算力与科学发现的关系，可做成话题社区或深度内容栏目。",
+   "scene": "关注 AI 与科研的科技社区读者"
+  },
+  {
+   "rank": 5,
+   "title": "Why am I getting an error message when running my r code?",
+   "url": "https://stackoverflow.com/questions/80021126/why-am-i-getting-an-error-message-when-running-my-r-code",
+   "desc": "I'm receiving the following error message, while running the code below: Error: all(c(id_var, district_var, hc_var, zone_var) %in% names(dat)) is not TRUE\" stop…",
+   "heat": "63 浏览 · -6 赞 · 0 回答",
+   "source": "Stack Overflow",
+   "board": "需求榜",
+   "category": "项目需求",
+   "note": "用户跑 R 代码时报了变量名校验失败的错误，想弄清原因，本质是数据列名与预期不符，可做成 R 报错诊断助手。",
+   "scene": "用 R 做数据分析的科研人员"
+  },
+  {
+   "rank": 5,
+   "title": "纳指、标普500指数转涨",
+   "url": "https://www.huxiu.com/moment/1304020",
+   "desc": "美股三大指数走强，纳指、标普500指数转涨。截至目前，道琼斯指数跌0.11%，标普500指数涨0.04%，纳斯达克综合指数涨0.10%。",
+   "heat": "1 赞 · 虎嗅",
+   "source": "虎嗅",
+   "board": "热榜",
+   "category": "热门话题",
+   "note": "美股盘中纳指与标普500由跌转涨，道指仍小幅下跌，三大指数走势出现分化。",
+   "scene": "盯盘美股的投资者与财经编辑"
+  },
+  {
+   "rank": 5,
+   "title": "BrandPush.co",
+   "url": "https://betalist.com/startups/brandpush-co",
+   "desc": "Get your startup published on news sites trusted by Google and ChatGPT",
+   "heat": "Betalist 新品",
+   "source": "Betalist",
+   "board": "新品榜",
+   "category": "热门产品",
+   "note": "帮创业公司把内容发布到被搜索引擎和 AI 引用的新闻站点上，换取曝光和可信度。",
+   "scene": "需要提升曝光度的早期创业团队"
+  },
+  {
+   "rank": 6,
+   "title": "baidu/Unlimited-SVG",
+   "url": "https://huggingface.co/baidu/Unlimited-SVG",
+   "desc": "AI 模型 · image-text-to-text",
+   "heat": "趋势 480 · 2.9k likes · 33.2k 下载 · transformers / safetensors / deepseek_vl_v2",
+   "source": "Hugging Face",
+   "board": "热榜",
+   "category": "热门产品",
+   "note": "一个图像文本转文本的 AI 模型，从标题看偏向 SVG 相关生成任务。",
+   "scene": "做图形生成应用的开发者"
+  },
+  {
+   "rank": 6,
+   "title": "Show HN: A Mac app that gathers context from multiple places in one keystroke",
+   "url": "https://www.getpiky.com",
+   "desc": "Show HN 新品首发",
+   "heat": "3 points · 1 comments",
+   "source": "Hacker News",
+   "board": "热榜",
+   "category": "热门产品",
+   "note": "按一个快捷键就能从多个来源收集上下文信息，省去在多个应用间复制粘贴的步骤。",
+   "scene": "频繁切换应用找资料的人"
+  },
+  {
+   "rank": 6,
+   "title": "《宇宙级运动员》",
+   "url": "https://www.bilibili.com/video/BV1SqCYzMEZN",
+   "desc": "伤心欲茄222 · 日常",
+   "heat": "95万 播放 · 9.7万 点赞 · 1638 评论",
+   "source": "哔哩哔哩",
+   "board": "热榜",
+   "category": "热门话题",
+   "note": "B站日常类视频，标题带戏谑意味，从简介看是个人向的日常内容创作，具体题材需看视频本身。",
+   "scene": "浏览B站日常区内容的年轻用户"
+  },
+  {
+   "rank": 6,
+   "title": "NemesIIS: The Path to RCE in Microsoft IIS",
+   "url": "https://www.slcyber.io/research/nemesiis-writeup",
+   "desc": "技术社区热帖",
+   "heat": "8 points · 2 comments · security",
+   "source": "Lobsters",
+   "board": "热榜",
+   "category": "热门话题",
+   "note": "技术文章剖析微软IIS中一条通往远程代码执行的攻击路径，属安全研究方向的漏洞分析。",
+   "scene": "做渗透测试与漏洞研究的安全从业者"
+  },
+  {
+   "rank": 6,
+   "title": "How to mark individual prompt messages as \"system\"",
+   "url": "https://stackoverflow.com/questions/80021122/how-to-mark-individual-prompt-messages-as-system",
+   "desc": "I'm building both an MCP server (Python, FastMCP ) and the client that consumes it, so I control both ends. The server exposes prompts via prompts/list / prompt…",
+   "heat": "57 浏览 · -2 赞 · 0 回答",
+   "source": "Stack Overflow",
+   "board": "需求榜",
+   "category": "项目需求",
+   "note": "用户自建 MCP 服务端和客户端，想把单条提示消息标记成系统角色，属于协议层面的角色控制需求，可做成提示管理库。",
+   "scene": "开发 MCP 服务的 AI 应用工程师"
+  },
+  {
+   "rank": 6,
+   "title": "三星广告暗讽苹果折叠屏三星广告嘲讽iPhoneDuo内屏出线",
+   "url": "https://www.huxiu.com/moment/1304019",
+   "desc": "三星再投广告，嘲讽苹果 iPhone Duo“内屏出线”据科技媒体 Android Headlines 今天报道，三星在印尼市场投放了一段宣传视频，暗中嘲讽苹果 iPhone Duo 折叠手机的内屏故障。视频中 Galaxy Z Fold8和 iPhone Duo 并排放在一起，场景看起来像是某种音乐会或类似活动的场地。两部手机都被放在观…",
+   "heat": "虎嗅",
+   "source": "虎嗅",
+   "board": "热榜",
+   "category": "热门话题",
+   "note": "三星在印尼投放广告，把自家折叠屏与苹果iPhone Duo并排对比，暗讽后者内屏故障。",
+   "scene": "关注手机厂商营销与折叠屏竞争的人"
+  },
+  {
+   "rank": 7,
+   "title": "Show HN: See how much buying power your cash lost on essentials since 2015",
+   "url": "https://inflationtracker.io/",
+   "desc": "Show HN 新品首发",
+   "heat": "3 points · 3 comments",
+   "source": "Hacker News",
+   "board": "热榜",
+   "category": "热门产品",
+   "note": "用数据展示现金对必需品的购买力从 2015 年至今缩水了多少，直观感受通胀影响。",
+   "scene": "关心通胀和个人财务的人"
+  },
+  {
+   "rank": 7,
+   "title": "曝高市主动约见普京反被问有何目的",
+   "url": "https://www.toutiao.com/trending/7716790957785743370/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%221%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227716790957785743370%22%2C%22hot_board_impr_id%22%3A%2220261210001713A8E7F92A02688CAC1349%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E6%9B%9D%E9%AB%98%E5%B8%82%E4%B8%BB%E5%8A%A8%E7%BA%A6%E8%A7%81%E6%99%AE%E4%BA%AC%E5%8F%8D%E8%A2%AB%E9%97%AE%E6%9C%89%E4%BD%95%E7%9B%AE%E7%9A%84%22%7D&rank=&style_id=40132&topic_id=7716790957785743370",
+   "desc": "今日头条热榜事件",
+   "heat": "热度 1997万",
+   "source": "今日头条",
+   "board": "热榜",
+   "category": "热门话题",
+   "note": "有消息称高市主动约见普京，反被对方追问目的，涉及日俄互动，具体细节以官方表态为准。",
+   "scene": "关注日俄关系与东北亚外交的读者"
+  },
+  {
+   "rank": 7,
+   "title": "How to get the fully qualified target name of a lazy import proxy",
+   "url": "https://stackoverflow.com/questions/80021120/how-to-get-the-fully-qualified-target-name-of-a-lazy-import-proxy",
+   "desc": "Python 3.15 introduced lazy imports . Lazily imported modules and module attributes are represented by proxies of type types.LazyImportType . Since proxies are…",
+   "heat": "48 浏览 · 0 赞 · 0 回答",
+   "source": "Stack Overflow",
+   "board": "需求榜",
+   "category": "项目需求",
+   "note": "用户想拿到 Python 3.15 惰性导入代理背后真正的完整模块名，属于新特性下的反射难题，可做成兼容工具或封装函数。",
+   "scene": "写 Python 工具库的开发者"
+  },
+  {
+   "rank": 7,
+   "title": "美股纳指低开0.3%，加密货币概念股走强",
+   "url": "https://www.huxiu.com/moment/1304018",
+   "desc": "美股三大指数集体低开，道琼斯指数跌0.30%，标普500指数跌0.28%，纳斯达克综合指数跌0.32%。加密货币概念股走强，Coinbase涨超6%，Circle涨超7%，Strategy涨超5%。美股“科技七巨头”多数下跌，苹果股价下跌0.64%，微软股价下跌2.29%，谷歌-C股价下跌0.14%，英伟达股价上涨0.13%，亚马逊股价上…",
+   "heat": "虎嗅",
+   "source": "虎嗅",
+   "board": "热榜",
+   "category": "热门话题",
+   "note": "美股开盘纳指低开，加密货币概念股逆势走强，科技巨头多数下跌，微软跌幅居前。",
+   "scene": "关注美股与加密板块的投资者"
+  },
+  {
+   "rank": 8,
+   "title": "院士：氘氘聚变才是人类的终极能源",
+   "url": "https://www.toutiao.com/trending/7717157016841797674/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%220%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227717157016841797674%22%2C%22hot_board_impr_id%22%3A%2220261210001713A8E7F92A02688CAC1349%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E9%99%A2%E5%A3%AB%EF%BC%9A%E6%B0%98%E6%B0%98%E8%81%9A%E5%8F%98%E6%89%8D%E6%98%AF%E4%BA%BA%E7%B1%BB%E7%9A%84%E7%BB%88%E6%9E%81%E8%83%BD%E6%BA%90%22%7D&rank=&style_id=40132&topic_id=7717157016841797674",
+   "desc": "new",
+   "heat": "热度 1807万",
+   "source": "今日头条",
+   "board": "热榜",
+   "category": "热门话题",
+   "note": "有院士提出氘氘聚变才是人类终极能源，从标题看是对聚变技术路线的判断，涉及能源长期方向。",
+   "scene": "关注核聚变与未来能源的研究者"
+  },
+  {
+   "rank": 8,
+   "title": "Deriving Transducers",
+   "url": "https://jnkr.tech/blog/deriving-transducers",
+   "desc": "技术社区热帖",
+   "heat": "3 points · 0 comments · plt",
+   "source": "Lobsters",
+   "board": "热榜",
+   "category": "热门话题",
+   "note": "技术社区讨论如何推导转换器（transducer），从标题看偏向函数式编程与自动机理论，属硬核技术话题。",
+   "scene": "研究函数式编程与算法理论开发者"
+  },
+  {
+   "rank": 8,
+   "title": "在 apple 官网美区礼品卡已经无法购买，付款时用招商 visa 卡提示验证失败，是我自己这样吗，大家还能买吗",
+   "url": "https://www.v2ex.com/t/1263221",
+   "desc": "昨天晚上 12 月 9 号想买点美区礼品卡，兑换 appstore 充下会员呢，结果发现 apple 美区礼品卡买不了了，付款不通过，试了好几次，国外支付也解锁了还是买不了。所以这是 apple 下场封禁了吗，不让中国买 ![截图](https://image-preview-10859.app.workbuddy.host/screen…",
+   "heat": "54 回复 · 程序员",
+   "source": "V2EX",
+   "board": "热榜",
+   "category": "热门话题",
+   "note": "有用户反映在苹果美区官网买礼品卡时招商Visa卡验证失败，怀疑是否被限制，属个人支付体验的求助。",
+   "scene": "常买海外区礼品卡的苹果用户"
+  },
+  {
+   "rank": 8,
+   "title": "银河通用王鹤，发声！",
+   "url": "https://www.huxiu.com/moment/1304017",
+   "desc": "在银河通用2026全球生态大会上，创始人王鹤称，2028年将迎来具身智能的“ChatGPT时刻”，对标数字智能领域2022年ChatGPT的发布。他认为，该时刻的核心标志是通用能力达到新台阶，并非行业终点，也不代表所有能力全面超越人类。一旦抵达这一里程碑，行业应用将迎来爆发式加速。 基于此，王鹤预计，2028年可实现一万台人形机器人自主部…",
+   "heat": "虎嗅",
+   "source": "虎嗅",
+   "board": "热榜",
+   "category": "热门话题",
+   "note": "银河通用创始人王鹤称2028年将迎来具身智能的“ChatGPT时刻”，并预计届时可部署一万台人形机器人。",
+   "scene": "关注人形机器人与具身智能的从业者"
+  },
+  {
+   "rank": 9,
+   "title": "Show HN: Rosetta – RL-trained binary decompilation via differential fuzzing",
+   "url": "https://rosetta.rcx86.me/",
+   "desc": "Show HN 新品首发",
+   "heat": "2 points · 0 comments",
+   "source": "Hacker News",
+   "board": "热榜",
+   "category": "热门产品",
+   "note": "用强化学习结合差分模糊测试做二进制反编译，目标是还原出更接近源码的逻辑。",
+   "scene": "做逆向工程和安全分析的研究者"
+  },
+  {
+   "rank": 9,
+   "title": "女孩丢了95元生活费到派出所求助",
+   "url": "https://www.toutiao.com/trending/7717116128201065010/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%226%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227717116128201065010%22%2C%22hot_board_impr_id%22%3A%2220261210001713A8E7F92A02688CAC1349%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E5%A5%B3%E5%AD%A9%E4%B8%A2%E4%BA%8695%E5%85%83%E7%94%9F%E6%B4%BB%E8%B4%B9%E5%88%B0%E6%B4%BE%E5%87%BA%E6%89%80%E6%B1%82%E5%8A%A9%22%7D&rank=&style_id=40132&topic_id=7717116128201065010",
+   "desc": "new",
+   "heat": "热度 1635万",
+   "source": "今日头条",
+   "board": "热榜",
+   "category": "热门话题",
+   "note": "一名女孩丢失95元生活费后到派出所求助，属基层民生小事，因金额小而引发关注。",
+   "scene": "关注社会民生新闻的普通读者"
+  },
+  {
+   "rank": 9,
+   "title": "佬们，领导让我写一个项目管理系统，把商机-售前-交付-售后全串起来",
+   "url": "https://www.v2ex.com/t/1263357",
+   "desc": "感觉好他妈复杂啊，脑壳想要想破了",
+   "heat": "52 回复 · 程序员",
+   "source": "V2EX",
+   "board": "热榜",
+   "category": "热门话题",
+   "note": "有开发者在论坛吐槽领导要求写一套打通商机、售前、交付、售后的项目管理系统，觉得复杂度很高。",
+   "scene": "做企业系统开发的后端与全栈工程师"
+  },
+  {
+   "rank": 9,
+   "title": "美股开盘：美股三大指数集体低开",
+   "url": "https://www.huxiu.com/moment/1304016",
+   "desc": "美股三大指数集体低开，标普500指数跌0.33%，道指跌0.28%，纳指跌0.41%。大型科技股方面，特斯拉跌1.18%，微软跌2.15%，SpaceX跌2.33%。中概股方面，京东涨1.72%，携程涨1.66%，阿里巴巴涨1.60%，拼多多涨1.40%，网易涨1.33%。",
+   "heat": "虎嗅",
+   "source": "虎嗅",
+   "board": "热榜",
+   "category": "热门话题",
+   "note": "美股三大指数集体低开，标普、道指、纳指均下跌，特斯拉与微软走弱，部分中概股逆势上涨。",
+   "scene": "关注美股开盘与中概股走势的投资者"
+  },
+  {
+   "rank": 9,
+   "title": "Rae",
+   "url": "https://betalist.com/startups/rae",
+   "desc": "Build deterministic, evidence-backed decision models your agents can trust",
+   "heat": "Betalist 新品",
+   "source": "Betalist",
+   "board": "新品榜",
+   "category": "热门产品",
+   "note": "构建可复现、有证据支撑的决策模型，让 AI 代理的决策过程可追溯、可信赖。",
+   "scene": "需要审计 AI 决策依据的团队"
+  },
+  {
+   "rank": 9,
+   "title": "TurnShift",
+   "url": "https://www.uneed.best/product/turnshift",
+   "desc": "Google Calendar, for teams",
+   "heat": "39 票 · Project Management / Calendar · Uneed",
+   "source": "Uneed",
+   "board": "新品榜",
+   "category": "热门产品",
+   "note": "把 Google 日历做成面向团队的样子，方便多人协调排班和日程。",
+   "scene": "需要共享排班的团队"
+  },
+  {
+   "rank": 10,
+   "title": "Show HN: Orbital – Electron Customization Pipeline",
+   "url": "https://orbital.ooo",
+   "desc": "When building an advanced desktop app with Electron, sooner or later you'll run into a bug or need to customize some built-in behavior that requires diving into Electron'…",
+   "heat": "2 points · 0 comments",
+   "source": "Hacker News",
+   "board": "热榜",
+   "category": "热门产品",
+   "note": "一套 Electron 定制流程，帮开发者在遇到内置行为问题时深入修改框架本身。",
+   "scene": "用 Electron 做桌面应用的开发者"
+  },
+  {
+   "rank": 10,
+   "title": "Kodak Revives Microfilm for Long-Term Records Preservation",
+   "url": "https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/",
+   "desc": "Hacker News 首页",
+   "heat": "344 points · 151 comments",
+   "source": "Hacker News",
+   "board": "热榜",
+   "category": "热门话题",
+   "note": "柯达重新推出微缩胶片，用于长期保存档案记录。在数字存储易损坏、格式易过时的背景下，这种老技术因寿命长、不依赖软件而重新被看重。",
+   "scene": "关注档案数字化与长期数据保存的从业者"
+  },
+  {
+   "rank": 10,
+   "title": "医生：35岁以后建议每年1次颈动脉超声",
+   "url": "https://www.toutiao.com/trending/7716895771635106314/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%226%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227716895771635106314%22%2C%22hot_board_impr_id%22%3A%2220261210001713A8E7F92A02688CAC1349%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E5%8C%BB%E7%94%9F%EF%BC%9A35%E5%B2%81%E4%BB%A5%E5%90%8E%E5%BB%BA%E8%AE%AE%E6%AF%8F%E5%B9%B41%E6%AC%A1%E9%A2%88%E5%8A%A8%E8%84%89%E8%B6%85%E5%A3%B0%22%7D&rank=&style_id=40132&topic_id=7716895771635106314",
+   "desc": "今日头条热榜事件",
+   "heat": "热度 1479万",
+   "source": "今日头条",
+   "board": "热榜",
+   "category": "热门话题",
+   "note": "有医生建议35岁后每年做一次颈动脉超声，用于及早发现血管斑块等隐患。这提醒中年人群把心脑血管筛查纳入日常体检。",
+   "scene": "35岁以上关注心脑血管健康的人群"
+  },
+  {
+   "rank": 10,
+   "title": "【流浪地球3丨「蚂蚁」片段】「蚂蚁」搬家了，我们春节见！",
+   "url": "https://www.bilibili.com/video/BV16XChzJEDN",
+   "desc": "电影流浪地球 · 预告·资讯",
+   "heat": "156万 播放 · 12万 点赞 · 1.8万 评论",
+   "source": "哔哩哔哩",
+   "board": "热榜",
+   "category": "热门话题",
+   "note": "流浪地球官方放出第三部中「蚂蚁」片段的预告，并预告春节档上映。对科幻影迷来说，这是新作临近的信号。",
+   "scene": "关注国产科幻电影的影迷和影视从业者"
+  },
+  {
+   "rank": 10,
+   "title": "Post-Quantum Cryptography for Engineers (RFC 9958)",
+   "url": "https://www.rfc-editor.org/rfc/rfc9958.html",
+   "desc": "技术社区热帖",
+   "heat": "2 points · 0 comments · cryptography",
+   "source": "Lobsters",
+   "board": "热榜",
+   "category": "热门话题",
+   "note": "一份面向工程师的后量子密码技术文档，讲如何应对未来量子计算对现有加密的威胁。随着量子技术推进，密码迁移正成为工程实践议题。",
+   "scene": "做安全与加密系统开发的工程师"
+  },
+  {
+   "rank": 10,
+   "title": "中金菜鸟REIT完成不动产项目公司吸收合并",
+   "url": "https://www.huxiu.com/moment/1304015",
+   "desc": "12月9日，中金菜鸟仓储物流封闭式基础设施证券投资基金（简称“中金菜鸟REIT”）公告，其不动产项目公司吸收合并对应SPV公司事宜已全部完成工商登记。截至2026年12月8日，SPV公司已取得合并注销证明，项目公司存续并分别承继各自对应SPV公司的全部资产、负债等，股东变更为中国国际金融股份有限公司。",
+   "heat": "虎嗅",
+   "source": "虎嗅",
+   "board": "热榜",
+   "category": "热门话题",
+   "note": "中金菜鸟REIT公告，其不动产项目公司吸收合并对应SPV公司已完成工商登记，资产与负债由项目公司承继。这是仓储物流REIT运作中的一次结构整合。",
+   "scene": "关注REITs与不动产金融的投资者和从业者"
+  }
+ ]
+}
