@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-10T22:32:16+08:00",
+ "updated_at": "2026-12-10T23:57:56+08:00",
  "window_days": 30,
  "since": "2026-11-11",
  "switches": {
@@ -29,7 +29,7 @@
  "totals": {
   "sources": 22,
   "enabled": 22,
-  "collected": 3338,
+  "collected": 3340,
   "error_sources": 3
  },
  "sources": [
@@ -647,7 +647,7 @@
    "last_date": null,
    "last_count": 0,
    "recent": [],
-   "last_error": "抓取失败 https://greasyfork.org/en/scripts?sort=hot (HTTP 403 (len=5506))",
+   "last_error": "抓取失败 https://greasyfork.org/en/scripts?sort=hot (HTTP 403 (len=5515))",
    "last_error_date": "2026-12-10",
    "error_count": 38,
    "carried": 0
@@ -1333,14 +1333,14 @@
    "name": "Lobsters",
    "category": "热门话题",
    "enabled": true,
-   "collected": 252,
+   "collected": 253,
    "days_active": 29,
    "last_date": "2026-12-10",
-   "last_count": 9,
+   "last_count": 10,
    "recent": [
     {
      "date": "2026-12-10",
-     "count": 9
+     "count": 10
     },
     {
      "date": "2026-12-09",
@@ -1597,14 +1597,14 @@
    "name": "V2EX",
    "category": "项目需求",
    "enabled": true,
-   "collected": 21,
+   "collected": 22,
    "days_active": 12,
    "last_date": "2026-12-10",
-   "last_count": 3,
+   "last_count": 4,
    "recent": [
     {
      "date": "2026-12-10",
-     "count": 3
+     "count": 4
     },
     {
      "date": "2026-12-09",
