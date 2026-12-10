@@ -1,0 +1,628 @@
+{
+ "date": "2026-12-11",
+ "period": "daily",
+ "generated_at": "2026-12-11T01:54:29+08:00",
+ "count": 40,
+ "sources": {
+  "Hacker News": 6,
+  "App Store": 1,
+  "Stack Overflow": 5,
+  "w2solo": 7,
+  "虎嗅": 5,
+  "哔哩哔哩": 6,
+  "Betalist": 1,
+  "Uneed": 1,
+  "Firefox 插件": 1,
+  "今日头条": 2,
+  "掘金": 1,
+  "Lobsters": 2,
+  "36氪": 1,
+  "V2EX": 1
+ },
+ "dedupe": {
+  "window_days": 7,
+  "checked": 965,
+  "removed": 206
+ },
+ "errors": [
+  "GreasyFork: 抓取失败 https://greasyfork.org/en/scripts?sort=hot (HTTP 403 (len=5528))"
+ ],
+ "summaries": [
+  {
+   "category": "热门产品",
+   "source": "App Store",
+   "count": 1,
+   "text": "1 条 · 榜首「frenzy - friends only」免费榜 第 1 名 · 高频：apps(1)、fire(1)、frenzy(1)"
+  },
+  {
+   "category": "热门产品",
+   "source": "Betalist",
+   "count": 1,
+   "text": "1 条 · 榜首「Jaah」Betalist 新品 · 高频：agents(1)、delegate(1)、engineering(1)"
+  },
+  {
+   "category": "热门产品",
+   "source": "Firefox 插件",
+   "count": 1,
+   "text": "1 条 · 榜首「CYBERSHOKE - FACEIT Steam Addon」日均用户 1.1k · 周下载 2.1k · ★5.0 · 高频：addon(1)、balance(1)、bans(1)"
+  },
+  {
+   "category": "热门产品",
+   "source": "Hacker News",
+   "count": 3,
+   "text": "3 条 · 榜首「Show HN: Fennec – Open-source, self-hostable」7 points · 3 comments · 高频：live(2)、monitors(2)"
+  },
+  {
+   "category": "热门产品",
+   "source": "Uneed",
+   "count": 1,
+   "text": "1 条 · 榜首「Sevidesk」19 票 · Chatbots / Knowledge Bases · Uneed · 高频：ai-powered(1)、chatbots(1)、customer(1)"
+  },
+  {
+   "category": "热门产品",
+   "source": "w2solo",
+   "count": 4,
+   "text": "4 条 · 榜首「Classic·Taptopzone ｜ 经典游戏空间 - 经典免费在线游戏平台」50 浏览 · 新作品 · 高频：api(2)"
+  },
+  {
+   "category": "热门话题",
+   "source": "36氪",
+   "count": 1,
+   "text": "1 条 · 榜首「AI进工厂，为什么赢家反而可能是“最传统”的制造企业？」10 收藏 · 潘薪岑 · 36氪 · 高频：为什么赢家反而可能是(1)、最传统(1)、氪商业科技热文(1)"
+  },
+  {
+   "category": "热门话题",
+   "source": "Hacker News",
+   "count": 3,
+   "text": "3 条 · 榜首「Qwen-SVG」407 points · 63 comments · 高频：apple(1)、apps(1)、auth(1)"
+  },
+  {
+   "category": "热门话题",
+   "source": "Lobsters",
+   "count": 2,
+   "text": "2 条 · 榜首「Rebuild What, Exactly?」12 points · 0 comments · ai / ios / mac · 高频：exactly(1)、mls(1)、post-quantum(1)"
+  },
+  {
+   "category": "热门话题",
+   "source": "V2EX",
+   "count": 1,
+   "text": "1 条 · 榜首「免费开源的 V2EX 客户端上架了」58 回复 · 分享创造 · 高频：appstore(1)、v2ex(1)、不包含国区(1)"
+  },
+  {
+   "category": "热门话题",
+   "source": "w2solo",
+   "count": 3,
+   "text": "3 条 · 榜首「Telegram 登录收不到验证码？手把手教你跳过 SMSFee，低成本搞定 TG 登录」153 浏览 · 社区热议 · 高频：电报小子(2)"
+  },
+  {
+   "category": "热门话题",
+   "source": "今日头条",
+   "count": 2,
+   "text": "2 条 · 榜首「小米18起售价5499元」热度 1109万 · 高频：大量印度民众排队申请赴华签证(1)、起售价(1)"
+  },
+  {
+   "category": "热门话题",
+   "source": "哔哩哔哩",
+   "count": 6,
+   "text": "6 条 · 榜首「低 智 商 王 子」77万 播放 · 4.3万 点赞 · 725 评论 · 高频：luminasymph(1)、伤心欲茄(1)、依旧灯下黑(1)"
+  },
+  {
+   "category": "热门话题",
+   "source": "掘金",
+   "count": 1,
+   "text": "1 条 · 榜首「为什么越来越多人用Kong？」热度 216 · 329 阅读 · 4 赞 · 高频：kong(1)、为什么越来越多人用(1)、掘金技术热文(1)"
+  },
+  {
+   "category": "热门话题",
+   "source": "虎嗅",
+   "count": 5,
+   "text": "5 条 · 榜首「Meta宣布推出大脑感知解码器，可通过脑部扫描重建人眼所见画面」1 赞 · 虎嗅 · 高频：meta(3)、deepseek(2)、synthid(2)"
+  },
+  {
+   "category": "项目需求",
+   "source": "Stack Overflow",
+   "count": 5,
+   "text": "5 条 · 榜首「OxyPlot PNG saved to PowerPoint has black ba」30 浏览 · 0 赞 · 1 回答 · 高频：back(3)、dict(3)、function(3)"
+  },
+  {
+   "category": "热门产品",
+   "source": "全部",
+   "count": 11,
+   "text": "11 条 · 榜首「frenzy - friends only」免费榜 第 1 名 · 高频：我的作品(4)、steam(3)、api(2) · 覆盖 App Store、Betalist、Firefox 插件、Hacker News、Uneed、w2solo"
+  },
+  {
+   "category": "热门话题",
+   "source": "全部",
+   "count": 24,
+   "text": "24 条 · 榜首「Telegram 登录收不到验证码？手把手教你跳过 SMSFee，低成本搞定 TG 登录」153 浏览 · 社区热议 · 高频：meta(3)、聊天讨论(3)、deepseek(2) · 覆盖 36氪、Hacker News、Lobsters、V2EX、w2solo、今日头条、哔哩哔哩、掘金、虎嗅"
+  },
+  {
+   "category": "项目需求",
+   "source": "全部",
+   "count": 5,
+   "text": "5 条 · 榜首「OxyPlot PNG saved to PowerPoint has black ba」30 浏览 · 0 赞 · 1 回答 · 高频：back(3)、dict(3)、function(3) · 覆盖 Stack Overflow"
+  }
+ ],
+ "items": [
+  {
+   "rank": 1,
+   "title": "Show HN: Fennec – Open-source, self-hostable home for any coding agent",
+   "url": "https://runfennec.com/",
+   "desc": "Show HN 新品首发",
+   "heat": "7 points · 3 comments",
+   "source": "Hacker News",
+   "board": "热榜",
+   "category": "热门产品",
+   "note": "把各种编程智能体统一收进一个自托管入口，代码和数据留在自己机器上，适合在意隐私、不想被单一平台锁定的开发者。",
+   "scene": "自建服务、重视数据隐私的开发者"
+  },
+  {
+   "rank": 1,
+   "title": "frenzy - friends only",
+   "url": "https://apps.apple.com/us/app/frenzy-friends-only/id6753807741",
+   "desc": "Fire Apps Ltd",
+   "heat": "免费榜 第 1 名",
+   "source": "App Store",
+   "board": "免费榜（美国）",
+   "category": "热门产品",
+   "note": "从标题看，是一款只对好友开放的社交应用，内容不对外公开，主打小圈子分享而非陌生人社交。",
+   "scene": "想和熟人小范围分享动态的用户"
+  },
+  {
+   "rank": 1,
+   "title": "OxyPlot PNG saved to PowerPoint has black background obscuring axes",
+   "url": "https://stackoverflow.com/questions/80022379/oxyplot-png-saved-to-powerpoint-has-black-background-obscuring-axes",
+   "desc": "I have an application that creates plots with OxyPlot and saves the plots to PNG or PowerPoint. After upgrading from .NET Framework 4.7 to .NET 8, this function…",
+   "heat": "30 浏览 · 0 赞 · 1 回答",
+   "source": "Stack Overflow",
+   "board": "需求榜",
+   "category": "项目需求",
+   "note": "把图表导出成图片贴进 PPT 后背景变黑、坐标轴被盖住，多半是升级到 .NET 8 后渲染或透明通道处理变了，需要让导出的 PNG 保持正常背景。",
+   "scene": "维护老项目升级框架的 .NET 开发者"
+  },
+  {
+   "rank": 1,
+   "title": "Telegram 登录收不到验证码？手把手教你跳过 SMSFee，低成本搞定 TG 登录",
+   "url": "https://w2solo.com/topics/8802",
+   "desc": "聊天讨论 · 作者 电报小子",
+   "heat": "153 浏览 · 社区热议",
+   "source": "w2solo",
+   "board": "热榜",
+   "category": "热门话题",
+   "note": "Telegram登录卡在验证码环节的人不少，这篇讲绕开收费短信通道、用更低成本完成登录的实操思路。",
+   "scene": "常使用Telegram的跨境沟通与出海从业者"
+  },
+  {
+   "rank": 1,
+   "title": "Meta宣布推出大脑感知解码器，可通过脑部扫描重建人眼所见画面",
+   "url": "https://www.huxiu.com/moment/1304319",
+   "desc": "Meta首席人工智能官汪滔发文宣布，Meta超级智能实验室旗下大脑与人工智能研究团队推出大脑感知解码器（Brain Perception Decoder），仅凭人们观看画面时的磁共振成像（MRI）扫描数据，即可精准重建其所看到的内容。汪滔称，这是一项真正的技术突破，人类正在进入由人工智能驱动的神经科学黄金时代。",
+   "heat": "1 赞 · 虎嗅",
+   "source": "虎嗅",
+   "board": "热榜",
+   "category": "热门话题",
+   "note": "Meta称仅凭人看画面时的核磁扫描就能重建所见内容，若成立，脑机接口与神经科学研究的想象空间会被重新打开。",
+   "scene": "关注脑机接口与AI前沿的研究者和投资人"
+  },
+  {
+   "rank": 2,
+   "title": "低 智 商 王 子",
+   "url": "https://www.bilibili.com/video/BV1ESCizoEAp",
+   "desc": "LuminaSymph · 鬼畜剧场",
+   "heat": "77万 播放 · 4.3万 点赞 · 725 评论",
+   "source": "哔哩哔哩",
+   "board": "热榜",
+   "category": "热门话题",
+   "note": "B站鬼畜区拿“王子”形象做二次剪辑的整活作品，属于平台常见的娱乐向创作，热度来自玩梗。",
+   "scene": "喜欢鬼畜二创的B站年轻用户"
+  },
+  {
+   "rank": 2,
+   "title": "Bash negated extended pattern Parameter Substitution swallows first char",
+   "url": "https://stackoverflow.com/questions/80022378/bash-negated-extended-pattern-parameter-substitution-swallows-first-char",
+   "desc": "When trying to filter out non-conflicting Git changes in an array via Pattern Substitution / extglob , this basically works with a simple negation filter, but t…",
+   "heat": "14 浏览 · -2 赞 · 0 回答",
+   "source": "Stack Overflow",
+   "board": "需求榜",
+   "category": "项目需求",
+   "note": "用 Bash 的扩展模式做参数替换来过滤数组时，取反写法会把第一个字符一起吃掉，需要找到正确的写法或绕开这个坑。",
+   "scene": "写 Shell 脚本处理 Git 变更列表的运维和开发者"
+  },
+  {
+   "rank": 2,
+   "title": "谷歌表示，SynthID检测器现已可检查图像、视频和音频中的C2PA内容凭证及SynthID水印，面向公司及合作伙伴",
+   "url": "https://www.huxiu.com/moment/1304318",
+   "desc": "虎嗅 24 小时动态",
+   "heat": "虎嗅",
+   "source": "虎嗅",
+   "board": "热榜",
+   "category": "热门话题",
+   "note": "谷歌的SynthID检测器现在能同时识别图像、视频、音频里的内容凭证和水印，对判断素材是否AI生成多了一层依据。",
+   "scene": "做内容审核与AI合规的从业者"
+  },
+  {
+   "rank": 3,
+   "title": "Custom UIControl slider triggers the back swipe in iOS 26",
+   "url": "https://stackoverflow.com/questions/80022372/custom-uicontrol-slider-triggers-the-back-swipe-in-ios-26",
+   "desc": "My custom slider (a UIControl subclass) triggers the navigation back swipe when I drag its thumb to the right on iOS 26. Before iOS 26 the back swipe only worke…",
+   "heat": "22 浏览 · 1 赞 · 2 回答",
+   "source": "Stack Overflow",
+   "board": "需求榜",
+   "category": "项目需求",
+   "note": "自己写的滑块控件在 iOS 26 上拖动时误触发了页面返回手势，需要在控件里处理手势冲突，让拖动和返回滑动互不干扰。",
+   "scene": "做 iOS 自定义控件的移动端开发者"
+  },
+  {
+   "rank": 3,
+   "title": "DeepSeek谋IPO 估值或冲破1.6万亿超越阿里巴巴",
+   "url": "https://www.huxiu.com/moment/1304317",
+   "desc": "①尽管技术声量举世瞩目，但DeepSeek的商业化仍处于早期阶段，这也是2500亿美元估值面临的核心考验。②若相关上市传闻落地，将对国内大模型估值形成很强的参照体系，带动产业链上下游的价值重估。",
+   "heat": "虎嗅",
+   "source": "虎嗅",
+   "board": "热榜",
+   "category": "热门话题",
+   "note": "传闻DeepSeek筹备上市、估值可能冲到两千多亿美元，但其商业化仍在早期，这个数字能否站住是核心看点。",
+   "scene": "关注大模型赛道的一二级市场投资人"
+  },
+  {
+   "rank": 3,
+   "title": "Jaah",
+   "url": "https://betalist.com/startups/jaah",
+   "desc": "Delegate engineering work to AI agents with reviews, records, and rules",
+   "heat": "Betalist 新品",
+   "source": "Betalist",
+   "board": "新品榜",
+   "category": "热门产品",
+   "note": "把工程任务派给 AI 智能体执行，同时用评审、记录和规则约束过程，让自动化干活有据可查、可回退。",
+   "scene": "需要把开发任务外包给 AI 的工程团队"
+  },
+  {
+   "rank": 4,
+   "title": "Does ipykernel run the code from Jupyter Notebook?",
+   "url": "https://stackoverflow.com/questions/80022371/does-ipykernel-run-the-code-from-jupyter-notebook",
+   "desc": "I am new to Jupyter Notebooks and trying to understand how kernels work and how the code is executed. The thing is that in the majority of forums it is said tha…",
+   "heat": "19 浏览 · 1 赞 · 1 回答",
+   "source": "Stack Overflow",
+   "board": "需求榜",
+   "category": "项目需求",
+   "note": "刚接触 Jupyter 的人想搞清楚代码到底是不是由 ipykernel 执行、内核在其中扮演什么角色，需要把执行流程讲明白。",
+   "scene": "刚上手 Jupyter Notebook 的数据分析新手"
+  },
+  {
+   "rank": 4,
+   "title": "鄂州长江大桥今天通车运营",
+   "url": "https://www.huxiu.com/moment/1304316",
+   "desc": "11日，连接湖北省黄冈市与鄂州市的鄂州长江大桥建成通车，大桥是国内首次采用不同垂度四主缆建设的悬索桥，上层是高速公路，下层是普通公路。大桥作为鄂州花湖国际机场的配套工程，实现了空港与陆港功能整合。鄂州长江大桥是大广高速公路通道的重要组成部分，与长江黄金水道、京九铁路以及沪渝、福银、汉鄂等多条高速有机衔接，既是区域交通大通道，也是武汉都市圈…",
+   "heat": "虎嗅",
+   "source": "虎嗅",
+   "board": "热榜",
+   "category": "热门话题",
+   "note": "鄂州长江大桥通车，是国内首座采用不同垂度四主缆的悬索桥，上下层分跑高速和普通公路，还承担花湖机场的空港陆港衔接。",
+   "scene": "关注区域交通与基建进展的从业者"
+  },
+  {
+   "rank": 5,
+   "title": "Show HN: Needle Live Monitors, a benchmark for real-time tracking of web topics",
+   "url": "https://github.com/keenableai/needle-live-monitors",
+   "desc": "I work at Keenable (joined 3 weeks ago, before that applied AI at Revolut). We built Live Monitors: describe a topic, get new pages pushed as they're published. To compar…",
+   "heat": "4 points · 0 comments",
+   "source": "Hacker News",
+   "board": "热榜",
+   "category": "热门产品",
+   "note": "描述一个话题，就能在新页面发布时收到推送，相当于给实时追踪网页内容做的基准测试工具。",
+   "scene": "需要盯特定话题新动态的研究者"
+  },
+  {
+   "rank": 5,
+   "title": "《宇宙级运动员》",
+   "url": "https://www.bilibili.com/video/BV1SqCYzMEZN",
+   "desc": "伤心欲茄222 · 日常",
+   "heat": "193万 播放 · 18万 点赞 · 2898 评论",
+   "source": "哔哩哔哩",
+   "board": "热榜",
+   "category": "热门话题",
+   "note": "B站日常区一条以“宇宙级运动员”为题的短视频，属于生活记录类内容，具体看点需看视频本身。",
+   "scene": "浏览B站日常分区的普通用户"
+  },
+  {
+   "rank": 5,
+   "title": "How to apply a function to a Dict?",
+   "url": "https://stackoverflow.com/questions/80022363/how-to-apply-a-function-to-a-dict",
+   "desc": "I have a Dict with some elements in it, and I'd like to apply some function f to the values of this Dict . If I had an vector, I could use the . to vectorize th…",
+   "heat": "96 浏览 · 1 赞 · 2 回答",
+   "source": "Stack Overflow",
+   "board": "需求榜",
+   "category": "项目需求",
+   "note": "想对字典里的每个值统一套用一个函数，像向量那样逐元素处理，需要找到字典场景下对应的写法。",
+   "scene": "用 Julia 做数据处理的新手"
+  },
+  {
+   "rank": 5,
+   "title": "跨境多账号运营，踩过的风控大坑，和大家聊聊环境隔离",
+   "url": "https://w2solo.com/topics/8784",
+   "desc": "聊天讨论 · 作者 电报小子",
+   "heat": "54 浏览 · 社区热议",
+   "source": "w2solo",
+   "board": "热榜",
+   "category": "热门话题",
+   "note": "做跨境多账号运营的人常栽在风控上，这篇聊的是账号环境隔离的踩坑经验，属于实操层面的避雷分享。",
+   "scene": "跨境电商与海外投放运营人员"
+  },
+  {
+   "rank": 5,
+   "title": "南京一女子遭遇“电梯惊魂”：电梯在9楼和10楼间自动升降、猛烈晃动；女子就医确诊心悸发作，向物业索赔医药费误工费被拒",
+   "url": "https://www.huxiu.com/moment/1304315",
+   "desc": "晚上回家遭遇电梯惊魂，女子出现胸闷伴手脚发麻，就医被诊断为心悸发作，向物业索赔被拒。 12月10日，芮女士告诉红星新闻记者，她家住南京万科尚都荟花园公寓B栋，12月7日晚乘电梯快到10楼时，电梯突然猛烈晃动，在9楼和10楼间自动升降。雨花台区市场监督管理局工作人员证实，电梯确实存在晃动，并在9楼和10楼间往复，目前已报修维护。 芮女士表示…",
+   "heat": "虎嗅",
+   "source": "虎嗅",
+   "board": "热榜",
+   "category": "热门话题",
+   "note": "南京一女子乘电梯时遇轿厢在两层间反复升降和剧烈晃动，就医确诊心悸，向物业索赔被拒，监管部门已确认故障并报修。",
+   "scene": "关注住宅电梯安全与物业责任的业主"
+  },
+  {
+   "rank": 5,
+   "title": "Sevidesk",
+   "url": "https://www.uneed.best/product/sevidesk",
+   "desc": "AI-powered customer support with flat pricing, chatbots, and integrations",
+   "heat": "19 票 · Chatbots / Knowledge Bases · Uneed",
+   "source": "Uneed",
+   "board": "新品榜",
+   "category": "热门产品",
+   "note": "AI 客服工具，主打固定价格、聊天机器人和各类集成，帮企业用统一成本接住客户咨询。",
+   "scene": "想控制客服成本的中小企业"
+  },
+  {
+   "rank": 6,
+   "title": "Qwen-SVG",
+   "url": "https://github.com/QwenLM/Qwen-SVG",
+   "desc": "Hacker News 首页",
+   "heat": "407 points · 63 comments",
+   "source": "Hacker News",
+   "board": "热榜",
+   "category": "热门话题",
+   "note": "技术社区首页出现Qwen-SVG相关条目，从名称看与通义千问在SVG生成方向的工作有关，具体内容需看原文。",
+   "scene": "跟进开源模型动态的AI开发者"
+  },
+  {
+   "rank": 6,
+   "title": "依旧灯下黑！原神大纲发力！命运的织机关乎于双子的未来！？",
+   "url": "https://www.bilibili.com/video/BV1MmCvzgEJp",
+   "desc": "阿年原神 · 手机游戏",
+   "heat": "51万 播放 · 4.3万 点赞 · 1853 评论",
+   "source": "哔哩哔哩",
+   "board": "热榜",
+   "category": "热门话题",
+   "note": "原神玩家围绕剧情大纲和“命运的织机”与双子命运的关系做推测，属于游戏剧情向的解读内容。",
+   "scene": "关注原神剧情考据的玩家"
+  },
+  {
+   "rank": 6,
+   "title": "Solo Founder Ops: Automating the Admin That Eats Your Building Time",
+   "url": "https://w2solo.com/topics/8775",
+   "desc": "聊天讨论 · 作者 Peijian Xu",
+   "heat": "54 浏览 · 社区热议",
+   "source": "w2solo",
+   "board": "热榜",
+   "category": "热门话题",
+   "note": "面向单人创业者的运营自动化经验，讲怎么把耗掉开发时间的行政杂事交给工具处理。",
+   "scene": "独立开发者与一人公司创业者"
+  },
+  {
+   "rank": 7,
+   "title": "Show HN: Compression_bench - Bounding Kolmogorov Complexity with WASM",
+   "url": "https://facebookresearch.github.io/compression_bench/",
+   "desc": "Show HN 新品首发",
+   "heat": "3 points · 0 comments",
+   "source": "Hacker News",
+   "board": "热榜",
+   "category": "热门产品",
+   "note": "用 WASM 给柯尔莫哥洛夫复杂度做上界估计的压缩基准，从标题看是给压缩算法提供量化对比的测试工具。",
+   "scene": "研究压缩算法与信息论的开发者"
+  },
+  {
+   "rank": 7,
+   "title": "灭霸：我会找到完美时间线 - 《扎啤者联盟》【AI全民制作人】",
+   "url": "https://www.bilibili.com/video/BV16ECczwEmm",
+   "desc": "陈师傅看报 · 搞笑",
+   "heat": "91万 播放 · 10万 点赞 · 2830 评论",
+   "source": "哔哩哔哩",
+   "board": "热榜",
+   "category": "热门话题",
+   "note": "B站AI创作区用AI工具做的灭霸题材搞笑短片，属于“全民制作人”玩法下的娱乐二创。",
+   "scene": "对AI视频创作感兴趣的观众"
+  },
+  {
+   "rank": 7,
+   "title": "Classic·Taptopzone ｜ 经典游戏空间 - 经典免费在线游戏平台",
+   "url": "https://w2solo.com/topics/8808",
+   "desc": "我的作品 · 作者 jason",
+   "heat": "50 浏览 · 新作品",
+   "source": "w2solo",
+   "board": "作品榜",
+   "category": "热门产品",
+   "note": "一个免费在线小游戏平台，把经典游戏集中到网页里直接玩，不用下载安装。",
+   "scene": "想随手玩怀旧小游戏的玩家"
+  },
+  {
+   "rank": 8,
+   "title": "CYBERSHOKE - FACEIT Steam Addon",
+   "url": "https://addons.mozilla.org/en-US/firefox/addon/cybershoke-faceit-steam-addon/",
+   "desc": "FACEIT and Steam enhancer for CS2: team ELO and match balance, player form, map stats in the veto, friend bans and Steam showcases.",
+   "heat": "日均用户 1.1k · 周下载 2.1k · ★5.0",
+   "source": "Firefox 插件",
+   "board": "热榜",
+   "category": "热门产品",
+   "note": "给 CS2 玩家在 FACEIT 和 Steam 上加增强功能，能看队伍 ELO、对局平衡、选手状态和地图数据。",
+   "scene": "常打 FACEIT 的 CS2 玩家"
+  },
+  {
+   "rank": 8,
+   "title": "小米18起售价5499元",
+   "url": "https://www.toutiao.com/trending/7717621665710587955/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%222%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227717621665710587955%22%2C%22hot_board_impr_id%22%3A%222026121101541326C027D6E6E04C416A13%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E5%B0%8F%E7%B1%B318%E8%B5%B7%E5%94%AE%E4%BB%B75499%E5%85%83%22%7D&rank=&style_id=40132&topic_id=7717621665710587955",
+   "desc": "今日头条热榜事件",
+   "heat": "热度 1109万",
+   "source": "今日头条",
+   "board": "热榜",
+   "category": "热门话题",
+   "note": "小米18起售价5499元的消息登上热榜，属于新机定价层面的市场信息，具体配置与版本需以官方为准。",
+   "scene": "关注国产旗舰手机定价的消费者"
+  },
+  {
+   "rank": 8,
+   "title": "挑战不让店员吃外卖第四期：葱烧肥牛饭！#谢谢侬传承家宴",
+   "url": "https://www.bilibili.com/video/BV1HkCizaEb3",
+   "desc": "谢谢侬老徐 · 美食制作",
+   "heat": "70万 播放 · 2.4万 点赞 · 421 评论",
+   "source": "哔哩哔哩",
+   "board": "热榜",
+   "category": "热门话题",
+   "note": "美食博主到店挑战不让店员吃外卖的系列视频，本期做的是葱烧肥牛饭，属于探店加做饭的娱乐内容。",
+   "scene": "喜欢美食探店视频的观众"
+  },
+  {
+   "rank": 8,
+   "title": "为什么越来越多人用Kong？",
+   "url": "https://juejin.cn/post/7717485594670432266",
+   "desc": "掘金技术热文",
+   "heat": "热度 216 · 329 阅读 · 4 赞",
+   "source": "掘金",
+   "board": "热榜",
+   "category": "热门话题",
+   "note": "技术社区讨论Kong使用量上升的原因，指向API网关在微服务架构里的普及，具体论据需看原文。",
+   "scene": "做后端架构与API网关选型的技术人员"
+  },
+  {
+   "rank": 8,
+   "title": "TrendLoomy - Google Trends 增强&美化插件",
+   "url": "https://w2solo.com/topics/8807",
+   "desc": "我的作品 · 作者 耶和博",
+   "heat": "32 浏览 · 新作品",
+   "source": "w2solo",
+   "board": "作品榜",
+   "category": "热门产品",
+   "note": "给 Google Trends 做界面美化和功能增强的浏览器插件，让趋势数据看起来更顺眼、用起来更顺手。",
+   "scene": "经常查 Google Trends 的运营和研究者"
+  },
+  {
+   "rank": 9,
+   "title": "Apple tests locking iPhone apps over missed device payments",
+   "url": "https://geekspin.co/apple-tests-locking-iphone-apps-over-missed-device-payments/",
+   "desc": "Hacker News 首页",
+   "heat": "219 points · 187 comments",
+   "source": "Hacker News",
+   "board": "热榜",
+   "category": "热门话题",
+   "note": "苹果被曝测试在用户漏付设备款时锁定iPhone应用，若落地，分期购机与设备所有权的关系会更受关注。",
+   "scene": "关注苹果生态与消费金融的从业者"
+  },
+  {
+   "rank": 9,
+   "title": "大量印度民众排队申请赴华签证",
+   "url": "https://www.toutiao.com/trending/7717446728912093723/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2212%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227717446728912093723%22%2C%22hot_board_impr_id%22%3A%222026121101541326C027D6E6E04C416A13%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E5%A4%A7%E9%87%8F%E5%8D%B0%E5%BA%A6%E6%B0%91%E4%BC%97%E6%8E%92%E9%98%9F%E7%94%B3%E8%AF%B7%E8%B5%B4%E5%8D%8E%E7%AD%BE%E8%AF%81%22%7D&rank=&style_id=40132&topic_id=7717446728912093723",
+   "desc": "今日头条热榜事件",
+   "heat": "热度 1004万",
+   "source": "今日头条",
+   "board": "热榜",
+   "category": "热门话题",
+   "note": "印度出现大量民众排队申请赴华签证的情况，属于人员往来层面的动态，具体原因和规模以官方信息为准。",
+   "scene": "关注出入境与跨境人员流动的从业者"
+  },
+  {
+   "rank": 9,
+   "title": "Rebuild What, Exactly?",
+   "url": "https://samhenri.gold/blog/20261209-rebuild-what-exactly/",
+   "desc": "技术社区热帖",
+   "heat": "12 points · 0 comments · ai / ios / mac",
+   "source": "Lobsters",
+   "board": "热榜",
+   "category": "热门话题",
+   "note": "技术社区一篇题为“到底重建什么”的讨论帖，从标题看是对某种重建主张的追问，具体所指需看原文。",
+   "scene": "常逛技术社区的技术从业者"
+  },
+  {
+   "rank": 9,
+   "title": "老表你好",
+   "url": "https://w2solo.com/topics/8804",
+   "desc": "我的作品 · 作者 Edward",
+   "heat": "73 浏览 · 新作品",
+   "source": "w2solo",
+   "board": "作品榜",
+   "category": "热门产品",
+   "note": "从标题看是一款名为「老表你好」的作品，具体功能简介未说明，暂无法判断用途。",
+   "scene": "信息不足，暂无法确定适用人群"
+  },
+  {
+   "rank": 9,
+   "title": "AI进工厂，为什么赢家反而可能是“最传统”的制造企业？",
+   "url": "https://www.36kr.com/p/4105835986667268",
+   "desc": "36氪商业科技热文",
+   "heat": "10 收藏 · 潘薪岑 · 36氪",
+   "source": "36氪",
+   "board": "热榜",
+   "category": "热门话题",
+   "note": "讨论AI落地工厂时，为什么反而是底子厚的传统制造企业更容易跑出来，落点在场景和数据积累。",
+   "scene": "关注制造业数字化的产业观察者"
+  },
+  {
+   "rank": 10,
+   "title": "Fortinet confirms FortiManager auth bypass exploited in the wild (CVSS 9.6)",
+   "url": "https://www.fortiguard.com/psirt/FG-IR-26-290",
+   "desc": "Hacker News 首页",
+   "heat": "218 points · 51 comments",
+   "source": "Hacker News",
+   "board": "热榜",
+   "category": "热门话题",
+   "note": "Fortinet 确认 FortiManager 存在可绕过身份验证的漏洞，且已被实际利用，评分接近满分，用该设备的企业需尽快排查修补。",
+   "scene": "企业网络安全运维与漏洞管理人员"
+  },
+  {
+   "rank": 10,
+   "title": "复联暴雨末日1-16爽看版（坐好小板凳看电影啦！）",
+   "url": "https://www.bilibili.com/video/BV1xbC3zNEqQ",
+   "desc": "柒有星 · 影视剪辑",
+   "heat": "134万 播放 · 6.6万 点赞 · 804 评论",
+   "source": "哔哩哔哩",
+   "board": "热榜",
+   "category": "热门话题",
+   "note": "把《复仇者联盟》系列剪成连续爽看版本，适合想一口气重温又不想逐部找片的观众。",
+   "scene": "喜欢漫威电影、爱看影视剪辑的观众"
+  },
+  {
+   "rank": 10,
+   "title": "Post-quantum MLS",
+   "url": "https://blog.phoenixrd.com/post-quantum-mls/",
+   "desc": "技术社区热帖",
+   "heat": "6 points · 0 comments · cryptography / privacy",
+   "source": "Lobsters",
+   "board": "热榜",
+   "category": "热门话题",
+   "note": "讨论把抗量子密码学引入消息层安全协议，为应对未来量子计算破解风险提前铺路。",
+   "scene": "关注密码学与通信协议安全的开发者"
+  },
+  {
+   "rank": 10,
+   "title": "免费开源的 V2EX 客户端上架了",
+   "url": "https://www.v2ex.com/t/1263510",
+   "desc": "知道这里的客户端没有一万也有八千了，但各有各的特色： - 好看又好用的要收费 - 个性化带上小组件的要收费 - 免费的还不开源 - 又开源又免费的不咋更新了或者被上架拦住了 那么我蹬一个，已经上架 appstore（不包含国区） https://i.imgur.com/OTMKXzH.png https://i.imgur.com/ZGJ…",
+   "heat": "58 回复 · 分享创造",
+   "source": "V2EX",
+   "board": "热榜",
+   "category": "热门话题",
+   "note": "作者嫌现有 V2EX 客户端要么收费要么不更新，自己做了个免费开源版并上架 App Store，国区暂不提供。",
+   "scene": "常逛 V2EX 的社区用户与独立开发者"
+  },
+  {
+   "rank": 10,
+   "title": "66API",
+   "url": "https://w2solo.com/topics/8803",
+   "desc": "我的作品 · 作者 66API",
+   "heat": "48 浏览 · 新作品",
+   "source": "w2solo",
+   "board": "作品榜",
+   "category": "热门产品",
+   "note": "从标题看是一个名为 66API 的接口相关作品，简介未说明具体能力，暂无法判断它解决什么问题。",
+   "scene": "信息不足，暂无法确定适用人群"
+  }
+ ]
+}
