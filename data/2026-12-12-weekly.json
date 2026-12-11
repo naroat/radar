@@ -1,7 +1,7 @@
 {
  "date": "2026-12-12",
  "period": "weekly",
- "generated_at": "2026-12-12T01:06:49+08:00",
+ "generated_at": "2026-12-12T03:13:39+08:00",
  "count": 8,
  "sources": {
   "GitHub": 8
@@ -12,20 +12,20 @@
   "removed": 2
  },
  "errors": [
-  "GreasyFork: 抓取失败 https://greasyfork.org/en/scripts?sort=hot (HTTP 403 (len=5502))"
+  "GreasyFork: 抓取失败 https://greasyfork.org/en/scripts?sort=hot (HTTP 403 (len=5498))"
  ],
  "summaries": [
   {
    "category": "热门产品",
    "source": "GitHub",
    "count": 8,
-   "text": "8 条 · 榜首「magnitudedev/magnitude」+6347 this week · 总计 17,361★ · Rust · 高频：inference(4)、agent(3)、apple(3)"
+   "text": "8 条 · 榜首「magnitudedev/magnitude」+6347 this week · 总计 17,436★ · Rust · 高频：inference(4)、agent(3)、apple(3)"
   },
   {
    "category": "热门产品",
    "source": "全部",
    "count": 8,
-   "text": "8 条 · 榜首「magnitudedev/magnitude」+6347 this week · 总计 17,361★ · Rust · 高频：inference(4)、agent(3)、apple(3) · 覆盖 GitHub"
+   "text": "8 条 · 榜首「magnitudedev/magnitude」+6347 this week · 总计 17,436★ · Rust · 高频：inference(4)、agent(3)、apple(3) · 覆盖 GitHub"
   }
  ],
  "items": [
@@ -34,7 +34,7 @@
    "title": "magnitudedev/magnitude",
    "url": "https://github.com/magnitudedev/magnitude",
    "desc": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
-   "heat": "+6347 this week · 总计 17,361★ · Rust",
+   "heat": "+6347 this week · 总计 17,436★ · Rust",
    "source": "GitHub",
    "board": "周榜",
    "category": "热门产品",
@@ -46,7 +46,7 @@
    "title": "jesdga95/basalt",
    "url": "https://github.com/jesdga95/basalt",
    "desc": "Local inference engine optimized for NVIDIA Blackwell",
-   "heat": "+2859 this week · 总计 6,008★ · C++",
+   "heat": "+2859 this week · 总计 6,053★ · C++",
    "source": "GitHub",
    "board": "周榜",
    "category": "热门产品",
@@ -58,7 +58,7 @@
    "title": "Niko1221/Strata",
    "url": "https://github.com/Niko1221/Strata",
    "desc": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
-   "heat": "+9398 this week · 总计 60,484★ · C++",
+   "heat": "+9398 this week · 总计 60,563★ · C++",
    "source": "GitHub",
    "board": "周榜",
    "category": "热门产品",
@@ -70,7 +70,7 @@
    "title": "andrewyng/openworker",
    "url": "https://github.com/andrewyng/openworker",
    "desc": "",
-   "heat": "+2909 this week · 总计 23,168★ · Python",
+   "heat": "+2909 this week · 总计 23,175★ · Python",
    "source": "GitHub",
    "board": "周榜",
    "category": "热门产品",
@@ -82,7 +82,7 @@
    "title": "BitterSecurity/Decepticon",
    "url": "https://github.com/BitterSecurity/Decepticon",
    "desc": "Autonomous Hacking Agent for Red Team",
-   "heat": "+3337 this week · 总计 10,944★ · Python",
+   "heat": "+3337 this week · 总计 10,969★ · Python",
    "source": "GitHub",
    "board": "周榜",
    "category": "热门产品",
@@ -94,7 +94,7 @@
    "title": "jundot/omlx",
    "url": "https://github.com/jundot/omlx",
    "desc": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
-   "heat": "+1179 this week · 总计 25,454★ · Python",
+   "heat": "+1179 this week · 总计 25,464★ · Python",
    "source": "GitHub",
    "board": "周榜",
    "category": "热门产品",
@@ -106,7 +106,7 @@
    "title": "Infisical/infisical",
    "url": "https://github.com/Infisical/infisical",
    "desc": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
-   "heat": "+2610 this week · 总计 33,744★ · TypeScript",
+   "heat": "+2610 this week · 总计 33,750★ · TypeScript",
    "source": "GitHub",
    "board": "周榜",
    "category": "热门产品",
@@ -118,7 +118,7 @@
    "title": "langbot-app/LangBot",
    "url": "https://github.com/langbot-app/LangBot",
    "desc": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
-   "heat": "+1916 this week · 总计 22,835★ · Python",
+   "heat": "+1916 this week · 总计 22,904★ · Python",
    "source": "GitHub",
    "board": "周榜",
    "category": "热门产品",

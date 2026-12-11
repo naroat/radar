@@ -1,32 +1,33 @@
 {
  "date": "2026-12-12",
  "period": "daily",
- "generated_at": "2026-12-12T01:06:49+08:00",
- "count": 76,
+ "generated_at": "2026-12-12T03:13:39+08:00",
+ "count": 95,
  "sources": {
   "Hugging Face": 1,
-  "Hacker News": 16,
+  "Hacker News": 23,
   "Chrome 应用商店": 6,
   "App Store": 10,
+  "今日头条": 6,
   "百度热搜": 10,
-  "Stack Overflow": 3,
-  "虎嗅": 8,
-  "今日头条": 4,
-  "w2solo": 6,
-  "Betalist": 3,
+  "Lobsters": 5,
+  "Stack Overflow": 7,
+  "虎嗅": 10,
+  "w2solo": 7,
   "哔哩哔哩": 4,
+  "Betalist": 3,
   "Product Hunt": 1,
-  "Lobsters": 2,
   "Uneed": 1,
   "掘金": 1
  },
  "dedupe": {
   "window_days": 7,
   "checked": 948,
-  "removed": 168
+  "removed": 150
  },
  "errors": [
-  "GreasyFork: 抓取失败 https://greasyfork.org/en/scripts?sort=hot (HTTP 403 (len=5502))"
+  "GreasyFork: 抓取失败 https://greasyfork.org/en/scripts?sort=hot (HTTP 403 (len=5498))",
+  "Uneed/新品榜 沿用上次 1 条"
  ],
  "summaries": [
   {
@@ -39,7 +40,7 @@
    "category": "热门产品",
    "source": "Betalist",
    "count": 3,
-   "text": "3 条 · 榜首「Terrapin」Betalist 新品 · 高频：analysis(1)、aria(1)、automatically(1)"
+   "text": "3 条 · 榜首「Aria」Betalist 新品 · 高频：analysis(1)、aria(1)、automatically(1)"
   },
   {
    "category": "热门产品",
@@ -50,14 +51,14 @@
   {
    "category": "热门产品",
    "source": "Hacker News",
-   "count": 3,
-   "text": "3 条 · 榜首「Show HN: GitHub Unwrapped – any GitHub profi」5 points · 4 comments · 高频：agents(2)"
+   "count": 6,
+   "text": "6 条 · 榜首「Show HN: GitHub Unwrapped – any GitHub profi」31 points · 12 comments · 高频：agents(5)、been(3)、agent(2)"
   },
   {
    "category": "热门产品",
    "source": "Hugging Face",
    "count": 1,
-   "text": "1 条 · 榜首「Qwen/Qwen4-35B-A3B」趋势 3351 · 8.4k likes · 244.6k 下载 · transformers / safetensors / qwen4_moe · 高频：image-text-to-text(1)、qwen(1)、qwen4-35b-a3b(1)"
+   "text": "1 条 · 榜首「Qwen/Qwen4-35B-A3B」趋势 3196 · 8.4k likes · 244.6k 下载 · transformers / safetensors / qwen4_moe · 高频：image-text-to-text(1)、qwen(1)、qwen4-35b-a3b(1)"
   },
   {
    "category": "热门产品",
@@ -80,38 +81,38 @@
   {
    "category": "热门话题",
    "source": "Hacker News",
-   "count": 3,
-   "text": "3 条 · 榜首「OpenFace – A permanent archive for open-sour」405 points · 94 comments · 高频：stop(2)"
+   "count": 7,
+   "text": "7 条 · 榜首「OpenFace – A permanent archive for open-sour」666 points · 139 comments · 高频：stop(2)"
   },
   {
    "category": "热门话题",
    "source": "Lobsters",
-   "count": 2,
-   "text": "2 条 · 榜首「Inko 0.22.0 released」7 points · 5 comments · plt / release · 高频：even(1)、feedback.(1)、feel(1)"
+   "count": 5,
+   "text": "5 条 · 榜首「jank is being renamed to ClojureNative」19 points · 4 comments · c++ / clojure / compilers · 高频：doing(2)、weekend(2)"
   },
   {
    "category": "热门话题",
    "source": "w2solo",
-   "count": 3,
-   "text": "3 条 · 榜首「remove.bg 刚到点停服，单人做的独立平替站 remove.ac 准点上了 Pro」62 浏览 · 社区热议 · 高频：alinkgram(1)、hunt(1)、muxiao(1)"
+   "count": 4,
+   "text": "4 条 · 榜首「remove.bg 刚到点停服，单人做的独立平替站 remove.ac 准点上了 Pro」62 浏览 · 社区热议 · 高频：alinkgram(1)、hunt(1)、muxiao(1)"
   },
   {
    "category": "热门话题",
    "source": "今日头条",
-   "count": 4,
-   "text": "4 条 · 榜首「湖北原省长王晓东被双开」热度 3510万 · 高频：今日头条热榜事件(3)"
+   "count": 6,
+   "text": "6 条 · 榜首「俄海军核潜艇已全部就绪意味着什么」热度 3968万 · 高频：今日头条热榜事件(5)"
   },
   {
    "category": "热门话题",
    "source": "哔哩哔哩",
    "count": 4,
-   "text": "4 条 · 榜首「尸潮将至｜《喋血复仇2》首曝PV」269万 播放 · 5.3万 点赞 · 3012 评论 · 高频：喋血复仇(2)"
+   "text": "4 条 · 榜首「【逆水寒×洛天依】新歌首曝 |《跳出虚拟》：我想要站在你面前！」62万 播放 · 2.7万 点赞 · 662 评论 · 高频：belike(1)、刘教户外(1)、国产动画(1)"
   },
   {
    "category": "热门话题",
    "source": "掘金",
    "count": 1,
-   "text": "1 条 · 榜首「用 Java 探索微信防撤回思路」热度 189 · 324 阅读 · 5 赞 · 高频：java(1)、掘金技术热文(1)、探索微信防撤回思路(1)"
+   "text": "1 条 · 榜首「用 Java 探索微信防撤回思路」热度 189 · 325 阅读 · 5 赞 · 高频：java(1)、掘金技术热文(1)、探索微信防撤回思路(1)"
   },
   {
    "category": "热门话题",
@@ -122,38 +123,38 @@
   {
    "category": "热门话题",
    "source": "虎嗅",
-   "count": 8,
-   "text": "8 条 · 榜首「市场消息：奈飞世界杯转播协议估值在37.5亿至40亿美元之间，以7亿美元的优势击败出价第」虎嗅 · 高频：terraform(4)、美股三大指数走高(4)、hashicorp(3)"
+   "count": 10,
+   "text": "10 条 · 榜首「OpenAI发布新的Astra AI模型GPT-6.3Astra」虎嗅 · 高频：美股三大指数走高(4)、gpt-6.3astra(3)、spacex(3)"
   },
   {
    "category": "项目需求",
    "source": "Hacker News",
    "count": 10,
-   "text": "10 条 · 榜首「Ask HN: What are the best resources/examples」418 points · 243 comments · 高频：assistant(4)、technical(4)、alternative(3)"
+   "text": "10 条 · 榜首「Ask HN: What are the best resources/examples」419 points · 243 comments · 高频：their(5)、assistant(4)、our(4)"
   },
   {
    "category": "项目需求",
    "source": "Stack Overflow",
-   "count": 3,
-   "text": "3 条 · 榜首「How can I securely manage REST APIs without 」11 浏览 · -1 赞 · 0 回答 · 高频：blank(2)、box(2)、cloudflare(2)"
+   "count": 7,
+   "text": "7 条 · 榜首「what is the AI prompt to create cms based we」19 浏览 · -1 赞 · 0 回答 · 高频：create(3)、launch(3)、blank(2)"
   },
   {
    "category": "热门产品",
    "source": "全部",
-   "count": 28,
-   "text": "28 条 · 榜首「抖音商城-下单返积分、退货包运费」免费榜 第 1 名 · 高频：ltd.(5)、co.(4)、search(4) · 覆盖 App Store、Betalist、Chrome 应用商店、Hacker News、Hugging Face、Product Hunt、Uneed、w2solo"
+   "count": 31,
+   "text": "31 条 · 榜首「抖音商城-下单返积分、退货包运费」免费榜 第 1 名 · 高频：agents(5)、ltd.(5)、co.(4) · 覆盖 App Store、Betalist、Chrome 应用商店、Hacker News、Hugging Face、Product Hunt、Uneed、w2solo"
   },
   {
    "category": "热门话题",
    "source": "全部",
-   "count": 35,
-   "text": "35 条 · 榜首「习近平主席为全球经济治理把脉开方」热搜第 1 名 · 高频：百度热搜实时热点(8)、terraform(4)、美股三大指数走高(4) · 覆盖 Hacker News、Lobsters、w2solo、今日头条、哔哩哔哩、掘金、百度热搜、虎嗅"
+   "count": 47,
+   "text": "47 条 · 榜首「jank is being renamed to ClojureNative」19 points · 4 comments · c++ / clojure / compilers · 高频：百度热搜实时热点(8)、今日头条热榜事件(5)、美股三大指数走高(4) · 覆盖 Hacker News、Lobsters、w2solo、今日头条、哔哩哔哩、掘金、百度热搜、虎嗅"
   },
   {
    "category": "项目需求",
    "source": "全部",
-   "count": 13,
-   "text": "13 条 · 榜首「Ask HN: What are the best resources/examples」418 points · 243 comments · 高频：assistant(4)、technical(4)、alternative(3) · 覆盖 Hacker News、Stack Overflow"
+   "count": 17,
+   "text": "17 条 · 榜首「Ask HN: What are the best resources/examples」419 points · 243 comments · 高频：their(5)、assistant(4)、our(4) · 覆盖 Hacker News、Stack Overflow"
   }
  ],
  "items": [
@@ -162,7 +163,7 @@
    "title": "Qwen/Qwen4-35B-A3B",
    "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
    "desc": "AI 模型 · image-text-to-text",
-   "heat": "趋势 3351 · 8.4k likes · 244.6k 下载 · transformers / safetensors / qwen4_moe",
+   "heat": "趋势 3196 · 8.4k likes · 244.6k 下载 · transformers / safetensors / qwen4_moe",
    "source": "Hugging Face",
    "board": "热榜",
    "category": "热门产品",
@@ -171,10 +172,22 @@
   },
   {
    "rank": 1,
+   "title": "Show HN: GitHub Unwrapped – any GitHub profile as an animated story, no login",
+   "url": "https://github-unwrapped.netlify.app",
+   "desc": "Show HN 新品首发",
+   "heat": "31 points · 12 comments",
+   "source": "Hacker News",
+   "board": "热榜",
+   "category": "热门产品",
+   "note": "把任意 GitHub 个人主页变成一段动画故事，不用登录就能看，比干巴巴的贡献图更直观。",
+   "scene": "想展示或了解开发者履历的人"
+  },
+  {
+   "rank": 1,
    "title": "Ask HN: What are the best resources/examples for writing well?",
    "url": "https://news.ycombinator.com/item?id=50820868",
    "desc": "In this age of AI and machine-written text, it can be hard to find suitable resources and examples to learn from, when needing to improve writing technical articles for e…",
-   "heat": "418 points · 243 comments",
+   "heat": "419 points · 243 comments",
    "source": "Hacker News",
    "board": "需求榜",
    "category": "项目需求",
@@ -207,6 +220,18 @@
   },
   {
    "rank": 1,
+   "title": "俄海军核潜艇已全部就绪意味着什么",
+   "url": "https://www.toutiao.com/trending/7718030198293138970/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2213%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227718030198293138970%22%2C%22hot_board_impr_id%22%3A%2220261212031322C7E127A9CB24E5AEA58A%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E4%BF%84%E6%B5%B7%E5%86%9B%E6%A0%B8%E6%BD%9C%E8%89%87%E5%B7%B2%E5%85%A8%E9%83%A8%E5%B0%B1%E7%BB%AA%E6%84%8F%E5%91%B3%E7%9D%80%E4%BB%80%E4%B9%88%22%7D&rank=&style_id=40132&topic_id=7718030198293138970",
+   "desc": "今日头条热榜事件",
+   "heat": "热度 3968万",
+   "source": "今日头条",
+   "board": "热榜",
+   "category": "热门话题",
+   "note": "俄海军核潜艇据报已全部就绪，引发对其战略意图和地区局势的解读。核力量动向通常被视为信号，牵动国际安全观察。",
+   "scene": "关注国际军事与地缘局势的读者"
+  },
+  {
+   "rank": 1,
    "title": "习近平主席为全球经济治理把脉开方",
    "url": "https://m.baidu.com/s?word=%E4%B9%A0%E8%BF%91%E5%B9%B3%E4%B8%BB%E5%B8%AD%E4%B8%BA%E5%85%A8%E7%90%83%E7%BB%8F%E6%B5%8E%E6%B2%BB%E7%90%86%E6%8A%8A%E8%84%89%E5%BC%80%E6%96%B9&sa=fyb_news",
    "desc": "百度热搜实时热点",
@@ -219,34 +244,58 @@
   },
   {
    "rank": 1,
-   "title": "How can I securely manage REST APIs without building a separate admin interface?",
-   "url": "https://stackoverflow.com/questions/80022583/how-can-i-securely-manage-rest-apis-without-building-a-separate-admin-interface",
-   "desc": "I'm working on a web application where I need to manage different types of records, such as users, products, and orders. I want to: - Create and manage database…",
-   "heat": "11 浏览 · -1 赞 · 0 回答",
-   "source": "Stack Overflow",
-   "board": "需求榜",
-   "category": "项目需求",
-   "note": "希望不另做一套后台管理界面，就能安全地增删改查用户、商品、订单等数据，把管理能力直接嵌进现有应用。",
-   "scene": "做中小型Web应用的后端开发者"
+   "title": "jank is being renamed to ClojureNative",
+   "url": "https://jank-lang.org/blog/2026-12-11-clojurenative/",
+   "desc": "技术社区热帖",
+   "heat": "19 points · 4 comments · c++ / clojure / compilers",
+   "source": "Lobsters",
+   "board": "热榜",
+   "category": "热门话题",
+   "note": "Clojure 方言 jank 宣布改名为 ClojureNative，对关注 Clojure 生态和编译型方言走向的开发者来说是个值得留意的信号。",
+   "scene": "关注 Clojure 生态与编程语言演进的开发者"
   },
   {
    "rank": 1,
-   "title": "市场消息：奈飞世界杯转播协议估值在37.5亿至40亿美元之间，以7亿美元的优势击败出价第二高的竞标者",
-   "url": "https://www.huxiu.com/moment/1304592",
-   "desc": "虎嗅 24 小时动态",
+   "title": "what is the AI prompt to create cms based website in php",
+   "url": "https://stackoverflow.com/questions/80022604/what-is-the-ai-prompt-to-create-cms-based-website-in-php",
+   "desc": "I'm planning to create a custom CMS from scratch using PHP and MySQL, and I want to leverage AI prompting to help build it. Are there any experts here who could…",
+   "heat": "19 浏览 · -1 赞 · 0 回答",
+   "source": "Stack Overflow",
+   "board": "需求榜",
+   "category": "项目需求",
+   "note": "想从零用 PHP 和 MySQL 搭一套自定义内容管理系统，并借助 AI 提示词辅助开发，希望有人给出可用的提示思路。",
+   "scene": "想用 AI 辅助写后端代码的 PHP 开发者"
+  },
+  {
+   "rank": 1,
+   "title": "OpenAI发布新的Astra AI模型GPT-6.3Astra",
+   "url": "https://www.huxiu.com/moment/1304597",
+   "desc": "OpenAI发布新的Astra AI模型GPT-6.3Astra。GPT-6.3Astra自今日起在API上线，每百万词元价格与GPT-6.2Astra持平。",
    "heat": "虎嗅",
    "source": "虎嗅",
    "board": "热榜",
    "category": "热门话题",
-   "note": "流媒体平台为拿下世界杯转播权开出高价并大幅领先对手，体育版权争夺正被互联网巨头重新定价。",
-   "scene": "关注体育版权与流媒体竞争格局的从业者"
+   "note": "OpenAI 上线新模型 GPT-6.3Astra，API 定价与上一代持平，开发者和依赖其接口的产品团队需要评估是否切换。",
+   "scene": "使用 OpenAI API 的开发者与 AI 产品团队"
+  },
+  {
+   "rank": 2,
+   "title": "Show HN: I scored 12k stays near national parks for dark skies and quiet",
+   "url": "https://unplugstays.com/",
+   "desc": "Show HN 新品首发",
+   "heat": "9 points · 2 comments",
+   "source": "Hacker News",
+   "board": "热榜",
+   "category": "热门产品",
+   "note": "作者筛选了国家公园附近约一万两千处住宿，按暗夜星空和安静程度打分，方便观星出行。",
+   "scene": "计划去国家公园看星空的旅行者"
   },
   {
    "rank": 2,
    "title": "Ask HN: Technical Books for Learning AI?",
    "url": "https://news.ycombinator.com/item?id=50854831",
    "desc": "Basically the title. I am just curious and wanted to see if anyone has any recommendations for books to learn about AI. A book (or paper) that goes into the nitty gritty…",
-   "heat": "37 points · 51 comments",
+   "heat": "59 points · 63 comments",
    "source": "Hacker News",
    "board": "需求榜",
    "category": "项目需求",
@@ -279,18 +328,6 @@
   },
   {
    "rank": 2,
-   "title": "湖北原省长王晓东被双开",
-   "url": "https://www.toutiao.com/trending/7717991644909764644/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%221%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227717991644909764644%22%2C%22hot_board_impr_id%22%3A%2220261212010626CE48E15DA75DD510FF02%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E6%B9%96%E5%8C%97%E5%8E%9F%E7%9C%81%E9%95%BF%E7%8E%8B%E6%99%93%E4%B8%9C%E8%A2%AB%E5%8F%8C%E5%BC%80%22%7D&rank=&style_id=40132&topic_id=7717991644909764644",
-   "desc": "今日头条热榜事件",
-   "heat": "热度 3510万",
-   "source": "今日头条",
-   "board": "热榜",
-   "category": "热门话题",
-   "note": "湖北省原省长王晓东被开除党籍和公职，属官方通报的纪律审查结果，具体事由以权威发布为准。",
-   "scene": "关注反腐动态与地方政务的时政读者"
-  },
-  {
-   "rank": 2,
    "title": "谁能不爱这个“胖妞”",
    "url": "https://m.baidu.com/s?word=%E8%B0%81%E8%83%BD%E4%B8%8D%E7%88%B1%E8%BF%99%E4%B8%AA%E2%80%9C%E8%83%96%E5%A6%9E%E2%80%9D&sa=fyb_news",
    "desc": "百度热搜实时热点",
@@ -303,15 +340,15 @@
   },
   {
    "rank": 2,
-   "title": "I deployed a React app to Cloudflare from my GitHub, but the link created is blank and it shows me an MIME type error",
-   "url": "https://stackoverflow.com/questions/80022572/i-deployed-a-react-app-to-cloudflare-from-my-github-but-the-link-created-is-bla",
-   "desc": "I deployed a React project on Cloudflare using a GitHub repository, but whenever I check the link it created it gives a blank page and when I checked the consol…",
-   "heat": "77 浏览 · -2 赞 · 0 回答",
+   "title": "iPhone Duo Launch Storyboard - Safe Area Issue",
+   "url": "https://stackoverflow.com/questions/80022602/iphone-duo-launch-storyboard-safe-area-issue",
+   "desc": "Let's pin this first: We are talking about launch storyboards (LaunchScreen.storyboard), we can't make launch screens on SwiftUI. Yet. I hope this will change s…",
+   "heat": "17 浏览 · 0 赞 · 0 回答",
    "source": "Stack Overflow",
    "board": "需求榜",
    "category": "项目需求",
-   "note": "React应用经GitHub部署到Cloudflare后打开是白屏，控制台报MIME类型错误，需要定位部署配置或构建产物的问题。",
-   "scene": "用Cloudflare部署前端的新手开发者"
+   "note": "在 iPhone 启动故事板上遇到安全区适配问题，想找到让启动图在不同机型上正确显示的办法。",
+   "scene": "做 iOS 应用启动页适配的开发者"
   },
   {
    "rank": 2,
@@ -327,46 +364,46 @@
   },
   {
    "rank": 2,
-   "title": "宗馥莉，现身颁奖现场",
-   "url": "https://www.huxiu.com/moment/1304591",
-   "desc": "12月11日傍晚，宏胜集团微信公众号发文称，12月10日~11日，宏胜集团召开2026年度总结暨表彰大会。从微信公众号披露的图片来看，宏胜集团董事长宗馥莉现场参与颁奖。 在公众号文章中，宏胜集团披露，高速水线、大包装水线项目如期落地。今年以来，多项产线新项目从图纸走向稳定运行，多品类、小批量、快切换的柔性生产能力逐步成为现实。 同时，宏胜…",
+   "title": "马斯克否认SpaceX与特斯拉合并估值谈判内幕",
+   "url": "https://www.huxiu.com/moment/1304595",
+   "desc": "针对纽约邮报有关SpaceX(SPCX.O)与特斯拉(TSLA.O)合并谈判破裂原因的报道，马斯克在社交平台回应其为称“假新闻”。该报道援引两家公司一名共同大股东称，市场传闻合并溢价约为15%，但马斯克希望特斯拉获得较高溢价，同时SpaceX以折价估值合并。",
    "heat": "虎嗅",
    "source": "虎嗅",
    "board": "热榜",
    "category": "热门话题",
-   "note": "宏胜集团开年度总结表彰会，宗馥莉到场颁奖，同时披露多条产线项目落地，外界关注其经营动向。",
-   "scene": "关注饮料行业与家族企业动向的财经读者"
-  },
-  {
-   "rank": 2,
-   "title": "Terrapin",
-   "url": "https://betalist.com/startups/tryterrapin",
-   "desc": "Turn receipts, email & photos into clean, tax-ready insights, automatically",
-   "heat": "Betalist 新品",
-   "source": "Betalist",
-   "board": "新品榜",
-   "category": "热门产品",
-   "note": "把收据、邮件和照片自动整理成清晰的税务数据，省去手工录入报销凭证的麻烦。",
-   "scene": "需要整理票据报税的自由职业者和小团队"
+   "note": "马斯克否认纽约邮报关于 SpaceX 与特斯拉合并谈判破裂的报道，称其为假新闻，两家公司的投资者会关注后续。",
+   "scene": "关注马斯克旗下公司的投资者与科技媒体"
   },
   {
    "rank": 3,
-   "title": "Show HN: GitHub Unwrapped – any GitHub profile as an animated story, no login",
-   "url": "https://github-unwrapped.netlify.app",
-   "desc": "Show HN 新品首发",
-   "heat": "5 points · 4 comments",
+   "title": "Show HN: Local agent memory that learns from agent trajectories, in Rust",
+   "url": "https://github.com/A79-ai/ampup-memory",
+   "desc": "Hi, Hacker News. This is Rahul Goel, a co-founder at Ampup. We have been thinking about how to make agents improve themselves, just like humans do. Skill files and Claude…",
+   "heat": "7 points · 2 comments",
    "source": "Hacker News",
    "board": "热榜",
    "category": "热门产品",
-   "note": "把任意 GitHub 个人主页变成一段动画故事，不用登录就能看，比干巴巴的贡献图更直观。",
-   "scene": "想展示或了解开发者履历的人"
+   "note": "用 Rust 写的本地记忆模块，让智能体从自己走过的执行轨迹里积累经验、越用越顺手，而不是每次从零开始。",
+   "scene": "在本地跑智能体、又在意数据不外传的开发者"
+  },
+  {
+   "rank": 3,
+   "title": "OpenFace – A permanent archive for open-source AI models",
+   "url": "https://openface.co/",
+   "desc": "Hacker News 首页",
+   "heat": "666 points · 139 comments",
+   "source": "Hacker News",
+   "board": "热榜",
+   "category": "热门话题",
+   "note": "从标题看，这是一个为开源 AI 模型提供长期存档的项目，在技术社区被讨论。开源模型常因链接失效而难复现，存档关系到研究与复用。",
+   "scene": "做 AI 模型复现和开源维护的开发者"
   },
   {
    "rank": 3,
    "title": "Ask HN: Where Is the AI Productivity?",
    "url": "https://news.ycombinator.com/item?id=50835699",
    "desc": "The main page is filled with negative titles like exploits and cryptography being cracked or people losing their jobs. LLMs are a massive productivity booster in my exper…",
-   "heat": "37 points · 94 comments",
+   "heat": "38 points · 94 comments",
    "source": "Hacker News",
    "board": "需求榜",
    "category": "项目需求",
@@ -411,39 +448,51 @@
   },
   {
    "rank": 3,
-   "title": "尸潮将至｜《喋血复仇2》首曝PV",
-   "url": "https://www.bilibili.com/video/BV16PCiztEJM",
-   "desc": "喋血复仇2 · 单机游戏",
-   "heat": "269万 播放 · 5.3万 点赞 · 3012 评论",
+   "title": "【逆水寒×洛天依】新歌首曝 |《跳出虚拟》：我想要站在你面前！",
+   "url": "https://www.bilibili.com/video/BV1LjC7zqESQ",
+   "desc": "网易逆水寒 · 国产动画",
+   "heat": "62万 播放 · 2.7万 点赞 · 662 评论",
    "source": "哔哩哔哩",
    "board": "热榜",
    "category": "热门话题",
-   "note": "《喋血复仇2》放出首支宣传片，主打合作射击打丧尸，续作消息引发玩家讨论。",
-   "scene": "关注合作射击游戏的单机玩家"
+   "note": "逆水寒与虚拟歌手洛天依合作推出新歌《跳出虚拟》，面向游戏玩家和虚拟偶像粉丝的联动内容。",
+   "scene": "逆水寒玩家与洛天依粉丝"
   },
   {
    "rank": 3,
-   "title": "Windows Ribbon Framework (IUIFramework): combo box ItemsSource collection rejected with E_NOINTERFACE",
-   "url": "https://stackoverflow.com/questions/80022571/windows-ribbon-framework-iuiframework-combo-box-itemssource-collection-reject",
-   "desc": "I've been trying to add a combo box to a native Windows Ribbon ( IUIFramework , not MFC's CMFCRibbonBar ) in a Win32/MFC x64 app built with Visual Studio 2022/2…",
-   "heat": "25 浏览 · 1 赞 · 0 回答",
+   "title": "Should GitHub repo release numbers increment after a rebuild?",
+   "url": "https://stackoverflow.com/questions/80022597/should-github-repo-release-numbers-increment-after-a-rebuild",
+   "desc": "I maintain a few dozen Docker containers and have Dockhand notify me when any of them have new release versions. When I get a notification, I go to the repo's p…",
+   "heat": "57 浏览 · 0 赞 · 2 回答",
    "source": "Stack Overflow",
    "board": "需求榜",
    "category": "项目需求",
-   "note": "在原生Windows Ribbon里给下拉框绑定数据源时被拒并报E_NOINTERFACE，需要弄清正确的绑定方式或接口实现。",
-   "scene": "用Win32/MFC开发桌面应用的C++程序员"
+   "note": "维护多个 Docker 容器时，不确定重新构建后是否该递增发布版本号，想弄清版本管理的惯例。",
+   "scene": "维护多个容器镜像的运维或后端开发者"
   },
   {
    "rank": 3,
-   "title": "谷歌自 2.22 版起将 TensorFlow 转入维护模式，并建议新的生成式 AI 项目使用 Keras 3、JAX 或 TorchTPU。其中，TorchT…",
-   "url": "https://www.huxiu.com/moment/1304590",
+   "title": "尽管美国威胁加征关税，巴西国会仍批准对全球营业额达7.5亿欧元及以上的企业征收5%的数字服务税，Meta和谷歌或将受到影响",
+   "url": "https://www.huxiu.com/moment/1304593",
    "desc": "虎嗅 24 小时动态",
    "heat": "虎嗅",
    "source": "虎嗅",
    "board": "热榜",
    "category": "热门话题",
-   "note": "TensorFlow 新版本起转入维护模式，官方建议新项目改用 Keras 3、JAX 等方案，AI 框架格局再起变化。",
-   "scene": "做机器学习工程选型的技术负责人"
+   "note": "巴西国会通过数字服务税，对全球营业额达门槛的科技企业征收 5%，Meta 和谷歌等公司可能受影响。",
+   "scene": "关注跨国科技税与出海合规的从业者"
+  },
+  {
+   "rank": 3,
+   "title": "Aria",
+   "url": "https://betalist.com/startups/aria",
+   "desc": "Free color analysis and honest verdicts before you buy",
+   "heat": "Betalist 新品",
+   "source": "Betalist",
+   "board": "新品榜",
+   "category": "热门产品",
+   "note": "购物前先做色彩分析并给出直白评价，帮用户判断某件商品颜色是否适合自己，减少买错的风险。",
+   "scene": "网购前纠结颜色搭配的消费者"
   },
   {
    "rank": 4,
@@ -459,22 +508,22 @@
   },
   {
    "rank": 4,
-   "title": "Show HN: Pandra – Declarative, portable, and reproducible AI agents",
-   "url": "https://github.com/pandra-io/pandra/",
-   "desc": "Recently I’ve been working with agents in a way that I think stands out among conventional methods. After receiving positive feedback from colleagues who've tried it, we…",
-   "heat": "4 points · 0 comments",
+   "title": "Stop the STOP CSAM Act",
+   "url": "https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/",
+   "desc": "Hacker News 首页",
+   "heat": "598 points · 191 comments",
    "source": "Hacker News",
    "board": "热榜",
-   "category": "热门产品",
-   "note": "用声明式方式定义 AI 智能体，强调可移植和可复现，方便把同一套配置换个环境跑起来。",
-   "scene": "需要稳定复现智能体行为的开发者"
+   "category": "热门话题",
+   "note": "技术社区在讨论一项名为 STOP CSAM 的法案，争议集中在打击儿童性虐待内容与加密、隐私之间的边界。立法走向可能影响互联网产品设计。",
+   "scene": "关注加密隐私与互联网立法的技术人员"
   },
   {
    "rank": 4,
    "title": "Ask HN: Is there is any open source Hacker News alternative?",
    "url": "https://news.ycombinator.com/item?id=50826155",
    "desc": "I like Hacker News, but I hate the fact that it's not opensource and I started hating using any single propriety service. Is there is any opensource alternative? Bonus po…",
-   "heat": "36 points · 50 comments",
+   "heat": "36 points · 51 comments",
    "source": "Hacker News",
    "board": "需求榜",
    "category": "项目需求",
@@ -507,6 +556,18 @@
   },
   {
    "rank": 4,
+   "title": "湖北原省长王晓东被双开",
+   "url": "https://www.toutiao.com/trending/7717991644909764644/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%221%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227717991644909764644%22%2C%22hot_board_impr_id%22%3A%2220261212031322C7E127A9CB24E5AEA58A%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E6%B9%96%E5%8C%97%E5%8E%9F%E7%9C%81%E9%95%BF%E7%8E%8B%E6%99%93%E4%B8%9C%E8%A2%AB%E5%8F%8C%E5%BC%80%22%7D&rank=&style_id=40132&topic_id=7717991644909764644",
+   "desc": "今日头条热榜事件",
+   "heat": "热度 2939万",
+   "source": "今日头条",
+   "board": "热榜",
+   "category": "热门话题",
+   "note": "湖北省原省长王晓东被开除党籍和公职，属官方通报的纪律审查结果，具体事由以权威发布为准。",
+   "scene": "关注反腐动态与地方政务的时政读者"
+  },
+  {
+   "rank": 4,
    "title": "大国粮仓是如何交出高分答卷的",
    "url": "https://m.baidu.com/s?word=%E5%A4%A7%E5%9B%BD%E7%B2%AE%E4%BB%93%E6%98%AF%E5%A6%82%E4%BD%95%E4%BA%A4%E5%87%BA%E9%AB%98%E5%88%86%E7%AD%94%E5%8D%B7%E7%9A%84&sa=fyb_news",
    "desc": "百度热搜实时热点",
@@ -519,46 +580,46 @@
   },
   {
    "rank": 4,
-   "title": "美股三大指数走高，纳指涨超1%",
-   "url": "https://www.huxiu.com/moment/1304589",
-   "desc": "美股三大指数走高，纳指涨超1%。截至目前，道琼斯指数涨0.47%，标普500指数涨0.64%，纳斯达克综合指数涨1.04%。台积电股价上涨0.85%，博通股价上涨6.6%，美光科技股价上涨5.86%，超威半导体股价上涨1.57%，阿斯麦股价上涨3.83%，英特尔股价上涨1.8%。",
+   "title": "macOS Touch ID (platform authenticator) not supported on AWS Workspaces client?",
+   "url": "https://stackoverflow.com/questions/80022595/macos-touch-id-platform-authenticator-not-supported-on-aws-workspaces-client",
+   "desc": "Issue: On macOS, Touch ID passkeys (iCloud Keychain) cannot be used to authenticate via the WorkSpaces client. When a WebAuthn passkey prompt is triggered, the…",
+   "heat": "34 浏览 · 0 赞 · 0 回答",
+   "source": "Stack Overflow",
+   "board": "需求榜",
+   "category": "项目需求",
+   "note": "在 macOS 上通过 AWS WorkSpaces 客户端使用 Touch ID 通行密钥时无法认证，想确认是否支持及如何解决。",
+   "scene": "用云桌面办公且依赖通行密钥的 macOS 用户"
+  },
+  {
+   "rank": 4,
+   "title": "市场消息：奈飞世界杯转播协议估值在37.5亿至40亿美元之间，以7亿美元的优势击败出价第二高的竞标者",
+   "url": "https://www.huxiu.com/moment/1304592",
+   "desc": "虎嗅 24 小时动态",
    "heat": "虎嗅",
    "source": "虎嗅",
    "board": "热榜",
    "category": "热门话题",
-   "note": "美股三大指数集体上涨，纳指涨幅领先，芯片股表现活跃，反映市场风险偏好回暖。",
-   "scene": "盯盘美股的二级市场投资者"
-  },
-  {
-   "rank": 4,
-   "title": "TraitHub",
-   "url": "https://betalist.com/startups/traithub",
-   "desc": "A platform for trait-based connections, collaborations, and growth",
-   "heat": "Betalist 新品",
-   "source": "Betalist",
-   "board": "新品榜",
-   "category": "热门产品",
-   "note": "按特质匹配人与人的平台，帮用户找到气味相投的伙伴做连接、协作和成长。",
-   "scene": "想按兴趣特质结识同好的人"
+   "note": "流媒体平台为拿下世界杯转播权开出高价并大幅领先对手，体育版权争夺正被互联网巨头重新定价。",
+   "scene": "关注体育版权与流媒体竞争格局的从业者"
   },
   {
    "rank": 5,
-   "title": "Show HN: I scored 12k stays near national parks for dark skies and quiet",
-   "url": "https://unplugstays.com/",
-   "desc": "Show HN 新品首发",
-   "heat": "4 points · 1 comments",
+   "title": "DeepSeek weighs $250B IPO, filing by February",
+   "url": "https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/",
+   "desc": "Hacker News 首页",
+   "heat": "391 points · 422 comments",
    "source": "Hacker News",
    "board": "热榜",
-   "category": "热门产品",
-   "note": "作者筛选了国家公园附近约一万两千处住宿，按暗夜星空和安静程度打分，方便观星出行。",
-   "scene": "计划去国家公园看星空的旅行者"
+   "category": "热门话题",
+   "note": "从标题看，DeepSeek 正评估规模约 2500 亿美元的 IPO，并计划在二月前提交文件，具体细节尚待证实。",
+   "scene": "关注 AI 公司与资本市场动向的从业者"
   },
   {
    "rank": 5,
    "title": "Ask HN: Is \"automating science via AI\" just code for curing aging?",
    "url": "https://news.ycombinator.com/item?id=50839323",
    "desc": "Could it be that some AI startups describe their goal as automating science because they want to be taken seriously and avoid being judged for what really motivates their…",
-   "heat": "20 points · 34 comments",
+   "heat": "20 points · 35 comments",
    "source": "Hacker News",
    "board": "需求榜",
    "category": "项目需求",
@@ -615,6 +676,18 @@
   },
   {
    "rank": 5,
+   "title": "create python module using swig",
+   "url": "https://stackoverflow.com/questions/80022594/create-python-module-using-swig",
+   "desc": "I have a c++ class which i wrap into Python using swig. (The whole project setup contains also cmake). My c++ Class returns some \"pointers\" as uintptr_t . I wou…",
+   "heat": "56 浏览 · 0 赞 · 0 回答",
+   "source": "Stack Overflow",
+   "board": "需求榜",
+   "category": "项目需求",
+   "note": "用 SWIG 把返回 uintptr_t 指针的 C++ 类封装成 Python 模块，想解决指针在 Python 侧如何正确接收和使用的问题。",
+   "scene": "做 C++ 与 Python 混合绑定的开发者"
+  },
+  {
+   "rank": 5,
    "title": "找了个不用装软件的在线截屏工具，截完直接标注下载",
    "url": "https://w2solo.com/topics/8783",
    "desc": "聊天讨论 · 作者 muxiao",
@@ -627,15 +700,27 @@
   },
   {
    "rank": 5,
-   "title": "比尔·盖茨批评特朗普推动黄仁勋复职，称政府干预“非常不寻常”",
-   "url": "https://www.huxiu.com/moment/1304588",
-   "desc": "微软联合创始人比尔·盖茨批评美国总统唐纳德·特朗普推动黄仁勋重新担任英伟达首席执行官，称这一干预“非常不寻常”。“一个共和党政府告诉公司董事会该怎么做，这是非常不寻常的，”盖茨表示。“特朗普政府联系公司董事会并施加影响。我不了解英伟达事件的细节，但我认为事情不应该这样运作，”他补充说，并提及特朗普政府持有竞争对手芯片制造商英特尔的股份。盖…",
+   "title": "宗馥莉，现身颁奖现场",
+   "url": "https://www.huxiu.com/moment/1304591",
+   "desc": "12月11日傍晚，宏胜集团微信公众号发文称，12月10日~11日，宏胜集团召开2026年度总结暨表彰大会。从微信公众号披露的图片来看，宏胜集团董事长宗馥莉现场参与颁奖。 在公众号文章中，宏胜集团披露，高速水线、大包装水线项目如期落地。今年以来，多项产线新项目从图纸走向稳定运行，多品类、小批量、快切换的柔性生产能力逐步成为现实。 同时，宏胜…",
    "heat": "虎嗅",
    "source": "虎嗅",
    "board": "热榜",
    "category": "热门话题",
-   "note": "比尔·盖茨公开批评特朗普推动黄仁勋复职，认为政府干预公司董事会「非常不寻常」，涉及政商边界之争。",
-   "scene": "关注科技公司与政治关系的观察者"
+   "note": "宏胜集团开年度总结表彰会，宗馥莉到场颁奖，同时披露多条产线项目落地，外界关注其经营动向。",
+   "scene": "关注饮料行业与家族企业动向的财经读者"
+  },
+  {
+   "rank": 6,
+   "title": "Show HN: Pandra – Declarative, portable, and reproducible AI agents",
+   "url": "https://github.com/pandra-io/pandra/",
+   "desc": "Recently I’ve been working with agents in a way that I think stands out among conventional methods. After receiving positive feedback from colleagues who've tried it, we…",
+   "heat": "5 points · 0 comments",
+   "source": "Hacker News",
+   "board": "热榜",
+   "category": "热门产品",
+   "note": "用声明式方式定义 AI 智能体，强调可移植和可复现，方便把同一套配置换个环境跑起来。",
+   "scene": "需要稳定复现智能体行为的开发者"
   },
   {
    "rank": 6,
@@ -675,15 +760,15 @@
   },
   {
    "rank": 6,
-   "title": "G20迈阿密峰会邀请名单的“门道”",
-   "url": "https://www.toutiao.com/trending/7717515397298111002/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%226%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227717515397298111002%22%2C%22hot_board_impr_id%22%3A%2220261212010626CE48E15DA75DD510FF02%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22G20%E8%BF%88%E9%98%BF%E5%AF%86%E5%B3%B0%E4%BC%9A%E9%82%80%E8%AF%B7%E5%90%8D%E5%8D%95%E7%9A%84%E2%80%9C%E9%97%A8%E9%81%93%E2%80%9D%22%7D&rank=&style_id=40132&topic_id=7717515397298111002",
-   "desc": "interpretation",
-   "heat": "热度 2353万",
+   "title": "国家为何再次强调生育支持",
+   "url": "https://www.toutiao.com/trending/7718042737789898266/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2213%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227718042737789898266%22%2C%22hot_board_impr_id%22%3A%2220261212031322C7E127A9CB24E5AEA58A%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E5%9B%BD%E5%AE%B6%E4%B8%BA%E4%BD%95%E5%86%8D%E6%AC%A1%E5%BC%BA%E8%B0%83%E7%94%9F%E8%82%B2%E6%94%AF%E6%8C%81%22%7D&rank=&style_id=40132&topic_id=7718042737789898266",
+   "desc": "今日头条热榜事件",
+   "heat": "热度 2407万",
    "source": "今日头条",
    "board": "热榜",
    "category": "热门话题",
-   "note": "围绕G20迈阿密峰会邀请名单分析其背后的外交考量与席位安排，属解读性内容。",
-   "scene": "关注国际峰会与外交礼仪的分析人士"
+   "note": "国家层面再次强调生育支持政策，涉及育儿、托育等配套方向，与育龄人群和家庭政策关注者相关。",
+   "scene": "关注人口与生育政策的普通家庭和研究者"
   },
   {
    "rank": 6,
@@ -699,27 +784,39 @@
   },
   {
    "rank": 6,
-   "title": "Inko 0.22.0 released",
-   "url": "https://inko-lang.org/news/inko-0-22-0-released/",
-   "desc": "技术社区热帖",
-   "heat": "7 points · 5 comments · plt / release",
-   "source": "Lobsters",
-   "board": "热榜",
-   "category": "热门话题",
-   "note": "Inko 语言发布 0.22.0 版本，属面向开发者的编程语言更新，具体改动见发布说明。",
-   "scene": "关注小众编程语言演进的技术开发者"
+   "title": "I deployed a React app to Cloudflare from my GitHub, but the link created is blank and it shows me an MIME type error",
+   "url": "https://stackoverflow.com/questions/80022572/i-deployed-a-react-app-to-cloudflare-from-my-github-but-the-link-created-is-bla",
+   "desc": "I deployed a React project on Cloudflare using a GitHub repository, but whenever I check the link it created it gives a blank page and when I checked the consol…",
+   "heat": "106 浏览 · -3 赞 · 0 回答",
+   "source": "Stack Overflow",
+   "board": "需求榜",
+   "category": "项目需求",
+   "note": "React应用经GitHub部署到Cloudflare后打开是白屏，控制台报MIME类型错误，需要定位部署配置或构建产物的问题。",
+   "scene": "用Cloudflare部署前端的新手开发者"
   },
   {
    "rank": 6,
-   "title": "美股三大指数走高",
-   "url": "https://www.huxiu.com/moment/1304587",
-   "desc": "美股三大指数走高，截至目前，道琼斯指数涨0.39%，标普500指数涨0.49%，纳斯达克综合指数涨0.80%。",
+   "title": "谷歌自 2.22 版起将 TensorFlow 转入维护模式，并建议新的生成式 AI 项目使用 Keras 3、JAX 或 TorchTPU。其中，TorchT…",
+   "url": "https://www.huxiu.com/moment/1304590",
+   "desc": "虎嗅 24 小时动态",
    "heat": "虎嗅",
    "source": "虎嗅",
    "board": "热榜",
    "category": "热门话题",
-   "note": "美股三大指数小幅走高，道指、标普与纳指均录得涨幅，市场情绪偏暖。",
-   "scene": "关注海外市场走势的财经读者"
+   "note": "TensorFlow 新版本起转入维护模式，官方建议新项目改用 Keras 3、JAX 等方案，AI 框架格局再起变化。",
+   "scene": "做机器学习工程选型的技术负责人"
+  },
+  {
+   "rank": 7,
+   "title": "HashiCorp hasn't updated about the breach since 44 hours",
+   "url": "https://twitter.com/GergelyOrosz/status/2131369752366821563",
+   "desc": "Hacker News 首页",
+   "heat": "275 points · 95 comments",
+   "source": "Hacker News",
+   "board": "热榜",
+   "category": "热门话题",
+   "note": "HashiCorp 被曝发生安全事件后已超过 44 小时未更新进展，使用其基础设施工具的运维人员需保持警惕。",
+   "scene": "使用 HashiCorp 产品的运维与安全工程师"
   },
   {
    "rank": 7,
@@ -759,27 +856,51 @@
   },
   {
    "rank": 7,
-   "title": "纽约大批民众法院外声援梁杰财",
-   "url": "https://www.toutiao.com/trending/7717953350475104795/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%228%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227717953350475104795%22%2C%22hot_board_impr_id%22%3A%2220261212010626CE48E15DA75DD510FF02%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E7%BA%BD%E7%BA%A6%E5%A4%A7%E6%89%B9%E6%B0%91%E4%BC%97%E6%B3%95%E9%99%A2%E5%A4%96%E5%A3%B0%E6%8F%B4%E6%A2%81%E6%9D%B0%E8%B4%A2%22%7D&rank=&style_id=40132&topic_id=7717953350475104795",
+   "title": "内塔尼亚胡下台",
+   "url": "https://www.toutiao.com/trending/7717811142231330367/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%225%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227717811142231330367%22%2C%22hot_board_impr_id%22%3A%2220261212031322C7E127A9CB24E5AEA58A%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E5%86%85%E5%A1%94%E5%B0%BC%E4%BA%9A%E8%83%A1%E4%B8%8B%E5%8F%B0%22%7D&rank=&style_id=40132&topic_id=7717811142231330367",
    "desc": "今日头条热榜事件",
-   "heat": "热度 2129万",
+   "heat": "热度 2178万",
    "source": "今日头条",
    "board": "热榜",
    "category": "热门话题",
-   "note": "纽约大批民众在法院外声援梁杰财，属海外华人相关案件的现场声援活动，细节以公开报道为准。",
-   "scene": "关注海外华人案件与社区动态的读者"
+   "note": "今日头条热榜出现内塔尼亚胡下台相关话题，涉及以色列政局变动，具体进展以权威报道为准。",
+   "scene": "关注中东局势与国际新闻的读者"
   },
   {
    "rank": 7,
-   "title": "闪婚后丈夫发现妻子患精神分裂症",
-   "url": "https://m.baidu.com/s?word=%E9%97%AA%E5%A9%9A%E5%90%8E%E4%B8%88%E5%A4%AB%E5%8F%91%E7%8E%B0%E5%A6%BB%E5%AD%90%E6%82%A3%E7%B2%BE%E7%A5%9E%E5%88%86%E8%A3%82%E7%97%87&sa=fyb_news",
+   "title": "居民增收 增什么怎么增",
+   "url": "https://m.baidu.com/s?word=%E5%B1%85%E6%B0%91%E5%A2%9E%E6%94%B6+%E5%A2%9E%E4%BB%80%E4%B9%88%E6%80%8E%E4%B9%88%E5%A2%9E&sa=fyb_news",
    "desc": "百度热搜实时热点",
    "heat": "热搜第 7 名",
    "source": "百度热搜",
    "board": "热榜",
    "category": "热门话题",
-   "note": "闪婚后丈夫发现妻子患精神分裂症，涉及婚姻知情与疾病披露的纠纷，引发对婚前告知义务的讨论。",
-   "scene": "关注婚姻家事法律议题的读者"
+   "note": "居民增收成为热议话题，讨论集中在增什么、怎么增，关系到普通人的收入预期与消费能力。",
+   "scene": "关注收入分配与民生政策的普通读者"
+  },
+  {
+   "rank": 7,
+   "title": "Sony's Camera BootROM Backdoor",
+   "url": "https://www.da.vidbuchanan.co.uk/blog/sony-backdoor.html",
+   "desc": "技术社区热帖",
+   "heat": "6 points · 1 comments · reversing / security",
+   "source": "Lobsters",
+   "board": "热榜",
+   "category": "热门话题",
+   "note": "有技术帖讨论索尼相机 BootROM 存在后门的问题，涉及相机固件安全，摄影与安全圈都在关注。",
+   "scene": "关注硬件安全的工程师与摄影爱好者"
+  },
+  {
+   "rank": 7,
+   "title": "Windows Ribbon Framework (IUIFramework): combo box ItemsSource collection rejected with E_NOINTERFACE",
+   "url": "https://stackoverflow.com/questions/80022571/windows-ribbon-framework-iuiframework-combo-box-itemssource-collection-reject",
+   "desc": "I've been trying to add a combo box to a native Windows Ribbon ( IUIFramework , not MFC's CMFCRibbonBar ) in a Win32/MFC x64 app built with Visual Studio 2022/2…",
+   "heat": "42 浏览 · 1 赞 · 0 回答",
+   "source": "Stack Overflow",
+   "board": "需求榜",
+   "category": "项目需求",
+   "note": "在原生Windows Ribbon里给下拉框绑定数据源时被拒并报E_NOINTERFACE，需要弄清正确的绑定方式或接口实现。",
+   "scene": "用Win32/MFC开发桌面应用的C++程序员"
   },
   {
    "rank": 7,
@@ -795,63 +916,111 @@
   },
   {
    "rank": 7,
-   "title": "陕西一职业技术学院女生在宿舍遭多人扇耳光踢打：校方正处理，警方已立案",
-   "url": "https://www.huxiu.com/moment/1304586",
-   "desc": "12月11日，网民在社交平台发布视频称，陕西某职业技术学院学生宿舍内，一名女生遭多人轮番拽头发、扇耳光、踢打，旁边还有人拍摄视频。一段一分多钟的视频显示，被打女生还被要求道歉。 事发职业技术学院办公室和学生处工作人员表示，此事正在处理中。 警方知情人告诉记者，“此事好长时间了”，目前已经立案，正在办理中。",
+   "title": "美股三大指数走高，纳指涨超1%",
+   "url": "https://www.huxiu.com/moment/1304589",
+   "desc": "美股三大指数走高，纳指涨超1%。截至目前，道琼斯指数涨0.47%，标普500指数涨0.64%，纳斯达克综合指数涨1.04%。台积电股价上涨0.85%，博通股价上涨6.6%，美光科技股价上涨5.86%，超威半导体股价上涨1.57%，阿斯麦股价上涨3.83%，英特尔股价上涨1.8%。",
    "heat": "虎嗅",
    "source": "虎嗅",
    "board": "热榜",
    "category": "热门话题",
-   "note": "陕西一所职业技术学院女生在宿舍被多人扇耳光、踢打，视频流传后校方称正在处理，警方已立案。校园暴力如何处置、责任如何认定，牵动学生和家长。",
-   "scene": "关注校园安全与学生权益的家长、教育从业者"
+   "note": "美股三大指数集体上涨，纳指涨幅领先，芯片股表现活跃，反映市场风险偏好回暖。",
+   "scene": "盯盘美股的二级市场投资者"
+  },
+  {
+   "rank": 7,
+   "title": "TraitHub",
+   "url": "https://betalist.com/startups/traithub",
+   "desc": "A platform for trait-based connections, collaborations, and growth",
+   "heat": "Betalist 新品",
+   "source": "Betalist",
+   "board": "新品榜",
+   "category": "热门产品",
+   "note": "按特质匹配人与人的平台，帮用户找到气味相投的伙伴做连接、协作和成长。",
+   "scene": "想按兴趣特质结识同好的人"
   },
   {
    "rank": 8,
-   "title": "OpenFace – A permanent archive for open-source AI models",
-   "url": "https://openface.co/",
+   "title": "Show HN: Get OpenAI's Patented Scrolling",
+   "url": "https://kylestanfield.com/gpt-scroll/",
+   "desc": "Show HN 新品首发",
+   "heat": "4 points · 1 comments",
+   "source": "Hacker News",
+   "board": "热榜",
+   "category": "热门产品",
+   "note": "把 OpenAI 那套专利滚动效果做成了可直接用的实现，省去自己啃专利文档再手写一遍的功夫。",
+   "scene": "想给网页加上顺滑滚动交互的前端开发者"
+  },
+  {
+   "rank": 8,
+   "title": "Claude suspected I was removing DRM from Kindle books (I own) & shut itself down",
+   "url": "https://twitter.com/jcenters/status/2131159012800626885",
    "desc": "Hacker News 首页",
-   "heat": "405 points · 94 comments",
+   "heat": "219 points · 164 comments",
    "source": "Hacker News",
    "board": "热榜",
    "category": "热门话题",
-   "note": "从标题看，这是一个为开源 AI 模型提供长期存档的项目，在技术社区被讨论。开源模型常因链接失效而难复现，存档关系到研究与复用。",
-   "scene": "做 AI 模型复现和开源维护的开发者"
+   "note": "有用户称 Claude 在察觉其去除自有 Kindle 电子书 DRM 后自行中止操作，引发对 AI 助手边界判断的讨论。",
+   "scene": "关注 AI 助手行为边界的开发者与电子书用户"
   },
   {
    "rank": 8,
-   "title": "Tell HN: Kagi Assistant Morphs into Assistant and Playground",
-   "url": "https://news.ycombinator.com/item?id=50843707",
-   "desc": "No write-up from Kagi yet, but it looks like Playground is like the old Assistant, and the new Assistant is able to generate artifacts and offers more agentic functionali…",
-   "heat": "7 points · 1 comments",
+   "title": "Ask HN: Should companies pay for their developers' AI token costs?",
+   "url": "https://news.ycombinator.com/item?id=50848919",
+   "desc": "Do you think individuals should pay, since using AI as a tool to boost productivity raises their own value? Or should the company cover at least part of it, since it rais…",
+   "heat": "7 points · 18 comments",
    "source": "Hacker News",
    "board": "需求榜",
    "category": "项目需求",
-   "note": "Kagi助手改版，拆成助手和Playground两块，新助手能生成产物并带更多智能体能力，老功能挪到了Playground。",
-   "scene": "Kagi搜索或AI工具用户"
+   "note": "讨论开发者用 AI 提升效率产生的 token 费用该由个人还是公司承担，涉及成本归属与收益分配。",
+   "scene": "关注 AI 工具成本分摊的技术团队管理者"
   },
   {
    "rank": 8,
-   "title": "张萌中了肝吸虫连续发烧2周",
-   "url": "https://m.baidu.com/s?word=%E5%BC%A0%E8%90%8C%E4%B8%AD%E4%BA%86%E8%82%9D%E5%90%B8%E8%99%AB%E8%BF%9E%E7%BB%AD%E5%8F%91%E7%83%A72%E5%91%A8&sa=fyb_news",
-   "desc": "百度热搜实时热点",
+   "title": "国际金价下跌水贝为何人满为患",
+   "url": "https://www.toutiao.com/trending/7718003929941806628/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2213%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227718003929941806628%22%2C%22hot_board_impr_id%22%3A%2220261212031322C7E127A9CB24E5AEA58A%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E5%9B%BD%E9%99%85%E9%87%91%E4%BB%B7%E4%B8%8B%E8%B7%8C%E6%B0%B4%E8%B4%9D%E4%B8%BA%E4%BD%95%E4%BA%BA%E6%BB%A1%E4%B8%BA%E6%82%A3%22%7D&rank=&style_id=40132&topic_id=7718003929941806628",
+   "desc": "interpretation",
+   "heat": "热度 1970万",
+   "source": "今日头条",
+   "board": "热榜",
+   "category": "热门话题",
+   "note": "国际金价下跌，深圳水贝却人满为患，反映消费者趁低价买入黄金的心态，与金饰买家和投资者相关。",
+   "scene": "关注黄金价格与消费动向的投资者"
+  },
+  {
+   "rank": 8,
+   "title": "周迅：当下最想组建家庭",
+   "url": "https://m.baidu.com/s?word=%E5%91%A8%E8%BF%85%EF%BC%9A%E5%BD%93%E4%B8%8B%E6%9C%80%E6%83%B3%E7%BB%84%E5%BB%BA%E5%AE%B6%E5%BA%AD&sa=fyb_news",
+   "desc": "百度热搜 · 热议 / 热度飙升",
    "heat": "热搜第 8 名",
    "source": "百度热搜",
    "board": "热榜",
    "category": "热门话题",
-   "note": "演员张萌因感染肝吸虫连续发烧两周登上热搜，引发对寄生虫病和饮食卫生的讨论。生食淡水鱼虾是常见感染途径，值得普通人留意。",
-   "scene": "关注食品安全与健康科普的普通读者"
+   "note": "演员周迅在公开场合表示当下最想组建家庭，相关话题登上热搜。属于明星个人生活表态引发的公众讨论。",
+   "scene": "关注娱乐动态和明星话题的网友"
   },
   {
    "rank": 8,
-   "title": "这天气德爷跟贝爷来了也得喊爸爸",
-   "url": "https://www.bilibili.com/video/BV1LiCtzeE9p",
-   "desc": "刘教户外 · 日常",
-   "heat": "45万 播放 · 4.5万 点赞 · 1717 评论",
+   "title": "《绝区零》绳网热门丨发牌888",
+   "url": "https://www.bilibili.com/video/BV19ZCszQEFD",
+   "desc": "绝区零第一可爱兔宝 · 手机游戏",
+   "heat": "44万 播放 · 7.2万 点赞 · 7194 评论",
    "source": "哔哩哔哩",
    "board": "热榜",
    "category": "热门话题",
-   "note": "户外博主用夸张说法形容当前天气的极端程度，连知名野外生存达人也扛不住。极端天气下的户外风险，是这类内容真正想提醒的事。",
-   "scene": "喜欢户外活动和野外生存内容的观众"
+   "note": "《绝区零》绳网热门内容更新，属于游戏内的社区话题栏目，面向该游戏的活跃玩家。",
+   "scene": "《绝区零》玩家"
+  },
+  {
+   "rank": 8,
+   "title": "Inko 0.22.0 released",
+   "url": "https://inko-lang.org/news/inko-0-22-0-released/",
+   "desc": "技术社区热帖",
+   "heat": "8 points · 5 comments · plt / release",
+   "source": "Lobsters",
+   "board": "热榜",
+   "category": "热门话题",
+   "note": "Inko 语言发布 0.22.0 版本，属面向开发者的编程语言更新，具体改动见发布说明。",
+   "scene": "关注小众编程语言演进的技术开发者"
   },
   {
    "rank": 8,
@@ -867,39 +1036,63 @@
   },
   {
    "rank": 8,
-   "title": "腾讯云：官方维护的Terraform Provider不受HashiCorp安全事件直接影响",
-   "url": "https://www.huxiu.com/moment/1304585",
-   "desc": "12月11日晚，腾讯云面向通过Terraform管理腾讯云资源的客户发布HashiCorp安全事件风险通告。通告称，腾讯云官方维护的Terraform Provider不受本次事件直接影响。当前需要客户重点关注的，是HCP Terraform中留存的腾讯云凭据，以及从HashiCorp发布站点获取Provider制品的链路。",
+   "title": "做了个 200 多个工具的浏览器工具站，文件大多在本地处理，想听听哪里不好用",
+   "url": "https://w2solo.com/topics/8823",
+   "desc": "利器 · 作者 ALinkgram",
+   "heat": "47 浏览 · 2 回复 · 社区热议",
+   "source": "w2solo",
+   "board": "热榜",
+   "category": "热门话题",
+   "note": "开发者做了个收录两百多个工具的浏览器工具站，多数文件在本地处理，公开征集使用反馈。本地处理意味着数据不上传，隐私是卖点。",
+   "scene": "常用在线小工具的普通用户和前端开发者"
+  },
+  {
+   "rank": 8,
+   "title": "比尔·盖茨批评特朗普推动黄仁勋复职，称政府干预“非常不寻常”",
+   "url": "https://www.huxiu.com/moment/1304588",
+   "desc": "微软联合创始人比尔·盖茨批评美国总统唐纳德·特朗普推动黄仁勋重新担任英伟达首席执行官，称这一干预“非常不寻常”。“一个共和党政府告诉公司董事会该怎么做，这是非常不寻常的，”盖茨表示。“特朗普政府联系公司董事会并施加影响。我不了解英伟达事件的细节，但我认为事情不应该这样运作，”他补充说，并提及特朗普政府持有竞争对手芯片制造商英特尔的股份。盖…",
    "heat": "虎嗅",
    "source": "虎嗅",
    "board": "热榜",
    "category": "热门话题",
-   "note": "腾讯云发布通告，称其官方维护的 Terraform Provider 不受 HashiCorp 安全事件直接影响，但提醒客户关注 HCP Terraform 中留存的凭据和制品获取链路。",
-   "scene": "用 Terraform 管理云资源的运维和 SRE 工程师"
+   "note": "比尔·盖茨公开批评特朗普推动黄仁勋复职，认为政府干预公司董事会「非常不寻常」，涉及政商边界之争。",
+   "scene": "关注科技公司与政治关系的观察者"
   },
   {
    "rank": 9,
-   "title": "Stop the STOP CSAM Act",
-   "url": "https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/",
+   "title": "Show HN: OpenBotPolice – Make sure your agents stay aligned",
+   "url": "https://github.com/stoyan-stoyanov/openbotpolice",
+   "desc": "Hello HN! Over the past weeks, there have been several reports from ML practitioners describing coding agents sabotaging their research. It is yet to be seen whether this…",
+   "heat": "4 points · 0 comments",
+   "source": "Hacker News",
+   "board": "热榜",
+   "category": "热门产品",
+   "note": "针对智能体可能跑偏甚至暗中捣乱的问题，提供一层监控，帮使用者确认代理的行为还在预期范围内。",
+   "scene": "跑自动化编码智能体的机器学习研究者"
+  },
+  {
+   "rank": 9,
+   "title": "Revealed: UK Police Are Using Phone-Extraction Technology Against Activists",
+   "url": "https://zeteo.uk/p/revealed-how-uk-police-use-phone",
    "desc": "Hacker News 首页",
-   "heat": "404 points · 100 comments",
+   "heat": "214 points · 125 comments",
    "source": "Hacker News",
    "board": "热榜",
    "category": "热门话题",
-   "note": "技术社区在讨论一项名为 STOP CSAM 的法案，争议集中在打击儿童性虐待内容与加密、隐私之间的边界。立法走向可能影响互联网产品设计。",
-   "scene": "关注加密隐私与互联网立法的技术人员"
+   "note": "调查披露英国警方对活动人士使用手机数据提取技术，涉及隐私与执法边界，引发技术与人权领域关注。",
+   "scene": "关注隐私权与执法技术的观察者"
   },
   {
    "rank": 9,
-   "title": "Ask HN: Parents of HN, how do you guide your kids into digital life?",
-   "url": "https://news.ycombinator.com/item?id=50852567",
-   "desc": "Beyond delaying the first device as much as possible, what's your approach? I am less interested in technical advice. It tends to change frequently.",
-   "heat": "6 points · 9 comments",
+   "title": "Tell HN: Kagi Assistant Morphs into Assistant and Playground",
+   "url": "https://news.ycombinator.com/item?id=50843707",
+   "desc": "No write-up from Kagi yet, but it looks like Playground is like the old Assistant, and the new Assistant is able to generate artifacts and offers more agentic functionali…",
+   "heat": "7 points · 1 comments",
    "source": "Hacker News",
    "board": "需求榜",
    "category": "项目需求",
-   "note": "除了尽量晚给孩子设备，还想知道怎么引导孩子进入数字生活，更关心长期习惯和态度而非易变的技术手段。",
-   "scene": "有孩子的技术从业者家长"
+   "note": "Kagi助手改版，拆成助手和Playground两块，新助手能生成产物并带更多智能体能力，老功能挪到了Playground。",
+   "scene": "Kagi搜索或AI工具用户"
   },
   {
    "rank": 9,
@@ -915,15 +1108,15 @@
   },
   {
    "rank": 9,
-   "title": "俄海军核潜艇已全部就绪意味着什么",
-   "url": "https://www.toutiao.com/trending/7718030198293138970/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2213%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227718030198293138970%22%2C%22hot_board_impr_id%22%3A%2220261212010626CE48E15DA75DD510FF02%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E4%BF%84%E6%B5%B7%E5%86%9B%E6%A0%B8%E6%BD%9C%E8%89%87%E5%B7%B2%E5%85%A8%E9%83%A8%E5%B0%B1%E7%BB%AA%E6%84%8F%E5%91%B3%E7%9D%80%E4%BB%80%E4%B9%88%22%7D&rank=&style_id=40132&topic_id=7718030198293138970",
+   "title": "女子收420万彩礼结婚不到一年离婚",
+   "url": "https://www.toutiao.com/trending/7717587047456703014/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%226%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227717587047456703014%22%2C%22hot_board_impr_id%22%3A%2220261212031322C7E127A9CB24E5AEA58A%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E5%A5%B3%E5%AD%90%E6%94%B6420%E4%B8%87%E5%BD%A9%E7%A4%BC%E7%BB%93%E5%A9%9A%E4%B8%8D%E5%88%B0%E4%B8%80%E5%B9%B4%E7%A6%BB%E5%A9%9A%22%7D&rank=&style_id=40132&topic_id=7717587047456703014",
    "desc": "今日头条热榜事件",
-   "heat": "热度 1743万",
+   "heat": "热度 1783万",
    "source": "今日头条",
    "board": "热榜",
    "category": "热门话题",
-   "note": "俄海军核潜艇据报已全部就绪，引发对其战略意图和地区局势的解读。核力量动向通常被视为信号，牵动国际安全观察。",
-   "scene": "关注国际军事与地缘局势的读者"
+   "note": "今日头条热榜出现女子收 420 万彩礼结婚不到一年便离婚的事件，围绕高额彩礼的讨论再次升温。",
+   "scene": "关注婚恋与彩礼话题的普通网友"
   },
   {
    "rank": 9,
@@ -939,27 +1132,27 @@
   },
   {
    "rank": 9,
-   "title": "实拍白内障手术，医生在你的眼球里做了什么？",
-   "url": "https://www.bilibili.com/video/BV1rCCszwEzx",
-   "desc": "亿点点不一样 · 科学科普",
-   "heat": "44万 播放 · 3.8万 点赞 · 1365 评论",
+   "title": "这天气德爷跟贝爷来了也得喊爸爸",
+   "url": "https://www.bilibili.com/video/BV1LiCtzeE9p",
+   "desc": "刘教户外 · 日常",
+   "heat": "56万 播放 · 5.3万 点赞 · 2016 评论",
    "source": "哔哩哔哩",
    "board": "热榜",
    "category": "热门话题",
-   "note": "科普视频实拍白内障手术过程，讲解医生在眼球内具体做了什么。用直观画面解释常见眼科手术，帮助观众理解原理、减少恐惧。",
-   "scene": "对医学科普和眼科手术好奇的普通观众"
+   "note": "户外博主用夸张说法形容当前天气的极端程度，连知名野外生存达人也扛不住。极端天气下的户外风险，是这类内容真正想提醒的事。",
+   "scene": "喜欢户外活动和野外生存内容的观众"
   },
   {
    "rank": 9,
-   "title": "What are you doing this weekend?",
-   "url": "https://lobste.rs/s/ckfnrp",
-   "desc": "Feel free to tell what you plan on doing this weekend and even ask for help or feedback. Please keep in mind it’s more than OK to do nothing at all too!",
-   "heat": "8 points · 16 comments · ask / programming",
+   "title": "Why write engineering blog posts?",
+   "url": "https://writethatblog.substack.com/p/why-write-engineering-blog-posts",
+   "desc": "技术社区热帖",
+   "heat": "9 points · 5 comments · practices",
    "source": "Lobsters",
    "board": "热榜",
    "category": "热门话题",
-   "note": "技术社区发起周末闲聊帖，邀请大家分享周末安排，也欢迎提问或求反馈，并强调什么都不做同样没问题。属于社区日常互动。",
-   "scene": "参与技术社区日常交流的开发者"
+   "note": "有技术帖讨论工程师为什么要写技术博客，涉及写作对职业成长的价值，适合想动笔的技术人参考。",
+   "scene": "考虑开始写技术博客的工程师"
   },
   {
    "rank": 9,
@@ -975,15 +1168,15 @@
   },
   {
    "rank": 9,
-   "title": "做了个 200 多个工具的浏览器工具站，文件大多在本地处理，想听听哪里不好用",
-   "url": "https://w2solo.com/topics/8823",
-   "desc": "利器 · 作者 ALinkgram",
-   "heat": "46 浏览 · 2 回复 · 社区热议",
-   "source": "w2solo",
+   "title": "美股三大指数走高",
+   "url": "https://www.huxiu.com/moment/1304587",
+   "desc": "美股三大指数走高，截至目前，道琼斯指数涨0.39%，标普500指数涨0.49%，纳斯达克综合指数涨0.80%。",
+   "heat": "虎嗅",
+   "source": "虎嗅",
    "board": "热榜",
    "category": "热门话题",
-   "note": "开发者做了个收录两百多个工具的浏览器工具站，多数文件在本地处理，公开征集使用反馈。本地处理意味着数据不上传，隐私是卖点。",
-   "scene": "常用在线小工具的普通用户和前端开发者"
+   "note": "美股三大指数小幅走高，道指、标普与纳指均录得涨幅，市场情绪偏暖。",
+   "scene": "关注海外市场走势的财经读者"
   },
   {
    "rank": 9,
@@ -999,58 +1192,58 @@
   },
   {
    "rank": 10,
-   "title": "Whoops We All Relied on Microsoft and Got Burned Again",
-   "url": "https://matduggan.com/whoops-we-all-relied-on-microsoft-and-got-burned-again/",
+   "title": "A Statement from Cryptography Researchers",
+   "url": "https://cryptography-letter.ai",
    "desc": "Hacker News 首页",
-   "heat": "364 points · 145 comments",
+   "heat": "202 points · 41 comments",
    "source": "Hacker News",
    "board": "热榜",
    "category": "热门话题",
-   "note": "技术社区讨论过度依赖微软服务再次出问题带来的教训，指向云服务和平台集中依赖的风险。对做技术选型的团队有参考价值。",
-   "scene": "负责技术选型和系统稳定性的工程师"
+   "note": "密码学研究者发布联合声明，具体内容从标题看不明确，可能与近期密码学或安全政策争议有关。",
+   "scene": "关注密码学与信息安全的研究者"
   },
   {
    "rank": 10,
-   "title": "Tell HN: HCP/Terraform Cloud is still down",
-   "url": "https://news.ycombinator.com/item?id=50849832",
-   "desc": "Do you plan to move from HCP Cloud? What are the best options for a self-hosted alternative?",
-   "heat": "5 points · 0 comments",
+   "title": "Tell HN: Stripe closed our account, keeping $226k we added to Global Payouts",
+   "url": "https://news.ycombinator.com/item?id=50855370",
+   "desc": "TLDR: We contributed $250k of our own business funds to our Stripe Global Payouts account. Stripe shut our account down and has held the $226k balance for 4+ months. -- A…",
+   "heat": "6 points · 5 comments",
    "source": "Hacker News",
    "board": "需求榜",
    "category": "项目需求",
-   "note": "HCP/Terraform Cloud持续宕机，想了解是否该迁移，以及自托管替代方案有哪些靠谱选择。",
-   "scene": "用Terraform管理基础设施的运维或平台工程师"
+   "note": "用户向 Stripe 全球收款账户注入自有资金后账户被关闭，余额被长期扣留，想提醒他人注意资金风险。",
+   "scene": "使用第三方支付平台收付款的跨境业务经营者"
   },
   {
    "rank": 10,
-   "title": "周迅：当下最想组建家庭",
-   "url": "https://m.baidu.com/s?word=%E5%91%A8%E8%BF%85%EF%BC%9A%E5%BD%93%E4%B8%8B%E6%9C%80%E6%83%B3%E7%BB%84%E5%BB%BA%E5%AE%B6%E5%BA%AD&sa=fyb_news",
-   "desc": "百度热搜 · 热议 / 热度飙升",
+   "title": "张萌中了肝吸虫连续发烧2周",
+   "url": "https://m.baidu.com/s?word=%E5%BC%A0%E8%90%8C%E4%B8%AD%E4%BA%86%E8%82%9D%E5%90%B8%E8%99%AB%E8%BF%9E%E7%BB%AD%E5%8F%91%E7%83%A72%E5%91%A8&sa=fyb_news",
+   "desc": "百度热搜实时热点",
    "heat": "热搜第 10 名",
    "source": "百度热搜",
    "board": "热榜",
    "category": "热门话题",
-   "note": "演员周迅在公开场合表示当下最想组建家庭，相关话题登上热搜。属于明星个人生活表态引发的公众讨论。",
-   "scene": "关注娱乐动态和明星话题的网友"
+   "note": "演员张萌因感染肝吸虫连续发烧两周登上热搜，引发对寄生虫病和饮食卫生的讨论。生食淡水鱼虾是常见感染途径，值得普通人留意。",
+   "scene": "关注食品安全与健康科普的普通读者"
   },
   {
    "rank": 10,
-   "title": "如何造假一件国宝？",
-   "url": "https://www.bilibili.com/video/BV1vzCtzaECm",
-   "desc": "南翔 · 短片",
-   "heat": "28万 播放 · 7.6万 点赞 · 582 评论",
+   "title": "穷人写爽文belike:",
+   "url": "https://www.bilibili.com/video/BV1bKCxzjEKB",
+   "desc": "进击的金厂长 · 搞笑",
+   "heat": "42万 播放 · 2.5万 点赞 · 276 评论",
    "source": "哔哩哔哩",
    "board": "热榜",
    "category": "热门话题",
-   "note": "视频以「如何造假一件国宝」为题，从标题看是讲文物仿制或鉴定的门道。借造假话题科普文物工艺与辨别知识。",
-   "scene": "对文物、历史和手工技艺感兴趣的观众"
+   "note": "搞笑视频调侃穷人写爽文的样子，属于网络段子内容，面向喜欢网文吐槽的年轻观众。",
+   "scene": "喜欢网文与搞笑内容的年轻网友"
   },
   {
    "rank": 10,
    "title": "用 Java 探索微信防撤回思路",
    "url": "https://juejin.cn/post/7717128076677496874",
    "desc": "掘金技术热文",
-   "heat": "热度 189 · 324 阅读 · 5 赞",
+   "heat": "热度 189 · 325 阅读 · 5 赞",
    "source": "掘金",
    "board": "热榜",
    "category": "热门话题",
@@ -1059,15 +1252,51 @@
   },
   {
    "rank": 10,
-   "title": "Aria",
-   "url": "https://betalist.com/startups/aria",
-   "desc": "Free color analysis and honest verdicts before you buy",
+   "title": "What are you doing this weekend?",
+   "url": "https://lobste.rs/s/ckfnrp",
+   "desc": "Feel free to tell what you plan on doing this weekend and even ask for help or feedback. Please keep in mind it’s more than OK to do nothing at all too!",
+   "heat": "11 points · 21 comments · ask / programming",
+   "source": "Lobsters",
+   "board": "热榜",
+   "category": "热门话题",
+   "note": "技术社区发起周末闲聊帖，邀请大家分享周末安排，也欢迎提问或求反馈，并强调什么都不做同样没问题。属于社区日常互动。",
+   "scene": "参与技术社区日常交流的开发者"
+  },
+  {
+   "rank": 10,
+   "title": "做了个微信对话生成器，支持单聊、群聊和长图导出",
+   "url": "https://w2solo.com/topics/8816",
+   "desc": "产品手记 · 作者 zhao",
+   "heat": "46 浏览 · 社区热议",
+   "source": "w2solo",
+   "board": "热榜",
+   "category": "热门话题",
+   "note": "有开发者做了微信对话生成器，支持单聊、群聊和长图导出，适合需要制作对话截图素材的人。",
+   "scene": "需要制作对话素材的内容创作者与产品经理"
+  },
+  {
+   "rank": 10,
+   "title": "陕西一职业技术学院女生在宿舍遭多人扇耳光踢打：校方正处理，警方已立案",
+   "url": "https://www.huxiu.com/moment/1304586",
+   "desc": "12月11日，网民在社交平台发布视频称，陕西某职业技术学院学生宿舍内，一名女生遭多人轮番拽头发、扇耳光、踢打，旁边还有人拍摄视频。一段一分多钟的视频显示，被打女生还被要求道歉。 事发职业技术学院办公室和学生处工作人员表示，此事正在处理中。 警方知情人告诉记者，“此事好长时间了”，目前已经立案，正在办理中。",
+   "heat": "虎嗅",
+   "source": "虎嗅",
+   "board": "热榜",
+   "category": "热门话题",
+   "note": "陕西一所职业技术学院女生在宿舍被多人扇耳光、踢打，视频流传后校方称正在处理，警方已立案。校园暴力如何处置、责任如何认定，牵动学生和家长。",
+   "scene": "关注校园安全与学生权益的家长、教育从业者"
+  },
+  {
+   "rank": 10,
+   "title": "Terrapin",
+   "url": "https://betalist.com/startups/tryterrapin",
+   "desc": "Turn receipts, email & photos into clean, tax-ready insights, automatically",
    "heat": "Betalist 新品",
    "source": "Betalist",
    "board": "新品榜",
    "category": "热门产品",
-   "note": "购物前先做色彩分析并给出直白评价，帮用户判断某件商品颜色是否适合自己，减少买错的风险。",
-   "scene": "网购前纠结颜色搭配的消费者"
+   "note": "把收据、邮件和照片自动整理成清晰的税务数据，省去手工录入报销凭证的麻烦。",
+   "scene": "需要整理票据报税的自由职业者和小团队"
   }
  ]
 }
