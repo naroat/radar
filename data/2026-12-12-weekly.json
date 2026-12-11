@@ -1,0 +1,129 @@
+{
+ "date": "2026-12-12",
+ "period": "weekly",
+ "generated_at": "2026-12-12T01:06:49+08:00",
+ "count": 8,
+ "sources": {
+  "GitHub": 8
+ },
+ "dedupe": {
+  "window_days": 28,
+  "checked": 30,
+  "removed": 2
+ },
+ "errors": [
+  "GreasyFork: 抓取失败 https://greasyfork.org/en/scripts?sort=hot (HTTP 403 (len=5502))"
+ ],
+ "summaries": [
+  {
+   "category": "热门产品",
+   "source": "GitHub",
+   "count": 8,
+   "text": "8 条 · 榜首「magnitudedev/magnitude」+6347 this week · 总计 17,361★ · Rust · 高频：inference(4)、agent(3)、apple(3)"
+  },
+  {
+   "category": "热门产品",
+   "source": "全部",
+   "count": 8,
+   "text": "8 条 · 榜首「magnitudedev/magnitude」+6347 this week · 总计 17,361★ · Rust · 高频：inference(4)、agent(3)、apple(3) · 覆盖 GitHub"
+  }
+ ],
+ "items": [
+  {
+   "rank": 1,
+   "title": "magnitudedev/magnitude",
+   "url": "https://github.com/magnitudedev/magnitude",
+   "desc": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+   "heat": "+6347 this week · 总计 17,361★ · Rust",
+   "source": "GitHub",
+   "board": "周榜",
+   "category": "热门产品",
+   "note": "开源推理引擎，把大模型拆分到显卡、内存和硬盘上运行，让普通 Mac 和 PC 也能跑得动，兼容多种硬件。",
+   "scene": "想在普通电脑上本地跑大模型的用户"
+  },
+  {
+   "rank": 2,
+   "title": "jesdga95/basalt",
+   "url": "https://github.com/jesdga95/basalt",
+   "desc": "Local inference engine optimized for NVIDIA Blackwell",
+   "heat": "+2859 this week · 总计 6,008★ · C++",
+   "source": "GitHub",
+   "board": "周榜",
+   "category": "热门产品",
+   "note": "针对 NVIDIA Blackwell 显卡优化的本地推理引擎，从简介看专注在这一代硬件上提升模型运行效率。",
+   "scene": "用 Blackwell 显卡做本地推理的开发者"
+  },
+  {
+   "rank": 4,
+   "title": "Niko1221/Strata",
+   "url": "https://github.com/Niko1221/Strata",
+   "desc": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+   "heat": "+9398 this week · 总计 60,484★ · C++",
+   "source": "GitHub",
+   "board": "周榜",
+   "category": "热门产品",
+   "note": "让消费级硬件跑大模型的推理引擎，支持一键安装和多品牌硬件，降低本地部署门槛。",
+   "scene": "想在自家电脑上部署大模型的普通用户"
+  },
+  {
+   "rank": 5,
+   "title": "andrewyng/openworker",
+   "url": "https://github.com/andrewyng/openworker",
+   "desc": "",
+   "heat": "+2909 this week · 总计 23,168★ · Python",
+   "source": "GitHub",
+   "board": "周榜",
+   "category": "热门产品",
+   "note": "吴恩达相关的开源项目，简介为空，从仓库名看与开放办公或工作流方向有关，具体能力无法确认。",
+   "scene": "关注吴恩达开源项目的开发者"
+  },
+  {
+   "rank": 7,
+   "title": "BitterSecurity/Decepticon",
+   "url": "https://github.com/BitterSecurity/Decepticon",
+   "desc": "Autonomous Hacking Agent for Red Team",
+   "heat": "+3337 this week · 总计 10,944★ · Python",
+   "source": "GitHub",
+   "board": "周榜",
+   "category": "热门产品",
+   "note": "面向红队场景的自主黑客智能体，能自动执行渗透测试类任务，属于安全攻防方向的工具。",
+   "scene": "做红队演练和渗透测试的安全人员"
+  },
+  {
+   "rank": 8,
+   "title": "jundot/omlx",
+   "url": "https://github.com/jundot/omlx",
+   "desc": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
+   "heat": "+1179 this week · 总计 25,454★ · Python",
+   "source": "GitHub",
+   "board": "周榜",
+   "category": "热门产品",
+   "note": "为 Apple Silicon 打造的本地大模型推理服务，支持连续批处理和硬盘缓存，可从菜单栏直接管理。",
+   "scene": "用 Mac 搭本地模型服务的开发者"
+  },
+  {
+   "rank": 9,
+   "title": "Infisical/infisical",
+   "url": "https://github.com/Infisical/infisical",
+   "desc": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+   "heat": "+2610 this week · 总计 33,744★ · TypeScript",
+   "source": "GitHub",
+   "board": "周榜",
+   "category": "热门产品",
+   "note": "开源平台，集中管理密钥、证书、访问权限和 AI 智能体，帮团队把敏感凭据统一管起来。",
+   "scene": "需要统一管理密钥和权限的研发团队"
+  },
+  {
+   "rank": 10,
+   "title": "langbot-app/LangBot",
+   "url": "https://github.com/langbot-app/LangBot",
+   "desc": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+   "heat": "+1916 this week · 总计 22,835★ · Python",
+   "source": "GitHub",
+   "board": "周榜",
+   "category": "热门产品",
+   "note": "把 AI 智能体接入聊天工具干活，支持工作流、知识库和插件编排，可对接多种模型与平台。",
+   "scene": "想在群聊里用 AI 自动处理事务的团队"
+  }
+ ]
+}
