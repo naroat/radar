@@ -1,44 +1,44 @@
 {
  "date": "2026-12-13",
  "period": "daily",
- "generated_at": "2026-12-13T00:03:00+08:00",
- "count": 34,
+ "generated_at": "2026-12-13T01:54:59+08:00",
+ "count": 41,
  "sources": {
-  "哔哩哔哩": 3,
-  "Stack Overflow": 5,
-  "虎嗅": 1,
   "今日头条": 3,
+  "Stack Overflow": 5,
+  "虎嗅": 4,
+  "Betalist": 3,
+  "哔哩哔哩": 3,
   "Hugging Face": 1,
   "w2solo": 5,
-  "Betalist": 4,
-  "App Store": 3,
+  "App Store": 4,
+  "Lobsters": 3,
+  "Hacker News": 2,
   "Chrome 应用商店": 4,
-  "Lobsters": 1,
-  "Uneed": 1,
-  "Hacker News": 1,
-  "V2EX": 1,
-  "36氪": 1
+  "V2EX": 2,
+  "36氪": 1,
+  "Uneed": 1
  },
  "dedupe": {
   "window_days": 7,
   "checked": 940,
-  "removed": 212
+  "removed": 205
  },
  "errors": [
-  "GreasyFork: 抓取失败 https://greasyfork.org/en/scripts?sort=hot (HTTP 403 (len=5514))"
+  "GreasyFork: 抓取失败 https://greasyfork.org/en/scripts?sort=hot (HTTP 403 (len=5510))"
  ],
  "summaries": [
   {
    "category": "热门产品",
    "source": "App Store",
-   "count": 3,
-   "text": "3 条 · 榜首「国家网络身份认证」免费榜 第 4 名 · 高频：accounts(1)、department(1)、dramas(1)"
+   "count": 4,
+   "text": "4 条 · 榜首「国家网络身份认证」免费榜 第 4 名 · 高频：accounts(1)、department(1)、dramas(1)"
   },
   {
    "category": "热门产品",
    "source": "Betalist",
-   "count": 4,
-   "text": "4 条 · 榜首「Aria」Betalist 新品 · 高频：analysis(1)、aria(1)、before(1)"
+   "count": 3,
+   "text": "3 条 · 榜首「AI Agents Marketplace」Betalist 新品 · 高频：agents(2)"
   },
   {
    "category": "热门产品",
@@ -48,15 +48,21 @@
   },
   {
    "category": "热门产品",
+   "source": "Hacker News",
+   "count": 1,
+   "text": "1 条 · 榜首「Show HN: Loop, a Kubernetes-native agentic o」11 points · 0 comments · 高频：agentic(1)、framework(1)、kubernetes-native(1)"
+  },
+  {
+   "category": "热门产品",
    "source": "Hugging Face",
    "count": 1,
-   "text": "1 条 · 榜首「unsloth/Qwen4-35B-A3B-GGUF」趋势 1229 · 3.5k likes · 26.3m 下载 · gguf / unsloth / qwen · 高频：image-text-to-text(1)、qwen4-35b-a3b-gguf(1)、unsloth(1)"
+   "text": "1 条 · 榜首「unsloth/Qwen4-35B-A3B-GGUF」趋势 1215 · 3.5k likes · 26.3m 下载 · gguf / unsloth / qwen · 高频：image-text-to-text(1)、qwen4-35b-a3b-gguf(1)、unsloth(1)"
   },
   {
    "category": "热门产品",
    "source": "Uneed",
    "count": 1,
-   "text": "1 条 · 榜首「Skate AI」12 票 · AI / Coaching · Uneed · 高频：analyzes(1)、coach(1)、feedback.(1)"
+   "text": "1 条 · 榜首「Musklr」11 票 · Habits / Happiness · Uneed · 高频：log(1)、musklr(1)、prs(1)"
   },
   {
    "category": "热门产品",
@@ -74,19 +80,19 @@
    "category": "热门话题",
    "source": "Hacker News",
    "count": 1,
-   "text": "1 条 · 榜首「My bike was stolen. I tracked it down and go」272 points · 324 comments · 高频：back(1)、bike(1)、down(1)"
+   "text": "1 条 · 榜首「Apple Store Employees Sign Customers Up for 」361 points · 176 comments · 高频：apple(1)、auto-renewing(1)、consent(1)"
   },
   {
    "category": "热门话题",
    "source": "Lobsters",
-   "count": 1,
-   "text": "1 条 · 榜首「Software archaeology: a hard-coded check for」4 points · 0 comments · reversing / windows · 高频：archaeology(1)、check(1)、hard-coded(1)"
+   "count": 3,
+   "text": "3 条 · 榜首「Reminder: London meetup tomorrow at 1pm」9 points · 0 comments · event · 高频：archaeology(1)、check(1)、common(1)"
   },
   {
    "category": "热门话题",
    "source": "V2EX",
-   "count": 1,
-   "text": "1 条 · 榜首「想在家架一个机房式服务器，朋友们有推荐的型号吗，要安静的」21 回复 · 问与答 · 高频：dl20gen10(1)、dl360gen10(1)、dl380gen10(1)"
+   "count": 2,
+   "text": "2 条 · 榜首「想在家架一个机房式服务器，朋友们有推荐的型号吗，要安静的」21 回复 · 问与答 · 高频：another(1)、astra(1)、birthday.(1)"
   },
   {
    "category": "热门话题",
@@ -98,88 +104,52 @@
    "category": "热门话题",
    "source": "今日头条",
    "count": 3,
-   "text": "3 条 · 榜首「重庆市委：坚决拥护党中央决定」热度 2192万 · 高频：hot(2)"
+   "text": "3 条 · 榜首「重庆市委：坚决拥护党中央决定」热度 2728万 · 高频：余名中企员工在塞军工厂爆炸中受伤(1)、坚决拥护党中央决定(1)、小时的网吧成(1)"
   },
   {
    "category": "热门话题",
    "source": "哔哩哔哩",
    "count": 3,
-   "text": "3 条 · 榜首「大家四六级考试顺利」107万 播放 · 8.9万 点赞 · 4478 评论 · 高频：火柴人(2)"
+   "text": "3 条 · 榜首「尸潮将至｜《喋血复仇2》首曝PV」548万 播放 · 9.4万 点赞 · 4909 评论 · 高频：喋血复仇(2)"
   },
   {
    "category": "热门话题",
    "source": "虎嗅",
-   "count": 1,
-   "text": "1 条 · 榜首「朝鲜官员严厉谴责日本扩军活动，称鉴于当前形势变化，朝鲜的战略武器系统将把日本部署远程攻击」虎嗅 · 高频：为随时实施先发制人打击做准备(1)、党中央委员会第一副部长金正植当天严厉谴责日本危险的扩军增兵活动(1)、将周边国家时刻锁定在射程范围内(1)"
+   "count": 4,
+   "text": "4 条 · 榜首「伊朗称一架美军MQ-9无人机在布什尔以南被击落」虎嗅 · 高频：mq-9(2)、马斯克与(2)"
   },
   {
    "category": "项目需求",
    "source": "Stack Overflow",
    "count": 5,
-   "text": "5 条 · 榜首「How can I tell what is eating my CPU at spik」5 浏览 · 0 赞 · 0 回答 · 高频：coral(3)、cpu(3)、selenium(3)"
+   "text": "5 条 · 榜首「The key in the request URI is not valid for 」44 浏览 · 0 赞 · 0 回答 · 高频：coral(3)、cpu(3)、selenium(3)"
   },
   {
    "category": "热门产品",
    "source": "全部",
-   "count": 16,
-   "text": "16 条 · 榜首「Aria」Betalist 新品 · 高频：evernote(3)、我的作品(3)、extension(2) · 覆盖 App Store、Betalist、Chrome 应用商店、Hugging Face、Uneed、w2solo"
+   "count": 17,
+   "text": "17 条 · 榜首「AI Agents Marketplace」Betalist 新品 · 高频：evernote(3)、我的作品(3)、agents(2) · 覆盖 App Store、Betalist、Chrome 应用商店、Hacker News、Hugging Face、Uneed、w2solo"
   },
   {
    "category": "热门话题",
    "source": "全部",
-   "count": 13,
-   "text": "13 条 · 榜首「大家四六级考试顺利」107万 播放 · 8.9万 点赞 · 4478 评论 · 高频：hpe(3)、hot(2)、想在家架一个机房式服务器(2) · 覆盖 36氪、Hacker News、Lobsters、V2EX、w2solo、今日头条、哔哩哔哩、虎嗅"
+   "count": 19,
+   "text": "19 条 · 榜首「重庆市委：坚决拥护党中央决定」热度 2728万 · 高频：hpe(3)、今日头条热榜事件(3)、fact(2) · 覆盖 36氪、Hacker News、Lobsters、V2EX、w2solo、今日头条、哔哩哔哩、虎嗅"
   },
   {
    "category": "项目需求",
    "source": "全部",
    "count": 5,
-   "text": "5 条 · 榜首「How can I tell what is eating my CPU at spik」5 浏览 · 0 赞 · 0 回答 · 高频：coral(3)、cpu(3)、selenium(3) · 覆盖 Stack Overflow"
+   "text": "5 条 · 榜首「The key in the request URI is not valid for 」44 浏览 · 0 赞 · 0 回答 · 高频：coral(3)、cpu(3)、selenium(3) · 覆盖 Stack Overflow"
   }
  ],
  "items": [
   {
    "rank": 1,
-   "title": "大家四六级考试顺利",
-   "url": "https://www.bilibili.com/video/BV1ZDC4zNEyN",
-   "desc": "快乐法师- · 日常",
-   "heat": "107万 播放 · 8.9万 点赞 · 4478 评论",
-   "source": "哔哩哔哩",
-   "board": "热榜",
-   "category": "热门话题",
-   "note": "四六级考试季的日常分享，考生互相打气，也提醒备考人群关注考试安排和心态调整。",
-   "scene": "备考四六级的大学生和关注考试话题的校园博主"
-  },
-  {
-   "rank": 1,
-   "title": "How can I tell what is eating my CPU at spikes",
-   "url": "https://stackoverflow.com/questions/80022720/how-can-i-tell-what-is-eating-my-cpu-at-spikes",
-   "desc": "I have two jvm processes in docker on different boxes. One of them constantly spikes on the cpu usage: I took a profile of the cpu using async-profiler, like th…",
-   "heat": "5 浏览 · 0 赞 · 0 回答",
-   "source": "Stack Overflow",
-   "board": "需求榜",
-   "category": "项目需求",
-   "note": "想知道两个 Docker 里的 JVM 进程为什么 CPU 周期性飙高，需要能定位到具体线程或代码位置的排查手段。",
-   "scene": "排查线上 Java 服务性能问题的后端工程师"
-  },
-  {
-   "rank": 1,
-   "title": "朝鲜官员严厉谴责日本扩军活动，称鉴于当前形势变化，朝鲜的战略武器系统将把日本部署远程攻击武器的地区锁定为重要目标",
-   "url": "https://www.huxiu.com/moment/1304742",
-   "desc": "据朝中社12日报道，朝鲜劳动党中央军事委员会委员、党中央委员会第一副部长金正植当天严厉谴责日本危险的扩军增兵活动，并警告称，日本“新型军国主义势力”的先发制人打击能力扩张活动给地区安全形势带来严重冲击。 金正植说，日本在北海道部署“25式高速滑翔弹”，将周边国家时刻锁定在射程范围内，为随时实施先发制人打击做准备。日本把所谓仅局限于防御目的…",
-   "heat": "虎嗅",
-   "source": "虎嗅",
-   "board": "热榜",
-   "category": "热门话题",
-   "note": "朝鲜官员就日本在北海道部署远程武器发声警告，地区安全紧张态势再受关注，牵动东北亚局势。",
-   "scene": "关注东北亚局势和国际军事动态的新闻读者"
-  },
-  {
-   "rank": 2,
    "title": "重庆市委：坚决拥护党中央决定",
-   "url": "https://www.toutiao.com/trending/7718022036161266227/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%220%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227718022036161266227%22%2C%22hot_board_impr_id%22%3A%2220261213000245B4550C3902B261D987F1%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E9%87%8D%E5%BA%86%E5%B8%82%E5%A7%94%EF%BC%9A%E5%9D%9A%E5%86%B3%E6%8B%A5%E6%8A%A4%E5%85%9A%E4%B8%AD%E5%A4%AE%E5%86%B3%E5%AE%9A%22%7D&rank=&style_id=40132&topic_id=7718022036161266227",
-   "desc": "new",
-   "heat": "热度 2192万",
+   "url": "https://www.toutiao.com/trending/7718022036161266227/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%220%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227718022036161266227%22%2C%22hot_board_impr_id%22%3A%22202612130154422E3379080136C62600E1%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E9%87%8D%E5%BA%86%E5%B8%82%E5%A7%94%EF%BC%9A%E5%9D%9A%E5%86%B3%E6%8B%A5%E6%8A%A4%E5%85%9A%E4%B8%AD%E5%A4%AE%E5%86%B3%E5%AE%9A%22%7D&rank=&style_id=40132&topic_id=7718022036161266227",
+   "desc": "今日头条热榜事件",
+   "heat": "热度 2728万",
    "source": "今日头条",
    "board": "热榜",
    "category": "热门话题",
@@ -187,23 +157,83 @@
    "scene": "关注时政动态和地方党委表态的时政观察者"
   },
   {
-   "rank": 2,
-   "title": "Why would a JavaScript arrow function behave differently than a function declaration with respect to cross-origin requests?",
-   "url": "https://stackoverflow.com/questions/80022717/why-would-a-javascript-arrow-function-behave-differently-than-a-function-declara",
-   "desc": "\"Cross origin requests are only supported for HTTP.\" error when loading a local file and other posts explain this situation, so this question is not asking abou…",
-   "heat": "48 浏览 · 0 赞 · 0 回答",
+   "rank": 1,
+   "title": "The key in the request URI is not valid for resource 'microsoft.graph.onlineMeeting'. - graph subscription api",
+   "url": "https://stackoverflow.com/questions/80022726/the-key-in-the-request-uri-is-not-valid-for-resource-microsoft-graph-onlinemeet",
+   "desc": "Body: I'm trying to subscribe to Teams meeting call events (meeting start/end, roster updates) using Microsoft Graph change notifications, following the docs: G…",
+   "heat": "44 浏览 · 0 赞 · 0 回答",
    "source": "Stack Overflow",
    "board": "需求榜",
    "category": "项目需求",
-   "note": "想弄清箭头函数和普通函数在跨域请求报错上表现不同的原因，重点不在报错本身，而在两种写法行为差异。",
-   "scene": "刚接触前端、被跨域报错卡住的开发者"
+   "note": "用户想通过微软 Graph 的变更通知订阅 Teams 会议的开始、结束和成员变动，但请求里的密钥不被该资源接受，实际需要的是能跑通订阅流程的排错指引或可用示例。",
+   "scene": "接入微软 Graph 订阅接口的后端开发者"
+  },
+  {
+   "rank": 1,
+   "title": "伊朗称一架美军MQ-9无人机在布什尔以南被击落",
+   "url": "https://www.huxiu.com/moment/1304745",
+   "desc": "当地时间12日，伊朗伊斯兰革命卫队宣布，一架美军MQ-9无人机被识别、拦截并击落。事件发生时，该无人机侵入了伊朗位于布什尔以南的领空。伊朗伊斯兰革命卫队警告称，伊朗领空是该国武装力量的“红线”，任何敌方飞行器对该领空的侵犯或违规进入，都将遭到坚决的防空反击。",
+   "heat": "虎嗅",
+   "source": "虎嗅",
+   "board": "热榜",
+   "category": "热门话题",
+   "note": "伊朗宣布击落一架进入其南部领空的美军无人机，并警告领空是红线；美伊军事摩擦升级，牵动中东局势与油价预期。",
+   "scene": "关注中东局势与美伊关系的国际新闻读者"
+  },
+  {
+   "rank": 1,
+   "title": "AI Agents Marketplace",
+   "url": "https://betalist.com/startups/ai-agents-marketplace",
+   "desc": "Discover and hire AI agents across 300+ human-equivalent roles",
+   "heat": "Betalist 新品",
+   "source": "Betalist",
+   "board": "新品榜",
+   "category": "热门产品",
+   "note": "一个按岗位找 AI 代理的市场，覆盖三百多种可替代人力的角色，能直接挑选和雇佣。和只提供通用助手的平台比，它更强调按具体职位匹配。",
+   "scene": "需要低成本补充人力的小团队或创业者"
+  },
+  {
+   "rank": 2,
+   "title": "尸潮将至｜《喋血复仇2》首曝PV",
+   "url": "https://www.bilibili.com/video/BV16PCiztEJM",
+   "desc": "喋血复仇2 · 单机游戏",
+   "heat": "548万 播放 · 9.4万 点赞 · 4909 评论",
+   "source": "哔哩哔哩",
+   "board": "热榜",
+   "category": "热门话题",
+   "note": "《喋血复仇2》放出首支宣传片，是款单机游戏；对合作射击类玩家来说，续作动向值得留意。",
+   "scene": "关注合作射击游戏的单机玩家"
+  },
+  {
+   "rank": 2,
+   "title": "How can I tell what is eating my CPU at spikes",
+   "url": "https://stackoverflow.com/questions/80022720/how-can-i-tell-what-is-eating-my-cpu-at-spikes",
+   "desc": "I have two jvm processes in docker on different boxes. One of them constantly spikes on the cpu usage: I took a profile of the cpu using async-profiler, like th…",
+   "heat": "74 浏览 · 0 赞 · 0 回答",
+   "source": "Stack Overflow",
+   "board": "需求榜",
+   "category": "项目需求",
+   "note": "想知道两个 Docker 里的 JVM 进程为什么 CPU 周期性飙高，需要能定位到具体线程或代码位置的排查手段。",
+   "scene": "排查线上 Java 服务性能问题的后端工程师"
+  },
+  {
+   "rank": 2,
+   "title": "特朗普下令联邦机构采用人工智能开展网络防御",
+   "url": "https://www.huxiu.com/moment/1304744",
+   "desc": "面对近期多起政府网络安全事件，美国总统特朗普正指示联邦机构使用人工智能工具，加快系统防御工作。美国网络安全和基础设施安全局（CISA）上周发布警报称，该局已经处置多起人工智能黑客工具引发的安全事件，波及联邦机构、州及地方政府以及关键基础设施。特朗普最新签署《第19号国家安全总统备忘录（NSPM‑19）》，要求各民用机构使用前沿人工智能模型…",
+   "heat": "2 赞 · 虎嗅",
+   "source": "虎嗅",
+   "board": "热榜",
+   "category": "热门话题",
+   "note": "特朗普签署备忘录，要求联邦民用机构用前沿人工智能模型加强网络防御；背景是AI黑客工具已引发多起政府安全事件。",
+   "scene": "关注AI安全与政府网络防御的从业者"
   },
   {
    "rank": 3,
    "title": "unsloth/Qwen4-35B-A3B-GGUF",
    "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
    "desc": "AI 模型 · image-text-to-text",
-   "heat": "趋势 1229 · 3.5k likes · 26.3m 下载 · gguf / unsloth / qwen",
+   "heat": "趋势 1215 · 3.5k likes · 26.3m 下载 · gguf / unsloth / qwen",
    "source": "Hugging Face",
    "board": "热榜",
    "category": "热门产品",
@@ -215,7 +245,7 @@
    "title": "How to debug Coral USB Edge TPU: invoke() hangs at inference intervals of 1 second or longer?",
    "url": "https://stackoverflow.com/questions/80022714/how-to-debug-coral-usb-edge-tpu-invoke-hangs-at-inference-intervals-of-1-seco",
    "desc": "I am using a Google Coral USB Edge TPU on an embedded Linux device. During my experiments, I noticed that the Coral sometimes becomes unresponsive when the inte…",
-   "heat": "20 浏览 · 1 赞 · 0 回答",
+   "heat": "32 浏览 · 1 赞 · 0 回答",
    "source": "Stack Overflow",
    "board": "需求榜",
    "category": "项目需求",
@@ -236,15 +266,15 @@
   },
   {
    "rank": 3,
-   "title": "Aria",
-   "url": "https://betalist.com/startups/aria",
-   "desc": "Free color analysis and honest verdicts before you buy",
-   "heat": "Betalist 新品",
-   "source": "Betalist",
-   "board": "新品榜",
-   "category": "热门产品",
-   "note": "买前先做色彩分析并给出直白结论，帮你在下单前判断颜色是否适合自己。",
-   "scene": "纠结配色、怕买错颜色的网购用户"
+   "title": "马斯克与28岁网红就两岁儿子抚养权纠纷达成和解",
+   "url": "https://www.huxiu.com/moment/1304743",
+   "desc": "据当地媒体报道，当地时间周五，特斯拉CEO马斯克与28岁的前女友、美国网红作家阿什莉·圣克莱尔首次共同现身纽约曼哈顿法院，就两人两岁儿子的抚养权纠纷出庭。庭审结束后，圣克莱尔的代理律师向媒体确认，此案已获解决，但未披露具体和解条款。此前，圣克莱尔于2025年2月向法院提出申请，要求获得儿子的全部抚养权。今年1月，马斯克公开表示，鉴于圣克莱…",
+   "heat": "1 赞 · 虎嗅",
+   "source": "虎嗅",
+   "board": "热榜",
+   "category": "热门话题",
+   "note": "马斯克与网红作家前女友就两岁儿子抚养权出庭后达成和解，具体条款未公开；名人隐私与家庭纠纷再受关注。",
+   "scene": "关注名人动态与家庭法律纠纷的读者"
   },
   {
    "rank": 4,
@@ -263,7 +293,7 @@
    "title": "Webdriver Chrome error when i use the latest version of selenium 4.52.0 for scrabing a table from the wikipedia",
    "url": "https://stackoverflow.com/questions/80022713/webdriver-chrome-error-when-i-use-the-latest-version-of-selenium-4-52-0-for-scra",
    "desc": "this is my first time in selenium , i don`t know anything about it i wrote this code from selenium import webdriver from selenium.webdriver.common.by import By…",
-   "heat": "24 浏览 · -2 赞 · 0 回答",
+   "heat": "42 浏览 · -3 赞 · 0 回答",
    "source": "Stack Overflow",
    "board": "需求榜",
    "category": "项目需求",
@@ -272,22 +302,58 @@
   },
   {
    "rank": 4,
-   "title": "VCXplore",
-   "url": "https://betalist.com/startups/vcxplore",
-   "desc": "Find investors whose portfolios look like your company",
+   "title": "朝鲜官员严厉谴责日本扩军活动，称鉴于当前形势变化，朝鲜的战略武器系统将把日本部署远程攻击武器的地区锁定为重要目标",
+   "url": "https://www.huxiu.com/moment/1304742",
+   "desc": "据朝中社12日报道，朝鲜劳动党中央军事委员会委员、党中央委员会第一副部长金正植当天严厉谴责日本危险的扩军增兵活动，并警告称，日本“新型军国主义势力”的先发制人打击能力扩张活动给地区安全形势带来严重冲击。 金正植说，日本在北海道部署“25式高速滑翔弹”，将周边国家时刻锁定在射程范围内，为随时实施先发制人打击做准备。日本把所谓仅局限于防御目的…",
+   "heat": "1 赞 · 虎嗅",
+   "source": "虎嗅",
+   "board": "热榜",
+   "category": "热门话题",
+   "note": "朝鲜官员就日本在北海道部署远程武器发声警告，地区安全紧张态势再受关注，牵动东北亚局势。",
+   "scene": "关注东北亚局势和国际军事动态的新闻读者"
+  },
+  {
+   "rank": 4,
+   "title": "Whacka",
+   "url": "https://betalist.com/startups/whacka",
+   "desc": "AI app builder: describe your app in any language, get a real working app",
    "heat": "Betalist 新品",
    "source": "Betalist",
    "board": "新品榜",
    "category": "热门产品",
-   "note": "按投资组合相似度匹配投资人，帮你找到投过类似公司的机构，而不是盲目群发。",
-   "scene": "正在融资、寻找对口投资人的创业者"
+   "note": "用任意语言描述想要的 App，AI 直接生成可运行的应用，省去从零写代码。",
+   "scene": "有想法但不会编程的产品新手"
+  },
+  {
+   "rank": 5,
+   "title": "我逃离了全世界最恐怖的监狱",
+   "url": "https://www.bilibili.com/video/BV1oMCozLEPz",
+   "desc": "老番茄 · MV",
+   "heat": "93万 播放 · 7.5万 点赞 · 1174 评论",
+   "source": "哔哩哔哩",
+   "board": "热榜",
+   "category": "热门话题",
+   "note": "老番茄发布一支以越狱为主题的视频作品，从标题看是剧情向内容；对其粉丝而言是新的观看选择。",
+   "scene": "老番茄的粉丝与剧情类视频观众"
+  },
+  {
+   "rank": 5,
+   "title": "Reminder: London meetup tomorrow at 1pm",
+   "url": "https://lobste.rs/s/yopuze",
+   "desc": "Link: https://lobste.rs/s/l8cjcz/london_meetup_13th_december_2026",
+   "heat": "9 points · 0 comments · event",
+   "source": "Lobsters",
+   "board": "热榜",
+   "category": "热门话题",
+   "note": "技术社区Lobsters提醒伦敦线下聚会将于次日下午一点举行，附有活动链接；属于小范围技术圈线下活动通知。",
+   "scene": "伦敦地区关注技术社区活动的开发者"
   },
   {
    "rank": 5,
    "title": "Yahoo Finance API: Can't get pre-market data for new 23 hour trading",
    "url": "https://stackoverflow.com/questions/80022712/yahoo-finance-api-cant-get-pre-market-data-for-new-23-hour-trading",
    "desc": "I'm using Yahoo Finance to download 1 minute stock price data. However I can't seem to get it to return data for the new pre-market. Its new hours are 20:00 to…",
-   "heat": "30 浏览 · 1 赞 · 1 回答",
+   "heat": "60 浏览 · 2 赞 · 1 回答",
    "source": "Stack Overflow",
    "board": "需求榜",
    "category": "项目需求",
@@ -309,14 +375,26 @@
   {
    "rank": 6,
    "title": "20余名中企员工在塞军工厂爆炸中受伤",
-   "url": "https://www.toutiao.com/trending/7718428390415404585/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%225%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227718428390415404585%22%2C%22hot_board_impr_id%22%3A%2220261213000245B4550C3902B261D987F1%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%2220%E4%BD%99%E5%90%8D%E4%B8%AD%E4%BC%81%E5%91%98%E5%B7%A5%E5%9C%A8%E5%A1%9E%E5%86%9B%E5%B7%A5%E5%8E%82%E7%88%86%E7%82%B8%E4%B8%AD%E5%8F%97%E4%BC%A4%22%7D&rank=&style_id=40132&topic_id=7718428390415404585",
-   "desc": "hot",
-   "heat": "热度 1470万",
+   "url": "https://www.toutiao.com/trending/7718428390415404585/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%225%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227718428390415404585%22%2C%22hot_board_impr_id%22%3A%22202612130154422E3379080136C62600E1%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%2220%E4%BD%99%E5%90%8D%E4%B8%AD%E4%BC%81%E5%91%98%E5%B7%A5%E5%9C%A8%E5%A1%9E%E5%86%9B%E5%B7%A5%E5%8E%82%E7%88%86%E7%82%B8%E4%B8%AD%E5%8F%97%E4%BC%A4%22%7D&rank=&style_id=40132&topic_id=7718428390415404585",
+   "desc": "今日头条热榜事件",
+   "heat": "热度 1655万",
    "source": "今日头条",
    "board": "热榜",
    "category": "热门话题",
    "note": "20余名中企员工在塞尔维亚军工厂爆炸中受伤，涉及海外中资企业人员安全，事件原因和伤情待进一步披露。",
    "scene": "关注海外中企员工安全和国际突发事件的读者"
+  },
+  {
+   "rank": 6,
+   "title": "特厨探店|标准，好吃，好看的天津菜！",
+   "url": "https://www.bilibili.com/video/BV1gpCfzyEzN",
+   "desc": "特厨隋坡 · 美食侦探",
+   "heat": "82万 播放 · 7.8万 点赞 · 3033 评论",
+   "source": "哔哩哔哩",
+   "board": "热榜",
+   "category": "热门话题",
+   "note": "厨师隋坡探访天津菜馆，评价菜品标准、好吃又好看；为想找天津本地餐馆的食客提供参考。",
+   "scene": "关注美食探店与地方菜系的观众"
   },
   {
    "rank": 6,
@@ -332,6 +410,18 @@
   },
   {
    "rank": 7,
+   "title": "Show HN: Loop, a Kubernetes-native agentic offensive framework",
+   "url": "https://github.com/r3drun3/loop",
+   "desc": "Show HN 新品首发",
+   "heat": "11 points · 0 comments",
+   "source": "Hacker News",
+   "board": "热榜",
+   "category": "热门产品",
+   "note": "从标题看，这是一个跑在 Kubernetes 上的进攻性安全测试框架，用代理自动执行渗透类任务。和传统扫描工具比，它更偏向自动化、多步骤的攻击模拟。",
+   "scene": "做红队演练或云原生安全测试的工程师"
+  },
+  {
+   "rank": 7,
    "title": "Raindrop.io",
    "url": "https://chromewebstore.google.com/detail/raindropio/ldgfbffkinooeloadekpmfoklnobpien",
    "desc": "All-in-one bookmark manager",
@@ -344,15 +434,15 @@
   },
   {
    "rank": 7,
-   "title": "鲁迅在今天，会成为顶流还是被骂到退网？",
-   "url": "https://www.bilibili.com/video/BV1e9CozyEmo",
-   "desc": "啊粥粥啊粥 · 人文历史",
-   "heat": "134万 播放 · 3.8万 点赞 · 1853 评论",
-   "source": "哔哩哔哩",
-   "board": "热榜",
-   "category": "热门话题",
-   "note": "借鲁迅讨论当下舆论环境，探讨经典人物在今天的接受度，引发对网络评价生态的思考。",
-   "scene": "关注人文历史和网络舆论生态的内容爱好者"
+   "title": "PineDrama - Short Dramas",
+   "url": "https://apps.apple.com/us/app/pinedrama-short-dramas/id6754134922",
+   "desc": "TikTok Ltd.",
+   "heat": "免费榜 第 7 名",
+   "source": "App Store",
+   "board": "免费榜（美国）",
+   "category": "热门产品",
+   "note": "TikTok 出品的短剧应用，主打竖屏短剧内容的集中观看。",
+   "scene": "喜欢刷短剧打发碎片时间的人"
   },
   {
    "rank": 7,
@@ -365,18 +455,6 @@
    "category": "热门产品",
    "note": "从标题看，是一个把抖音使用记录整理成年鉴形式的个人小作品。",
    "scene": "想回顾自己刷抖音数据的用户"
-  },
-  {
-   "rank": 7,
-   "title": "Whacka",
-   "url": "https://betalist.com/startups/whacka",
-   "desc": "AI app builder: describe your app in any language, get a real working app",
-   "heat": "Betalist 新品",
-   "source": "Betalist",
-   "board": "新品榜",
-   "category": "热门产品",
-   "note": "用任意语言描述想要的 App，AI 直接生成可运行的应用，省去从零写代码。",
-   "scene": "有想法但不会编程的产品新手"
   },
   {
    "rank": 8,
@@ -392,58 +470,10 @@
   },
   {
    "rank": 8,
-   "title": "PineDrama - Short Dramas",
-   "url": "https://apps.apple.com/us/app/pinedrama-short-dramas/id6754134922",
-   "desc": "TikTok Ltd.",
-   "heat": "免费榜 第 8 名",
-   "source": "App Store",
-   "board": "免费榜（美国）",
-   "category": "热门产品",
-   "note": "TikTok 出品的短剧应用，主打竖屏短剧内容的集中观看。",
-   "scene": "喜欢刷短剧打发碎片时间的人"
-  },
-  {
-   "rank": 8,
-   "title": "王励勤为王楚钦孙颖莎颁奖",
-   "url": "https://www.toutiao.com/trending/7718417175979115046/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2215%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227718417175979115046%22%2C%22hot_board_impr_id%22%3A%2220261213000245B4550C3902B261D987F1%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E7%8E%8B%E5%8A%B1%E5%8B%A4%E4%B8%BA%E7%8E%8B%E6%A5%9A%E9%92%A6%E5%AD%99%E9%A2%96%E8%8E%8E%E9%A2%81%E5%A5%96%22%7D&rank=&style_id=40132&topic_id=7718417175979115046",
-   "desc": "hot",
-   "heat": "热度 1203万",
-   "source": "今日头条",
-   "board": "热榜",
-   "category": "热门话题",
-   "note": "王励勤为王楚钦、孙颖莎颁奖，是乒乓球赛事后的颁奖环节，体现国乒新老传承与赛场关注度。",
-   "scene": "关注乒乓球赛事和国乒动态的体育迷"
-  },
-  {
-   "rank": 8,
-   "title": "火柴人 VS 索尼克（Sonic）",
-   "url": "https://www.bilibili.com/video/BV1ASyNznEx3",
-   "desc": "火柴人AlanBecker · 同人·手书",
-   "heat": "11万 播放 · 2.1万 点赞 · 2402 评论",
-   "source": "哔哩哔哩",
-   "board": "热榜",
-   "category": "热门话题",
-   "note": "火柴人动画作者与索尼克角色的同人手书作品，属于二次创作内容，面向动画和游戏同人爱好者。",
-   "scene": "喜欢火柴人动画和同人手书的二次元观众"
-  },
-  {
-   "rank": 8,
-   "title": "Software archaeology: a hard-coded check for Hyperterminal in WinExec",
-   "url": "http://joxeankoret.com/posts/the-winexec-hyperterminal-mystery/",
-   "desc": "技术社区热帖",
-   "heat": "4 points · 0 comments · reversing / windows",
-   "source": "Lobsters",
-   "board": "热榜",
-   "category": "热门话题",
-   "note": "技术社区讨论在WinExec中为超级终端保留硬编码检查的往事，属于软件考古类技术趣闻。",
-   "scene": "对老软件历史和系统底层细节感兴趣的程序员"
-  },
-  {
-   "rank": 8,
    "title": "Sidesly",
    "url": "https://w2solo.com/topics/8819",
    "desc": "我的作品 · 作者 Sean Liu",
-   "heat": "41 浏览 · 新作品",
+   "heat": "42 浏览 · 新作品",
    "source": "w2solo",
    "board": "作品榜",
    "category": "热门产品",
@@ -451,16 +481,16 @@
    "scene": "关注独立开发者新作品的尝鲜用户"
   },
   {
-   "rank": 8,
-   "title": "Skate AI",
-   "url": "https://www.uneed.best/product/skate-ai",
-   "desc": "AI coach that analyzes skateboarding tricks and gives instant feedback.",
-   "heat": "12 票 · AI / Coaching · Uneed",
-   "source": "Uneed",
-   "board": "新品榜",
-   "category": "热门产品",
-   "note": "用 AI 分析滑板动作视频并即时给出反馈，相当于随身教练。",
-   "scene": "想纠正动作的滑板爱好者"
+   "rank": 9,
+   "title": "Apple Store Employees Sign Customers Up for Auto-Renewing Trial Without Consent",
+   "url": "https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups",
+   "desc": "Hacker News 首页",
+   "heat": "361 points · 176 comments",
+   "source": "Hacker News",
+   "board": "热榜",
+   "category": "热门话题",
+   "note": "有报道称苹果零售店员工未经顾客同意就为其开通自动续费试用；涉及消费者知情权与门店销售手法争议。",
+   "scene": "关注消费者权益与苹果零售的科技用户"
   },
   {
    "rank": 9,
@@ -476,6 +506,42 @@
   },
   {
    "rank": 9,
+   "title": "Trump Accounts: Official App",
+   "url": "https://apps.apple.com/us/app/trump-accounts-official-app/id6767364919",
+   "desc": "U.S. Department of the Treasury",
+   "heat": "免费榜 第 9 名",
+   "source": "App Store",
+   "board": "免费榜（美国）",
+   "category": "热门产品",
+   "note": "美国财政部推出的官方应用，用于管理以特朗普命名的相关账户。",
+   "scene": "需要查看该类账户的美国用户"
+  },
+  {
+   "rank": 9,
+   "title": "Common Lisp data structures",
+   "url": "https://scotto.me/blog/2026-12-12-common-lisp-data-structures-v2/",
+   "desc": "技术社区热帖",
+   "heat": "3 points · 0 comments · lisp",
+   "source": "Lobsters",
+   "board": "热榜",
+   "category": "热门话题",
+   "note": "技术社区热帖讨论Common Lisp的数据结构；面向使用这门老牌函数式语言的开发者，偏技术向。",
+   "scene": "使用或研究Common Lisp的开发者"
+  },
+  {
+   "rank": 9,
+   "title": "想在家架一个机房式服务器，朋友们有推荐的型号吗，要安静的",
+   "url": "https://www.v2ex.com/t/1264068",
+   "desc": "想在家架一个机房式服务器，朋友们有推荐的型号吗，要安静的，平时跑的任务也不多，负载不大。 我目前大致了解了一下，感觉 NEC Express5800(迷你的)、HPE DL20Gen10、HPE DL380Gen10、HPE DL360Gen10 等，或者其他推荐的型号。 求朋友们帮我谋划谋划，谢谢",
+   "heat": "21 回复 · 问与答",
+   "source": "V2EX",
+   "board": "热榜",
+   "category": "热门话题",
+   "note": "网友求推荐适合家用、安静且负载不大的服务器型号，讨论集中在几款二手企业级机型。",
+   "scene": "想在家搭建小型服务器的DIY硬件爱好者"
+  },
+  {
+   "rank": 9,
    "title": "我做了 Licentivo：给桌面软件加授权，支持 AI 辅助接入",
    "url": "https://w2solo.com/topics/8793",
    "desc": "活动与推广 · 作者 spf86",
@@ -485,18 +551,6 @@
    "category": "热门话题",
    "note": "作者推出给桌面软件加授权的工具，支持AI辅助接入，面向独立开发者的软件授权需求。",
    "scene": "做桌面软件授权和独立开发的开发者"
-  },
-  {
-   "rank": 10,
-   "title": "My bike was stolen. I tracked it down and got it back",
-   "url": "https://duggan.ie/posts/my-bike-was-stolen-i-tracked-it-down-and-got-it-back",
-   "desc": "Hacker News 首页",
-   "heat": "272 points · 324 comments",
-   "source": "Hacker News",
-   "board": "热榜",
-   "category": "热门话题",
-   "note": "有人自行车被盗后自行追踪找回，是技术社区热传的个人经历，涉及定位追踪和失物追回。",
-   "scene": "关注防盗追踪和城市出行安全的技术爱好者"
   },
   {
    "rank": 10,
@@ -512,27 +566,51 @@
   },
   {
    "rank": 10,
-   "title": "Trump Accounts: Official App",
-   "url": "https://apps.apple.com/us/app/trump-accounts-official-app/id6767364919",
-   "desc": "U.S. Department of the Treasury",
+   "title": "中国移动（手机营业厅）",
+   "url": "https://apps.apple.com/cn/app/%E4%B8%AD%E5%9B%BD%E7%A7%BB%E5%8A%A8-%E6%89%8B%E6%9C%BA%E8%90%A5%E4%B8%9A%E5%8E%85/id583700738",
+   "desc": "中移在线",
    "heat": "免费榜 第 10 名",
    "source": "App Store",
-   "board": "免费榜（美国）",
+   "board": "免费榜（中国）",
    "category": "热门产品",
-   "note": "美国财政部推出的官方应用，用于管理以特朗普命名的相关账户。",
-   "scene": "需要查看该类账户的美国用户"
+   "note": "中国移动的官方手机营业厅应用，用来查话费、办业务、管理套餐。相比跑线下网点，日常缴费和业务变更在手机上就能完成。",
+   "scene": "需要随时查话费办业务的中国移动用户"
   },
   {
    "rank": 10,
-   "title": "想在家架一个机房式服务器，朋友们有推荐的型号吗，要安静的",
-   "url": "https://www.v2ex.com/t/1264068",
-   "desc": "想在家架一个机房式服务器，朋友们有推荐的型号吗，要安静的，平时跑的任务也不多，负载不大。 我目前大致了解了一下，感觉 NEC Express5800(迷你的)、HPE DL20Gen10、HPE DL380Gen10、HPE DL360Gen10 等，或者其他推荐的型号。 求朋友们帮我谋划谋划，谢谢",
-   "heat": "21 回复 · 问与答",
+   "title": "6毛钱1小时的网吧成“避风港”",
+   "url": "https://www.toutiao.com/trending/7718231567072133682/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2215%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227718231567072133682%22%2C%22hot_board_impr_id%22%3A%22202612130154422E3379080136C62600E1%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%226%E6%AF%9B%E9%92%B11%E5%B0%8F%E6%97%B6%E7%9A%84%E7%BD%91%E5%90%A7%E6%88%90%E2%80%9C%E9%81%BF%E9%A3%8E%E6%B8%AF%E2%80%9D%22%7D&rank=&style_id=40132&topic_id=7718231567072133682",
+   "desc": "今日头条热榜事件",
+   "heat": "热度 1109万",
+   "source": "今日头条",
+   "board": "热榜",
+   "category": "热门话题",
+   "note": "每小时六毛钱的网吧成为部分人的落脚处，反映低价上网场所的现实需求；背后是哪些人群在依赖它值得关注。",
+   "scene": "关注基层生活与城市边缘群体的读者"
+  },
+  {
+   "rank": 10,
+   "title": "Software archaeology: a hard-coded check for Hyperterminal in WinExec",
+   "url": "http://joxeankoret.com/posts/the-winexec-hyperterminal-mystery/",
+   "desc": "技术社区热帖",
+   "heat": "5 points · 0 comments · reversing / windows",
+   "source": "Lobsters",
+   "board": "热榜",
+   "category": "热门话题",
+   "note": "技术社区讨论在WinExec中为超级终端保留硬编码检查的往事，属于软件考古类技术趣闻。",
+   "scene": "对老软件历史和系统底层细节感兴趣的程序员"
+  },
+  {
+   "rank": 10,
+   "title": "[友提] 这次 6.3 发布还附带送一次重置",
+   "url": "https://www.v2ex.com/t/1264056",
+   "desc": "@Tibo Fun fact, 3X usage for GPT-6.3 Astra means that the resets hit 3X harder 👀 Another fun fact, today is OpenAI's 11th birthday. It's December 11. Tweet went out at 11…",
+   "heat": "20 回复 · OpenAI",
    "source": "V2EX",
    "board": "热榜",
    "category": "热门话题",
-   "note": "网友求推荐适合家用、安静且负载不大的服务器型号，讨论集中在几款二手企业级机型。",
-   "scene": "想在家搭建小型服务器的DIY硬件爱好者"
+   "note": "V2EX用户提醒某服务6.3版本发布附带一次额度重置，并引用相关说法；对使用该服务的开发者有实际影响。",
+   "scene": "使用该AI服务的开发者与V2EX用户"
   },
   {
    "rank": 10,
@@ -545,6 +623,18 @@
    "category": "热门话题",
    "note": "36氪分析小红书的社交能力探索，关注平台在社区与商业化之间的平衡尝试，涉及内容生态走向。",
    "scene": "关注社交平台产品和内容商业化的从业者"
+  },
+  {
+   "rank": 10,
+   "title": "Musklr",
+   "url": "https://www.uneed.best/product/musklr",
+   "desc": "Log workouts in two taps. Track PRs on your wrist.",
+   "heat": "11 票 · Habits / Happiness · Uneed",
+   "source": "Uneed",
+   "board": "新品榜",
+   "category": "热门产品",
+   "note": "两步就能记下训练数据的健身记录工具，还能在手表上查看个人最好成绩。相比功能繁杂的健身应用，它主打记录快、抬腕即看。",
+   "scene": "习惯戴手表去健身房的力量训练者"
   }
  ]
 }
