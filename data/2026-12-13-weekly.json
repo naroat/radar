@@ -1,17 +1,57 @@
 {
  "date": "2026-12-13",
  "period": "weekly",
- "generated_at": "2026-12-13T01:54:59+08:00",
- "count": 0,
- "sources": {},
+ "generated_at": "2026-12-13T21:32:00+08:00",
+ "count": 2,
+ "sources": {
+  "GitHub": 2
+ },
  "dedupe": {
   "window_days": 28,
   "checked": 30,
-  "removed": 10
+  "removed": 8
  },
  "errors": [
-  "GreasyFork: 抓取失败 https://greasyfork.org/en/scripts?sort=hot (HTTP 403 (len=5510))"
+  "GreasyFork: 抓取失败 https://greasyfork.org/en/scripts?sort=hot (HTTP 403 (len=5515))"
  ],
- "summaries": [],
- "items": []
+ "summaries": [
+  {
+   "category": "热门产品",
+   "source": "GitHub",
+   "count": 2,
+   "text": "2 条 · 榜首「RinDig/icm-architect」+6557 this week · 总计 11,842★ · Python · 高频：api(1)、architecture(1)、chokepoints(1)"
+  },
+  {
+   "category": "热门产品",
+   "source": "全部",
+   "count": 2,
+   "text": "2 条 · 榜首「RinDig/icm-architect」+6557 this week · 总计 11,842★ · Python · 高频：api(1)、architecture(1)、chokepoints(1) · 覆盖 GitHub"
+  }
+ ],
+ "items": [
+  {
+   "rank": 2,
+   "title": "RinDig/icm-architect",
+   "url": "https://github.com/RinDig/icm-architect",
+   "desc": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+   "heat": "+6557 this week · 总计 11,842★ · Python",
+   "source": "GitHub",
+   "board": "周榜",
+   "category": "热门产品",
+   "note": "把任何流程、想法或问题拆成一套文件夹结构，让 AI 代理按目录各司其职；也能反过来把现有文件夹整理成这种工作区。",
+   "scene": "需要给 AI 代理搭建清晰工作区结构的开发者"
+  },
+  {
+   "rank": 9,
+   "title": "koala73/worldmonitor",
+   "url": "https://github.com/koala73/worldmonitor",
+   "desc": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+   "heat": "+1817 this week · 总计 93,840★ · TypeScript",
+   "source": "GitHub",
+   "board": "周榜",
+   "category": "热门产品",
+   "note": "开源实时全球情报看板，汇集地缘政治、冲突、航运要道、市场和国家风险等动态，并提供接口供程序调用。",
+   "scene": "关注国际局势与供应链风险的分析人员"
+  }
+ ]
 }
