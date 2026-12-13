@@ -1,7 +1,7 @@
 {
  "date": "2026-12-13",
  "period": "weekly",
- "generated_at": "2026-12-13T21:32:00+08:00",
+ "generated_at": "2026-12-13T22:59:56+08:00",
  "count": 2,
  "sources": {
   "GitHub": 2
@@ -12,20 +12,20 @@
   "removed": 8
  },
  "errors": [
-  "GreasyFork: 抓取失败 https://greasyfork.org/en/scripts?sort=hot (HTTP 403 (len=5515))"
+  "GreasyFork: 抓取失败 https://greasyfork.org/en/scripts?sort=hot (HTTP 403 (len=5513))"
  ],
  "summaries": [
   {
    "category": "热门产品",
    "source": "GitHub",
    "count": 2,
-   "text": "2 条 · 榜首「RinDig/icm-architect」+6557 this week · 总计 11,842★ · Python · 高频：api(1)、architecture(1)、chokepoints(1)"
+   "text": "2 条 · 榜首「RinDig/icm-architect」+6557 this week · 总计 11,865★ · Python · 高频：api(1)、architecture(1)、chokepoints(1)"
   },
   {
    "category": "热门产品",
    "source": "全部",
    "count": 2,
-   "text": "2 条 · 榜首「RinDig/icm-architect」+6557 this week · 总计 11,842★ · Python · 高频：api(1)、architecture(1)、chokepoints(1) · 覆盖 GitHub"
+   "text": "2 条 · 榜首「RinDig/icm-architect」+6557 this week · 总计 11,865★ · Python · 高频：api(1)、architecture(1)、chokepoints(1) · 覆盖 GitHub"
   }
  ],
  "items": [
@@ -34,7 +34,7 @@
    "title": "RinDig/icm-architect",
    "url": "https://github.com/RinDig/icm-architect",
    "desc": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
-   "heat": "+6557 this week · 总计 11,842★ · Python",
+   "heat": "+6557 this week · 总计 11,865★ · Python",
    "source": "GitHub",
    "board": "周榜",
    "category": "热门产品",
@@ -46,7 +46,7 @@
    "title": "koala73/worldmonitor",
    "url": "https://github.com/koala73/worldmonitor",
    "desc": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
-   "heat": "+1817 this week · 总计 93,840★ · TypeScript",
+   "heat": "+1817 this week · 总计 93,888★ · TypeScript",
    "source": "GitHub",
    "board": "周榜",
    "category": "热门产品",
