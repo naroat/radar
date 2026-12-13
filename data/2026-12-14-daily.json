@@ -1,0 +1,499 @@
+{
+ "date": "2026-12-14",
+ "period": "daily",
+ "generated_at": "2026-12-14T01:16:51+08:00",
+ "count": 32,
+ "sources": {
+  "今日头条": 4,
+  "Stack Overflow": 5,
+  "虎嗅": 4,
+  "哔哩哔哩": 5,
+  "Hugging Face": 1,
+  "Hacker News": 6,
+  "V2EX": 2,
+  "App Store": 2,
+  "掘金": 1,
+  "Uneed": 2
+ },
+ "dedupe": {
+  "window_days": 7,
+  "checked": 954,
+  "removed": 202
+ },
+ "errors": [
+  "GreasyFork: 抓取失败 https://greasyfork.org/en/scripts?sort=hot (HTTP 403 (len=5513))",
+  "Betalist: 抓取失败 https://betalist.com/ (HTTP 403 (len=5399))"
+ ],
+ "summaries": [
+  {
+   "category": "热门产品",
+   "source": "App Store",
+   "count": 2,
+   "text": "2 条 · 榜首「剪映 - 抖音官方AI创作神器」免费榜 第 8 名 · 高频：accounts(1)、department(1)、official(1)"
+  },
+  {
+   "category": "热门产品",
+   "source": "Hacker News",
+   "count": 5,
+   "text": "5 条 · 榜首「Show HN: Technomachina – A techno music gene」5 points · 3 comments · 高频：free(2)、language(2)、prismio(2)"
+  },
+  {
+   "category": "热门产品",
+   "source": "Hugging Face",
+   "count": 1,
+   "text": "1 条 · 榜首「AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF」趋势 1024.8 · 3.4k likes · 10.0m 下载 · gguf / safetensors / llama.cpp · 高频：atomicchat(1)、image-text-to-text(1)、qwen4-35b-a3b-uncensored-gguf(1)"
+  },
+  {
+   "category": "热门产品",
+   "source": "Uneed",
+   "count": 2,
+   "text": "2 条 · 榜首「AI Manga Translator-MangaFusion」10 票 · AI / Fun · Uneed · 高频：ai-powered(1)、assistant(1)、day.(1)"
+  },
+  {
+   "category": "热门话题",
+   "source": "Hacker News",
+   "count": 1,
+   "text": "1 条 · 榜首「Memory safe C and C++, checked at compile ti」280 points · 188 comments · 高频：c++(1)、checked(1)、compile(1)"
+  },
+  {
+   "category": "热门话题",
+   "source": "V2EX",
+   "count": 2,
+   "text": "2 条 · 榜首「学点什么面对以后的生活呢？」30 回复 · 职场话题 · 高频：agent(1)、claude(1)、code(1)"
+  },
+  {
+   "category": "热门话题",
+   "source": "今日头条",
+   "count": 4,
+   "text": "4 条 · 榜首「女生从170斤减到100斤」热度 5221万 · 高频：g20(1)、专家提醒这类人最好滴酒不沾(1)、女生从(1)"
+  },
+  {
+   "category": "热门话题",
+   "source": "哔哩哔哩",
+   "count": 5,
+   "text": "5 条 · 榜首「“小时候的抽象行为，你还记得几条？”」395万 播放 · 4.5万 点赞 · 1051 评论 · 高频：bieber(1)、dada(1)、justin(1)"
+  },
+  {
+   "category": "热门话题",
+   "source": "掘金",
+   "count": 1,
+   "text": "1 条 · 榜首「实时数据同步怎么验新鲜度：看 KFS 目标端的业务水位」热度 225 · 506 阅读 · 高频：kfs(1)、实时数据同步怎么验新鲜度(1)、掘金技术热文(1)"
+  },
+  {
+   "category": "热门话题",
+   "source": "虎嗅",
+   "count": 4,
+   "text": "4 条 · 榜首「以色列总理办公室：总理艾森科特宣布拟任命尼赞·阿隆将军担任国家安全委员会负责人」虎嗅 · 高频：小时动态(2)"
+  },
+  {
+   "category": "项目需求",
+   "source": "Stack Overflow",
+   "count": 5,
+   "text": "5 条 · 榜首「WhatsApp coexistence Embedded Signup: \"can't」12 浏览 · 0 赞 · 0 回答 · 高频：api(4)、jsonb(4)、object(4)"
+  },
+  {
+   "category": "热门产品",
+   "source": "全部",
+   "count": 10,
+   "text": "10 条 · 榜首「Show HN: Technomachina – A techno music gene」5 points · 3 comments · 高频：free(2)、language(2)、manga(2) · 覆盖 App Store、Hacker News、Hugging Face、Uneed"
+  },
+  {
+   "category": "热门话题",
+   "source": "全部",
+   "count": 17,
+   "text": "17 条 · 榜首「女生从170斤减到100斤」热度 5221万 · 高频：今日头条热榜事件(4)、coding(2)、小时动态(2) · 覆盖 Hacker News、V2EX、今日头条、哔哩哔哩、掘金、虎嗅"
+  },
+  {
+   "category": "项目需求",
+   "source": "全部",
+   "count": 5,
+   "text": "5 条 · 榜首「WhatsApp coexistence Embedded Signup: \"can't」12 浏览 · 0 赞 · 0 回答 · 高频：api(4)、jsonb(4)、object(4) · 覆盖 Stack Overflow"
+  }
+ ],
+ "items": [
+  {
+   "rank": 1,
+   "title": "女生从170斤减到100斤",
+   "url": "https://www.toutiao.com/trending/7718664594327962138/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2215%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227718664594327962138%22%2C%22hot_board_impr_id%22%3A%222026121401162091F6CB4BFCC856B890BF%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E5%A5%B3%E7%94%9F%E4%BB%8E170%E6%96%A4%E5%87%8F%E5%88%B0100%E6%96%A4%22%7D&rank=&style_id=40132&topic_id=7718664594327962138",
+   "desc": "今日头条热榜事件",
+   "heat": "热度 5221万",
+   "source": "今日头条",
+   "board": "热榜",
+   "category": "热门话题",
+   "note": "一条减重经历登上热榜，反映公众对体重管理和健康话题的持续关注，正在减重或关心身材的人容易代入。",
+   "scene": "关注健康减重话题的普通网友"
+  },
+  {
+   "rank": 1,
+   "title": "WhatsApp coexistence Embedded Signup: \"can't onboard customers right now\" for our own number; Tech Provider page fails with error 1007",
+   "url": "https://stackoverflow.com/questions/80022845/whatsapp-coexistence-embedded-signup-cant-onboard-customers-right-now-for-ou",
+   "desc": "I am trying to connect our own WhatsApp Business app number to our own Meta app in coexistence mode, and Embedded Signup refuses with \"your business can't onboa…",
+   "heat": "12 浏览 · 0 赞 · 0 回答",
+   "source": "Stack Overflow",
+   "board": "需求榜",
+   "category": "项目需求",
+   "note": "想把自己已有的 WhatsApp Business 号码接入自家 Meta 应用，但嵌入注册流程直接报错拦住，需要先弄清报错原因和正确接入方式。",
+   "scene": "对接 Meta 消息接口的开发者"
+  },
+  {
+   "rank": 1,
+   "title": "以色列总理办公室：总理艾森科特宣布拟任命尼赞·阿隆将军担任国家安全委员会负责人",
+   "url": "https://www.huxiu.com/moment/1304886",
+   "desc": "虎嗅 24 小时动态",
+   "heat": "虎嗅",
+   "source": "虎嗅",
+   "board": "热榜",
+   "category": "热门话题",
+   "note": "以色列总理办公室宣布拟任命尼赞·阿隆将军执掌国家安全委员会，属于该国安全人事安排，关注中东局势的人会留意。",
+   "scene": "关注中东局势与国际新闻的读者"
+  },
+  {
+   "rank": 2,
+   "title": "“小时候的抽象行为，你还记得几条？”",
+   "url": "https://www.bilibili.com/video/BV1NSCdzbEWK",
+   "desc": "醉心日推音乐 · 音乐综合",
+   "heat": "395万 播放 · 4.5万 点赞 · 1051 评论",
+   "source": "哔哩哔哩",
+   "board": "热榜",
+   "category": "热门话题",
+   "note": "一条盘点童年抽象行为的视频，靠共鸣勾起回忆，适合想轻松怀旧、找乐子的年轻观众。",
+   "scene": "喜欢怀旧搞笑内容的B站用户"
+  },
+  {
+   "rank": 2,
+   "title": "creating similar Postgres jsonb_object_agg function in Python Polars",
+   "url": "https://stackoverflow.com/questions/80022840/creating-similar-postgres-jsonb-object-agg-function-in-python-polars",
+   "desc": "I have a table of 4 columns: In Postgres, I am able to turn this into a jsonb object by this code: jsonb_build_object( 'revenue',jsonb_object_agg(fq_order,round…",
+   "heat": "33 浏览 · 0 赞 · 0 回答",
+   "source": "Stack Overflow",
+   "board": "需求榜",
+   "category": "项目需求",
+   "note": "在 Postgres 里能用聚合函数把多行拼成 JSON 对象，换到 Python 的 Polars 后想复刻同样效果，需要找到对应的分组聚合写法。",
+   "scene": "从 SQL 迁移到 Polars 的数据工程师"
+  },
+  {
+   "rank": 2,
+   "title": "美国众议员吉姆·希姆斯：将寻求获得国务卿鲁比奥关于黄仁勋的备忘录，若未提交则将发出传票",
+   "url": "https://www.huxiu.com/moment/1304885",
+   "desc": "虎嗅 24 小时动态",
+   "heat": "虎嗅",
+   "source": "虎嗅",
+   "board": "热榜",
+   "category": "热门话题",
+   "note": "美国众议员称将索要国务卿关于黄仁勋的备忘录，否则发传票，涉及芯片与政商关系，关注科技政策的人需留意。",
+   "scene": "关注中美科技与芯片政策的从业者"
+  },
+  {
+   "rank": 3,
+   "title": "小作文题目看不懂咋办？",
+   "url": "https://www.bilibili.com/video/BV1sYCizBERe",
+   "desc": "英语老师晓艳 · 日常",
+   "heat": "139万 播放 · 11万 点赞 · 622 评论",
+   "source": "哔哩哔哩",
+   "board": "热榜",
+   "category": "热门话题",
+   "note": "英语老师讲小作文题目读不懂时怎么办，属于应试技巧分享，备考英语写作的学生可以直接参考。",
+   "scene": "备考英语写作的学生"
+  },
+  {
+   "rank": 3,
+   "title": "After upgarding Flutter shows a CMake error",
+   "url": "https://stackoverflow.com/questions/80022839/after-upgarding-flutter-shows-a-cmake-error",
+   "desc": "After upgrading flutter to version 3.51.0-0.3 I get a CMake error. Here is the message: CMake Error at flutter/CMakeLists.txt:7 (include):include could not find…",
+   "heat": "34 浏览 · -1 赞 · 0 回答",
+   "source": "Stack Overflow",
+   "board": "需求榜",
+   "category": "项目需求",
+   "note": "升级 Flutter 版本后构建直接卡在 CMake 报错上，需要定位是版本兼容还是环境配置问题，让项目重新编译通过。",
+   "scene": "维护 Flutter 桌面项目的开发者"
+  },
+  {
+   "rank": 3,
+   "title": "央视曝光违规销售成瘾性处方药，苏州市同里镇涉事药店被立案调查",
+   "url": "https://www.huxiu.com/moment/1304884",
+   "desc": "总台《财经调查》栏目12月13日曝光了市场上少数商户漠视监管规定，让本应该严格管控的成瘾性处方药，绕过了合规流程向外流失，被部分人群，特别是青少年群体滥用。其中，江苏省苏州市存在相关问题。节目播出后，苏州市吴江区市场监督管理局联合区公安分局迅速开展现场核查处置，对涉事药店已立案调查，并将依法依规坚决查处。",
+   "heat": "虎嗅",
+   "source": "虎嗅",
+   "board": "热榜",
+   "category": "热门话题",
+   "note": "央视曝光部分药店违规销售成瘾性处方药，苏州涉事药店已被立案调查，事关青少年用药安全与药品监管。",
+   "scene": "关注药品监管与青少年健康的公众"
+  },
+  {
+   "rank": 4,
+   "title": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+   "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+   "desc": "AI 模型 · image-text-to-text",
+   "heat": "趋势 1024.8 · 3.4k likes · 10.0m 下载 · gguf / safetensors / llama.cpp",
+   "source": "Hugging Face",
+   "board": "热榜",
+   "category": "热门产品",
+   "note": "一个能同时读图和文字的AI模型，主打无审查，以GGUF格式发布，方便本地跑。相比常规模型，它更适合需要少限制输出的场景。",
+   "scene": "想在本地部署模型、对输出限制敏感的开发者"
+  },
+  {
+   "rank": 4,
+   "title": "Show HN: Technomachina – A techno music generator running in the browser",
+   "url": "https://technomachina.surge.sh/",
+   "desc": "Show HN 新品首发",
+   "heat": "5 points · 3 comments",
+   "source": "Hacker News",
+   "board": "热榜",
+   "category": "热门产品",
+   "note": "在浏览器里直接生成电子音乐的玩具，打开网页就能玩，不用装软件。相比专业DAW，它更轻、更即开即用。",
+   "scene": "想随手玩电子音乐、不想装软件的爱好者"
+  },
+  {
+   "rank": 4,
+   "title": "Using PythonAnywhere API to retrieve the full output of the latest command",
+   "url": "https://stackoverflow.com/questions/80022838/using-pythonanywhere-api-to-retrieve-the-full-output-of-the-latest-command",
+   "desc": "The PythonAnywhere API defines get_latest_output API method to fetch the last output from a given console. The API documentation defines this method as returnin…",
+   "heat": "26 浏览 · -2 赞 · 0 回答",
+   "source": "Stack Overflow",
+   "board": "需求榜",
+   "category": "项目需求",
+   "note": "想通过 PythonAnywhere 的接口拿到控制台最近一次命令的完整输出，但现有方法返回的内容不完整，需要找到能取全量的调用方式。",
+   "scene": "用 PythonAnywhere 跑脚本的自动化用户"
+  },
+  {
+   "rank": 4,
+   "title": "女子收420万元彩礼结婚不到一年就离婚，男方起诉返还，女方卡里仅90多元，在日记中写：财产不要全部转移，风险太大；涉嫌拒执罪被抓捕",
+   "url": "https://www.huxiu.com/moment/1304883",
+   "desc": "彩礼，只要结婚了，共同生活了，就不返还。”这是何女士日记中的一句话。前夫胡先生为拿回420万元彩礼，在她老家意外发现了这本记录财产转移的日记本。 胡先生何女士两人在2021年5月相识，同年9月结婚。胡先生称，婚前婚后以彩礼名义陆续转账约420万元，其中200多万元用于归还何女士婚前房贷。2022年3月，结婚未满一年，何女士离家。胡先生起诉…",
+   "heat": "1 赞 · 虎嗅",
+   "source": "虎嗅",
+   "board": "热榜",
+   "category": "热门话题",
+   "note": "一起高额彩礼纠纷中，女方被指转移财产并在日记中记录，因涉嫌拒执罪被抓，折射彩礼返还的法律争议。",
+   "scene": "关注婚恋彩礼纠纷的普通读者"
+  },
+  {
+   "rank": 5,
+   "title": "如何造假一件国宝？",
+   "url": "https://www.bilibili.com/video/BV1vzCtzaECm",
+   "desc": "南翔 · 短片",
+   "heat": "184万 播放 · 32万 点赞 · 2327 评论",
+   "source": "哔哩哔哩",
+   "board": "热榜",
+   "category": "热门话题",
+   "note": "一条短片演示如何仿制国宝，用反差手法讲文物造假，看热闹之外也能了解鉴定与防伪的门道。",
+   "scene": "对文物与手工制作感兴趣的观众"
+  },
+  {
+   "rank": 5,
+   "title": "学点什么面对以后的生活呢？",
+   "url": "https://www.v2ex.com/t/1264317",
+   "desc": "应该分 2 种类型？ 婚前婚后？ 我和 ai 多次沟通 ai 说还是学电工 然后搞 plc 编程 以后可以润出去。 再有就是出国学修飞机 你们觉得怎么样？ 值不值得背水一战？ 还是学学后端 再找找工作？（题主 10 年前端） 你说没工作吧，干点啥还挣不出口吃的呢？我刚进 30，我前女友刚毕业都去了个医疗运营公司 一个月 3000 块都能吊…",
+   "heat": "30 回复 · 职场话题",
+   "source": "V2EX",
+   "board": "热榜",
+   "category": "热门话题",
+   "note": "一位30岁前端开发者发帖求教转型方向，纠结学电工、修飞机还是继续做后端，反映技术人的职业焦虑。",
+   "scene": "面临职业转型的IT从业者"
+  },
+  {
+   "rank": 5,
+   "title": "How to install Blender's mathutils on Windows?",
+   "url": "https://stackoverflow.com/questions/80022830/how-to-install-blenders-mathutils-on-windows",
+   "desc": "I tried to install mathutils , which is a module used by Blender. First, pip install mathutils doesn't seem to find the module. Hence, pip makes attempts to com…",
+   "heat": "115 浏览 · 0 赞 · 1 回答",
+   "source": "Stack Overflow",
+   "board": "需求榜",
+   "category": "项目需求",
+   "note": "想在普通 Windows 环境里单独安装 Blender 自带的数学模块，但直接 pip 装不上，需要找到可用的安装途径或替代方案。",
+   "scene": "在 Windows 上做三维计算的 Python 开发者"
+  },
+  {
+   "rank": 6,
+   "title": "Justin Bieber《库奇玛齐以给给，废废已废废》",
+   "url": "https://www.bilibili.com/video/BV1fEyNz6ED5",
+   "desc": "你是我的脸0 · 日常",
+   "heat": "67万 播放 · 3.5万 点赞 · 3931 评论",
+   "source": "哔哩哔哩",
+   "board": "热榜",
+   "category": "热门话题",
+   "note": "一条围绕Justin Bieber的日常向视频，标题走谐音玩梗路线，属于粉丝向的轻松内容。",
+   "scene": "关注欧美流行音乐的B站用户"
+  },
+  {
+   "rank": 7,
+   "title": "Show HN: A collection of niche art styles for design agents",
+   "url": "https://internetaesthetics.com/",
+   "desc": "Hope you like it :)",
+   "heat": "4 points · 1 comments",
+   "source": "Hacker News",
+   "board": "热榜",
+   "category": "热门产品",
+   "note": "给设计类AI代理用的一批小众艺术风格素材，让生成结果不那么千篇一律。相比通用风格库，它更偏冷门、更有辨识度。",
+   "scene": "用AI代理做设计、想找独特风格的设计师"
+  },
+  {
+   "rank": 7,
+   "title": "特朗普：将在海湖庄园举行G20晚宴",
+   "url": "https://www.toutiao.com/trending/7718718671086079515/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%222%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227718718671086079515%22%2C%22hot_board_impr_id%22%3A%222026121401162091F6CB4BFCC856B890BF%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E7%89%B9%E6%9C%97%E6%99%AE%EF%BC%9A%E5%B0%86%E5%9C%A8%E6%B5%B7%E6%B9%96%E5%BA%84%E5%9B%AD%E4%B8%BE%E8%A1%8CG20%E6%99%9A%E5%AE%B4%22%7D&rank=&style_id=40132&topic_id=7718718671086079515",
+   "desc": "今日头条热榜事件",
+   "heat": "热度 2865万",
+   "source": "今日头条",
+   "board": "热榜",
+   "category": "热门话题",
+   "note": "特朗普称将在海湖庄园举行G20晚宴，属于其相关活动安排，关注美国政治和国际会议动态的人会留意。",
+   "scene": "关注美国政治动态的读者"
+  },
+  {
+   "rank": 8,
+   "title": "Show HN: Prismio, a systems language with no GC, free() or lifetime annotations",
+   "url": "https://prismio.org",
+   "desc": "Hi HN, Prismio is a compiled systems language where you write ordinary code and the compiler decides how each allocation is managed: stack, a region freed in bulk, a sing…",
+   "heat": "4 points · 0 comments",
+   "source": "Hacker News",
+   "board": "热榜",
+   "category": "热门产品",
+   "note": "一门编译型系统语言，写普通代码就行，内存怎么管由编译器决定，不用GC也不用标注生命周期。相比Rust，省去了手写生命周期的心智负担。",
+   "scene": "嫌Rust生命周期标注繁琐的系统程序员"
+  },
+  {
+   "rank": 8,
+   "title": "剪映 - 抖音官方AI创作神器",
+   "url": "https://apps.apple.com/cn/app/%E5%89%AA%E6%98%A0-%E6%8A%96%E9%9F%B3%E5%AE%98%E6%96%B9ai%E5%88%9B%E4%BD%9C%E7%A5%9E%E5%99%A8/id1458072671",
+   "desc": "深圳市脸萌科技有限公司",
+   "heat": "免费榜 第 8 名",
+   "source": "App Store",
+   "board": "免费榜（中国）",
+   "category": "热门产品",
+   "note": "抖音官方出的AI视频剪辑工具，把剪辑、素材和AI能力打包在一起。相比传统剪辑软件，它更偏向短视频快速出片。",
+   "scene": "做抖音短视频、想快速出片的内容创作者"
+  },
+  {
+   "rank": 8,
+   "title": "男子多次挖出文物不上报被刑拘",
+   "url": "https://www.toutiao.com/trending/7718214355163120138/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%226%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227718214355163120138%22%2C%22hot_board_impr_id%22%3A%222026121401162091F6CB4BFCC856B890BF%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E7%94%B7%E5%AD%90%E5%A4%9A%E6%AC%A1%E6%8C%96%E5%87%BA%E6%96%87%E7%89%A9%E4%B8%8D%E4%B8%8A%E6%8A%A5%E8%A2%AB%E5%88%91%E6%8B%98%22%7D&rank=&style_id=40132&topic_id=7718214355163120138",
+   "desc": "今日头条热榜事件",
+   "heat": "热度 2593万",
+   "source": "今日头条",
+   "board": "热榜",
+   "category": "热门话题",
+   "note": "一名男子多次挖出文物却未上报，已被刑事拘留，提醒私自处置出土文物可能触犯法律。",
+   "scene": "关注文物保护的普通网友"
+  },
+  {
+   "rank": 8,
+   "title": "【白银之城】公测必看！零基础全方位教学！抽卡价格＋战斗机制＋角色养成＋装备养成＋每日周常 入坑攻略 新手必看",
+   "url": "https://www.bilibili.com/video/BV1H4ywzBEQ7",
+   "desc": "梦轩dada · 手机游戏",
+   "heat": "53万 播放 · 1.6万 点赞 · 1106 评论",
+   "source": "哔哩哔哩",
+   "board": "热榜",
+   "category": "热门话题",
+   "note": "一款手游的公测入门攻略，涵盖抽卡价格、战斗与养成机制，帮零基础玩家快速上手。",
+   "scene": "准备入坑该手游的新玩家"
+  },
+  {
+   "rank": 8,
+   "title": "实时数据同步怎么验新鲜度：看 KFS 目标端的业务水位",
+   "url": "https://juejin.cn/post/7718429092378542122",
+   "desc": "掘金技术热文",
+   "heat": "热度 225 · 506 阅读",
+   "source": "掘金",
+   "board": "热榜",
+   "category": "热门话题",
+   "note": "技术文章讨论实时数据同步中如何判断数据新鲜度，提出看目标端业务水位的思路，面向数据开发人员。",
+   "scene": "做数据同步的后端开发工程师"
+  },
+  {
+   "rank": 8,
+   "title": "[首发+送码] Mirror Hub：用手机远程控真机/模拟器，补齐 AI Coding 开发 App 的最后一步验收",
+   "url": "https://www.v2ex.com/t/1264338",
+   "desc": "做客户端开发的朋友应该都有类似体验：出门在外已经很习惯直接拿手机给 Codex / Claude Code / 其他 Coding Agent 派开发任务，或者用 UU 远程控制家里的电脑。写代码和编译这一步其实早就能离开工位了，但验收 App 的 UI 和交互一直很麻烦： 代码改完、包打好了，测试真机和模拟器都跑在公司或家里的电脑上。在…",
+   "heat": "23 回复 · 分享创造",
+   "source": "V2EX",
+   "board": "热榜",
+   "category": "热门话题",
+   "note": "一款工具让开发者用手机远程操控真机和模拟器，补上AI写代码后验收App界面这一步，面向客户端开发者。",
+   "scene": "用AI辅助开发的客户端工程师"
+  },
+  {
+   "rank": 8,
+   "title": "AI Manga Translator-MangaFusion",
+   "url": "https://www.uneed.best/product/ai-manga-translator-mangafusion",
+   "desc": "AI-powered manga translator for English and multilingual reading",
+   "heat": "10 票 · AI / Fun · Uneed",
+   "source": "Uneed",
+   "board": "新品榜",
+   "category": "热门产品",
+   "note": "用AI翻译漫画的工具，面向英文和多语言阅读，帮读者跨语言看漫画。相比人工翻译，它更快、更适合追更。",
+   "scene": "想看外文原版漫画的读者"
+  },
+  {
+   "rank": 9,
+   "title": "Show HN: Carillon, a 35B model split across CPU-only machines",
+   "url": "https://github.com/lucapersichini/carillon",
+   "desc": "Show HN 新品首发",
+   "heat": "4 points · 0 comments",
+   "source": "Hacker News",
+   "board": "热榜",
+   "category": "热门产品",
+   "note": "把35B大模型拆开，跑在多台只有CPU的机器上，靠多机协作撑起大模型。相比单机方案，它让没有显卡的机器也能凑出大模型。",
+   "scene": "手头只有CPU机器、想跑大模型的人"
+  },
+  {
+   "rank": 9,
+   "title": "Memory safe C and C++, checked at compile time",
+   "url": "https://safe-c-project.github.io/",
+   "desc": "Hacker News 首页",
+   "heat": "280 points · 188 comments",
+   "source": "Hacker News",
+   "board": "热榜",
+   "category": "热门话题",
+   "note": "一篇技术分享，讨论在编译期对C和C++做内存安全检查，属于系统编程领域的安全话题。",
+   "scene": "关注系统编程与内存安全的开发者"
+  },
+  {
+   "rank": 10,
+   "title": "Show HN: Emuly, a free Android emulator that runs in your GitHub Codespace",
+   "url": "https://emuly.xyz",
+   "desc": "Show HN 新品首发",
+   "heat": "4 points · 3 comments",
+   "source": "Hacker News",
+   "board": "热榜",
+   "category": "热门产品",
+   "note": "免费的安卓模拟器，直接跑在GitHub Codespace里，不用本地装环境。相比常规模拟器，它更适合在云端做开发和测试。",
+   "scene": "在云端做安卓开发测试的开发者"
+  },
+  {
+   "rank": 10,
+   "title": "Trump Accounts: Official App",
+   "url": "https://apps.apple.com/us/app/trump-accounts-official-app/id6767364919",
+   "desc": "U.S. Department of the Treasury",
+   "heat": "免费榜 第 10 名",
+   "source": "App Store",
+   "board": "免费榜（美国）",
+   "category": "热门产品",
+   "note": "美国财政部推出的官方应用，围绕Trump Accounts相关服务。从标题看，这是面向该账户用户的官方入口。",
+   "scene": "需要管理Trump Accounts的美国用户"
+  },
+  {
+   "rank": 10,
+   "title": "专家提醒这类人最好滴酒不沾",
+   "url": "https://www.toutiao.com/trending/7718656903568196105/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%226%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227718656903568196105%22%2C%22hot_board_impr_id%22%3A%222026121401162091F6CB4BFCC856B890BF%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E4%B8%93%E5%AE%B6%E6%8F%90%E9%86%92%E8%BF%99%E7%B1%BB%E4%BA%BA%E6%9C%80%E5%A5%BD%E6%BB%B4%E9%85%92%E4%B8%8D%E6%B2%BE%22%7D&rank=&style_id=40132&topic_id=7718656903568196105",
+   "desc": "今日头条热榜事件",
+   "heat": "热度 2123万",
+   "source": "今日头条",
+   "board": "热榜",
+   "category": "热门话题",
+   "note": "专家提醒某类人群最好滴酒不沾，属于健康科普，具体指哪类人需看原文，涉及饮酒与用药或疾病的关系。",
+   "scene": "关注饮酒健康风险的普通读者"
+  },
+  {
+   "rank": 10,
+   "title": "Otto Mail",
+   "url": "https://www.uneed.best/product/otto-mail",
+   "desc": "Delegate your day. An AI assistant for your inbox.",
+   "heat": "18 票 · Emails / Productivity · Uneed",
+   "source": "Uneed",
+   "board": "新品榜",
+   "category": "热门产品",
+   "note": "一个AI邮箱助手，帮你处理收件箱、分担日常事务。相比普通邮件客户端，它更强调替你动手处理而不是只做展示。",
+   "scene": "邮件多、想省时间处理收件箱的上班族"
+  }
+ ]
+}
