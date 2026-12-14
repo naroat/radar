@@ -1,66 +1,66 @@
 {
  "date": "2026-12-15",
  "period": "daily",
- "generated_at": "2026-12-15T00:20:13+08:00",
- "count": 47,
+ "generated_at": "2026-12-15T02:52:13+08:00",
+ "count": 56,
  "sources": {
+  "Hacker News": 16,
+  "今日头条": 4,
   "Stack Overflow": 10,
   "虎嗅": 10,
-  "Hacker News": 14,
   "Hugging Face": 1,
-  "今日头条": 4,
-  "哔哩哔哩": 2,
+  "哔哩哔哩": 5,
+  "Lobsters": 3,
+  "Uneed": 2,
   "V2EX": 1,
-  "Uneed": 1,
-  "App Store": 2,
-  "Lobsters": 1,
+  "App Store": 3,
   "掘金": 1
  },
  "dedupe": {
   "window_days": 7,
   "checked": 958,
-  "removed": 187
+  "removed": 178
  },
  "errors": [
-  "GreasyFork: 抓取失败 https://greasyfork.org/en/scripts?sort=hot (HTTP 403 (len=5513))",
-  "Betalist: 抓取失败 https://betalist.com/ (HTTP 403 (len=5401))"
+  "GreasyFork: 抓取失败 https://greasyfork.org/en/scripts?sort=hot (HTTP 403 (len=5510))",
+  "Betalist: 抓取失败 https://betalist.com/ (HTTP 403 (len=5402))"
  ],
  "summaries": [
   {
    "category": "热门产品",
    "source": "App Store",
-   "count": 2,
-   "text": "2 条 · 榜首「WorkBuddy - AI 办公我帮你」免费榜 第 9 名 · 高频：company(1)、discover(1)、inc.(1)"
+   "count": 3,
+   "text": "3 条 · 榜首「WorkBuddy - AI 办公我帮你」免费榜 第 9 名 · 高频：limited(2)、technology(2)"
   },
   {
    "category": "热门产品",
    "source": "Hacker News",
-   "count": 7,
-   "text": "7 条 · 榜首「Show HN: An open-source linter for SKILL.md 」16 points · 1 comments · 高频：every(4)、built(2)、claude(2)"
+   "count": 9,
+   "text": "9 条 · 榜首「Show HN: Grad – open-source post-training st」46 points · 5 comments · 高频：small(3)、been(2)、claude(2)"
   },
   {
    "category": "热门产品",
    "source": "Hugging Face",
    "count": 1,
-   "text": "1 条 · 榜首「ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF」趋势 934 · 2.1k likes · 4.5m 下载 · gguf / gsq / rco · 高频：image-text-to-text(1)、ista-daslab(1)、qwen4-35b-a3b-gsq-rco-gguf(1)"
+   "text": "1 条 · 榜首「ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF」趋势 918 · 2.1k likes · 4.5m 下载 · gguf / gsq / rco · 高频：image-text-to-text(1)、ista-daslab(1)、qwen4-35b-a3b-gsq-rco-gguf(1)"
   },
   {
    "category": "热门产品",
    "source": "Uneed",
-   "count": 1,
-   "text": "1 条 · 榜首「Otto Reels」13 票 · Productivity / Social Media · Uneed · 高频：autopilot.(1)、instagram(1)、once.(1)"
+   "count": 2,
+   "text": "2 条 · 榜首「Otto Reels」13 票 · Productivity / Social Media · Uneed · 高频：ai-built(1)、apps(1)、area(1)"
   },
   {
    "category": "热门话题",
    "source": "Hacker News",
    "count": 7,
-   "text": "7 条 · 榜首「Google Antigravity CLI: 287 GB written in ~3」273 points · 128 comments · 高频：written(2)"
+   "text": "7 条 · 榜首「Google Antigravity CLI: 287 GB written in ~3」383 points · 164 comments · 高频：after(1)、algorithmic(1)、antigravity(1)"
   },
   {
    "category": "热门话题",
    "source": "Lobsters",
-   "count": 1,
-   "text": "1 条 · 榜首「What are you doing this week?」2 points · 1 comments · ask / programming · 高频：feel(1)、free(1)、keep(1)"
+   "count": 3,
+   "text": "3 条 · 榜首「What are you doing this week?」8 points · 4 comments · ask / programming · 高频：doing(2)、week(2)"
   },
   {
    "category": "热门话题",
@@ -72,130 +72,142 @@
    "category": "热门话题",
    "source": "今日头条",
    "count": 4,
-   "text": "4 条 · 榜首「于立军任全国工商联党组书记」热度 4685万 · 高频：万人投保(1)、于立军任全国工商联党组书记(1)、刑侦剧又出黑马(1)"
+   "text": "4 条 · 榜首「金价大跌 有人3万多买金饰」热度 7152万 · 高频：万人投保(1)、万多买金饰(1)、中国已成全球(1)"
   },
   {
    "category": "热门话题",
    "source": "哔哩哔哩",
-   "count": 2,
-   "text": "2 条 · 榜首「我算出了白银之城灰姑娘踩我有多痛？b站第一人」64万 播放 · 2.3万 点赞 · 578 评论 · 高频：假如绝区零里也有短视频(1)、单机游戏(1)、我算出了白银之城灰姑娘踩我有多痛(1)"
+   "count": 5,
+   "text": "5 条 · 榜首「【真人版】假如绝区零里也有短视频」78万 播放 · 6.2万 点赞 · 861 评论 · 高频：deepseek(1)、deepseek-v4.1-flash-1214(1)、juya(1)"
   },
   {
    "category": "热门话题",
    "source": "掘金",
    "count": 1,
-   "text": "1 条 · 榜首「AI 都能写代码了，我们真的还需要自己敲、还需要学那一大堆技术吗？」热度 144 · 221 阅读 · 4 赞 · 高频：我们真的还需要自己敲(1)、掘金技术热文(1)、还需要学那一大堆技术吗(1)"
+   "text": "1 条 · 榜首「AI 都能写代码了，我们真的还需要自己敲、还需要学那一大堆技术吗？」热度 144 · 228 阅读 · 4 赞 · 高频：我们真的还需要自己敲(1)、掘金技术热文(1)、还需要学那一大堆技术吗(1)"
   },
   {
    "category": "热门话题",
    "source": "虎嗅",
    "count": 10,
-   "text": "10 条 · 榜首「哈尔滨一停车场堆满渣土与垃圾月余无人清理，记者采访被工作人员呵斥“你什么身份”，多部门推」虎嗅 · 高频：kling(4)、preview(3)、小时动态(3)"
+   "text": "10 条 · 榜首「欧盟议会：只有来自欧盟和欧洲自由贸易联盟国家的公司才有资格自动获得“欧盟制造”规则，其他」虎嗅 · 高频：小时动态(4)、gemini(3)、instinct(3)"
   },
   {
    "category": "项目需求",
    "source": "Stack Overflow",
    "count": 10,
-   "text": "10 条 · 榜首「react-native-config returns empty values onl」12 浏览 · 0 赞 · 1 回答 · 高频：been(3)、error(3)、folder(3)"
+   "text": "10 条 · 榜首「How to add file parameters to structured JSO」22 浏览 · 0 赞 · 0 回答 · 高频：after(3)、alexa(3)、android(3)"
   },
   {
    "category": "热门产品",
    "source": "全部",
-   "count": 11,
-   "text": "11 条 · 榜首「Show HN: An open-source linter for SKILL.md 」16 points · 1 comments · 高频：every(4)、built(2)、claude(2) · 覆盖 App Store、Hacker News、Hugging Face、Uneed"
+   "count": 15,
+   "text": "15 条 · 榜首「Show HN: Grad – open-source post-training st」46 points · 5 comments · 高频：small(3)、been(2)、claude(2) · 覆盖 App Store、Hacker News、Hugging Face、Uneed"
   },
   {
    "category": "热门话题",
    "source": "全部",
-   "count": 26,
-   "text": "26 条 · 榜首「哈尔滨一停车场堆满渣土与垃圾月余无人清理，记者采访被工作人员呵斥“你什么身份”，多部门推」虎嗅 · 高频：kling(4)、今日头条热榜事件(4)、preview(3) · 覆盖 Hacker News、Lobsters、V2EX、今日头条、哔哩哔哩、掘金、虎嗅"
+   "count": 31,
+   "text": "31 条 · 榜首「金价大跌 有人3万多买金饰」热度 7152万 · 高频：今日头条热榜事件(4)、小时动态(4)、gemini(3) · 覆盖 Hacker News、Lobsters、V2EX、今日头条、哔哩哔哩、掘金、虎嗅"
   },
   {
    "category": "项目需求",
    "source": "全部",
    "count": 10,
-   "text": "10 条 · 榜首「react-native-config returns empty values onl」12 浏览 · 0 赞 · 1 回答 · 高频：been(3)、error(3)、folder(3) · 覆盖 Stack Overflow"
+   "text": "10 条 · 榜首「How to add file parameters to structured JSO」22 浏览 · 0 赞 · 0 回答 · 高频：after(3)、alexa(3)、android(3) · 覆盖 Stack Overflow"
   }
  ],
  "items": [
   {
    "rank": 1,
-   "title": "react-native-config returns empty values only on Google Play installs after upgrading to AGP 9 / React Native 0.88, and res/raw/keep.xml is ignored",
-   "url": "https://stackoverflow.com/questions/80023014/react-native-config-returns-empty-values-only-on-google-play-installs-after-upgr",
-   "desc": "After upgrading to React Native 0.88.1 and Android Gradle Plugin (AGP) 9.2.1, QA reported \"can't login on the Android app\" on our Google Play internal-testing b…",
-   "heat": "12 浏览 · 0 赞 · 1 回答",
-   "source": "Stack Overflow",
-   "board": "需求榜",
-   "category": "项目需求",
-   "note": "升级 React Native 和 Android 构建插件后，配置值只在 Google Play 安装的版本里变空，登录因此失败，需要找出打包时配置被裁掉的原因。",
-   "scene": "正在升级 React Native 的 Android 团队"
+   "title": "Show HN: Grad – open-source post-training stack for developers",
+   "url": "https://github.com/gradiated/grad",
+   "desc": "for the last six months we've been training small open-weight models on anonymized llm traces from production environments, and they've been beating astra and fable on mo…",
+   "heat": "46 points · 5 comments",
+   "source": "Hacker News",
+   "board": "热榜",
+   "category": "热门产品",
+   "note": "面向开发者的开源后训练工具栈，用生产环境里的匿名模型调用记录训练小模型，据称效果超过同类方案。",
+   "scene": "想自建小模型做微调的开发者"
   },
   {
    "rank": 1,
-   "title": "哈尔滨一停车场堆满渣土与垃圾月余无人清理，记者采访被工作人员呵斥“你什么身份”，多部门推诿",
-   "url": "https://www.huxiu.com/moment/1305161",
-   "desc": "近日，哈尔滨市民朱先生反映，哈尔滨国际会展体育中心F馆东门一处约1000平方米的停车场，被渣土与生活垃圾堆满，一个多月没人清理。记者实地探访发现，该停车场近八成区域堆满渣土碎砖，混杂塑料袋等生活垃圾，堆高度达四五米，现场无围栏及防尘措施。会展中心表示对此不知情，“跟我们没关系，已经是租出去的地方。” 随后，记者到南岗区城管执法新春中队采访…",
-   "heat": "虎嗅",
-   "source": "虎嗅",
+   "title": "金价大跌 有人3万多买金饰",
+   "url": "https://www.toutiao.com/trending/7719129340735210022/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2215%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227719129340735210022%22%2C%22hot_board_impr_id%22%3A%22202612150251435EE12FBA9C06D60FAEFB%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E9%87%91%E4%BB%B7%E5%A4%A7%E8%B7%8C+%E6%9C%89%E4%BA%BA3%E4%B8%87%E5%A4%9A%E4%B9%B0%E9%87%91%E9%A5%B0%22%7D&rank=&style_id=40132&topic_id=7719129340735210022",
+   "desc": "今日头条热榜事件",
+   "heat": "热度 7152万",
+   "source": "今日头条",
    "board": "热榜",
    "category": "热门话题",
-   "note": "哈尔滨一处约千平方米停车场堆满渣土垃圾一个多月无人清理，记者探访被工作人员呵斥，多部门相互推诿。",
-   "scene": "关注城市治理与舆论监督的媒体从业者"
+   "note": "金价大幅下跌引发关注，有人趁低买入三万多元金饰，反映普通人对黄金保值与抄底时机的判断。",
+   "scene": "关注金价走势与黄金消费的投资者和珠宝零售从业者"
   },
   {
-   "rank": 2,
-   "title": "Show HN: An open-source linter for SKILL.md where every rule quotes the docs",
-   "url": "https://github.com/skillland-io/skill-validator",
-   "desc": "Agent skills (SKILL.md for Claude Code, Codex, Cursor) have a loose format and nothing checks them. This is an MIT linter with 61 rules, and each one quotes the spec or v…",
-   "heat": "16 points · 1 comments",
-   "source": "Hacker News",
-   "board": "热榜",
-   "category": "热门产品",
-   "note": "给 AI 编程助手的技能说明文件做检查，格式松散没人管，它用 61 条规则逐条对照规范，每条规则都注明出处。",
-   "scene": "写 SKILL.md 的 AI 编程助手开发者"
-  },
-  {
-   "rank": 2,
-   "title": "Chat messaging (1 to 1) System design (global index vs conversation index)",
-   "url": "https://stackoverflow.com/questions/80023013/chat-messaging-1-to-1-system-design-global-index-vs-conversation-index",
-   "desc": "I'm building a chat messaging system (mainly 1 to 1 conversations) using Elixir/DynamoDB/ AWS EKS. Initially, I went for a global index for each recipient. So b…",
-   "heat": "7 浏览 · 0 赞 · 0 回答",
+   "rank": 1,
+   "title": "How to add file parameters to structured JSON message in Postman",
+   "url": "https://stackoverflow.com/questions/80023038/how-to-add-file-parameters-to-structured-json-message-in-postman",
+   "desc": "I am using an API to create Finishes. I specify the parameters for the message in RAW/JSON thus { \"finish\" : { \"name\" : \"picture\", \"description\" : \"shiny\", \"fin…",
+   "heat": "22 浏览 · 0 赞 · 0 回答",
    "source": "Stack Overflow",
    "board": "需求榜",
    "category": "项目需求",
-   "note": "做一对一聊天系统时，纠结该按全局索引还是按会话索引存消息，想弄清两种方案在查询和扩展上的取舍。",
-   "scene": "用 Elixir 和 DynamoDB 搭聊天后端的工程师"
+   "note": "想在 Postman 里发带文件参数的 JSON 请求，把文件字段和普通参数一起提交，需要弄清怎么组织这种混合请求体。",
+   "scene": "调用文件上传接口的后端或测试工程师"
   },
   {
-   "rank": 2,
-   "title": "可灵AI，发布全新视频生成模型",
-   "url": "https://www.huxiu.com/moment/1305160",
-   "desc": "可灵AI正式发布全新视频生成模型 Kling 4.5Preview。该模型支持单次最长45秒视频直出，并新增“样片模式”，允许用户先以480p快速验证创意，再生成1080p正片。 音频方面，模型支持多语种对白生成，覆盖语种扩展至法语、泰语等数十种，同时新增国内外多种方言口音。 目前，该模型仅面向会员开放体验，Kling 4.5正式版将于后…",
+   "rank": 1,
+   "title": "欧盟议会：只有来自欧盟和欧洲自由贸易联盟国家的公司才有资格自动获得“欧盟制造”规则，其他国家将能够选择加入",
+   "url": "https://www.huxiu.com/moment/1305169",
+   "desc": "虎嗅 24 小时动态",
    "heat": "虎嗅",
    "source": "虎嗅",
    "board": "热榜",
    "category": "热门话题",
-   "note": "可灵AI发布新视频生成模型，单次可直出最长45秒视频，并新增先低清验证再出正片的样片模式，支持多语种对白与方言口音。",
-   "scene": "关注AI视频生成工具的内容创作者与产品经理"
+   "note": "欧盟议会明确“欧盟制造”自动资格只给欧盟和欧洲自由贸易联盟企业，其他国家可申请加入，供应链合规门槛随之变化。",
+   "scene": "做欧洲市场合规与供应链布局的制造企业"
+  },
+  {
+   "rank": 2,
+   "title": "I would like to change the content of a when our webpage is being printed",
+   "url": "https://stackoverflow.com/questions/80023035/i-would-like-to-change-the-content-of-a-th-when-our-webpage-is-being-printed",
+   "desc": "I would like to change the content of a when our webpage is being printed. On the first printed page I'd like to leave the empty. On the following pages I'd lik…",
+   "heat": "25 浏览 · 0 赞 · 0 回答",
+   "source": "Stack Overflow",
+   "board": "需求榜",
+   "category": "项目需求",
+   "note": "网页打印时想按页码控制内容，首页留空、后续页显示指定内容，需要找到能区分打印页的样式或脚本办法。",
+   "scene": "做打印样式的前端开发者"
+  },
+  {
+   "rank": 2,
+   "title": "阿塞拜疆政府消息人士称，在与康斯托克达成协议后，阿塞拜疆国家石油公司预计2027年将接收44亿立方米美国天然气",
+   "url": "https://www.huxiu.com/moment/1305168",
+   "desc": "虎嗅 24 小时动态",
+   "heat": "虎嗅",
+   "source": "虎嗅",
+   "board": "热榜",
+   "category": "热门话题",
+   "note": "阿塞拜疆国家石油公司预计2027年接收44亿立方米美国天然气，显示其正调整气源结构、减少对单一供应方的依赖。",
+   "scene": "关注欧洲能源格局与天然气贸易的分析人士"
   },
   {
    "rank": 3,
-   "title": "Show HN: Pomar – Small, fast compiling, system programming language",
-   "url": "https://bbodi.github.io/pomarlang/",
-   "desc": "Pomar is a small system language that builds 50k lines in ~48 ms and 48 MB of RAM, with every mutation, allocation, and resource hand-over visible right at the call site.…",
-   "heat": "10 points · 4 comments",
+   "title": "Show HN: TabRetake – Re-record app demos from JSON using Playwright and FFmpeg",
+   "url": "https://github.com/gnawbit/tabretake",
+   "desc": "TabRetake: edit a few lines of JSON, or tell Codex or Claude Code in one sentence, and it will automatically re-record a web app demo the way you asked. Whenever the web…",
+   "heat": "28 points · 1 comments",
    "source": "Hacker News",
    "board": "热榜",
    "category": "热门产品",
-   "note": "一个体积小、编译快的系统编程语言，编译五万行代码只要几十毫秒，内存分配和资源交接都摆在调用处可见。",
-   "scene": "在意编译速度和内存可控性的系统程序员"
+   "note": "改几行 JSON 或说一句话，就能用 Playwright 和 FFmpeg 重新录制网页应用演示，省掉手动重录的麻烦。",
+   "scene": "需要频繁更新产品演示视频的开发者"
   },
   {
    "rank": 3,
    "title": "Google Antigravity CLI: 287 GB written in ~3.5h for a 25 MB background task log",
    "url": "https://github.com/google-antigravity/antigravity-cli/issues/1641",
    "desc": "Hacker News 首页",
-   "heat": "273 points · 128 comments",
+   "heat": "383 points · 164 comments",
    "source": "Hacker News",
    "board": "热榜",
    "category": "热门话题",
@@ -204,46 +216,46 @@
   },
   {
    "rank": 3,
-   "title": "How do I fix the mismatch between the sample sheet and the RunInfo.xml?",
-   "url": "https://stackoverflow.com/questions/80023010/how-do-i-fix-the-mismatch-between-the-sample-sheet-and-the-runinfo-xml",
-   "desc": "When I run the bcl-convert pipeline, and it returns the following error: ERROR: Sample Sheet Error: in OverrideCycles: Read # 1 specified does not add up to the…",
-   "heat": "14 浏览 · 0 赞 · 0 回答",
+   "title": "Nested Dollar-Quoted String Literals in Snowflake",
+   "url": "https://stackoverflow.com/questions/80023029/nested-dollar-quoted-string-literals-in-snowflake",
+   "desc": "Dollar-quoted string constants : In some cases, you might need to specify a string constant that contains: Single quote characters. Backslash characters (for ex…",
+   "heat": "47 浏览 · 0 赞 · 1 回答",
    "source": "Stack Overflow",
    "board": "需求榜",
    "category": "项目需求",
-   "note": "跑测序数据转换流程时报错，样本表里的读段周期设置和运行信息文件对不上，需要把两边配置改一致。",
-   "scene": "做生信测序数据处理的实验或分析人员"
+   "note": "在 Snowflake 里写字符串常量时，内容本身带引号或反斜杠，还想嵌套美元引号，需要搞清正确的转义写法。",
+   "scene": "写复杂 SQL 的数据工程师"
   },
   {
    "rank": 3,
-   "title": "微软确认，西欧Azure Front Door网络路由层出现问题，影响多项Microsoft365服务",
-   "url": "https://www.huxiu.com/moment/1305159",
-   "desc": "虎嗅 24 小时动态",
+   "title": "亚马逊：拟在新加坡建设100兆瓦数据中心容量",
+   "url": "https://www.huxiu.com/moment/1305167",
+   "desc": "亚马逊云服务与新加坡经济发展局签署谅解备忘录，拟在新加坡建设100兆瓦数据中心容量；2024年至2028年将在新加坡云基础设施领域追加投资120亿新元。",
    "heat": "虎嗅",
    "source": "虎嗅",
    "board": "热榜",
    "category": "热门话题",
-   "note": "微软确认西欧Azure Front Door网络路由层出现故障，多项Microsoft 365服务受到影响。",
-   "scene": "使用微软云服务的企业IT运维人员"
+   "note": "亚马逊云服务与新加坡经济发展局签备忘录，拟建100兆瓦数据中心，2024至2028年追加120亿新元投资。",
+   "scene": "关注东南亚数据中心与云基础设施投资的从业者"
   },
   {
    "rank": 4,
-   "title": "Show HN: TabRetake – Re-record app demos from JSON using Playwright and FFmpeg",
-   "url": "https://github.com/gnawbit/tabretake",
-   "desc": "TabRetake: edit a few lines of JSON, or tell Codex or Claude Code in one sentence, and it will automatically re-record a web app demo the way you asked. Whenever the web…",
-   "heat": "10 points · 0 comments",
+   "title": "Show HN: Pomar – Small, fast compiling, system programming language",
+   "url": "https://bbodi.github.io/pomarlang/",
+   "desc": "Pomar is a small system language that builds 50k lines in ~48 ms and 48 MB of RAM, with every mutation, allocation, and resource hand-over visible right at the call site.…",
+   "heat": "27 points · 43 comments",
    "source": "Hacker News",
    "board": "热榜",
    "category": "热门产品",
-   "note": "改几行 JSON 或说一句话，就能用 Playwright 和 FFmpeg 重新录制网页应用演示，省掉手动重录的麻烦。",
-   "scene": "需要频繁更新产品演示视频的开发者"
+   "note": "一个体积小、编译快的系统编程语言，编译五万行代码只要几十毫秒，内存分配和资源交接都摆在调用处可见。",
+   "scene": "在意编译速度和内存可控性的系统程序员"
   },
   {
    "rank": 4,
    "title": "HashiCorp HCP Terraform is still down after the weekend",
    "url": "https://status.hashicorp.com",
    "desc": "Hacker News 首页",
-   "heat": "191 points · 113 comments",
+   "heat": "363 points · 217 comments",
    "source": "Hacker News",
    "board": "热榜",
    "category": "热门话题",
@@ -252,34 +264,34 @@
   },
   {
    "rank": 4,
-   "title": "Login management for non technical user's",
-   "url": "https://stackoverflow.com/questions/80023007/login-management-for-non-technical-users",
-   "desc": "So in my last post I had a discussion with Panagiotis Kanavos . He thought I was trying to replace self hosted backhand by enterprises for there apps and due to…",
-   "heat": "23 浏览 · -7 赞 · 0 回答",
+   "title": "Can the Alexa app's \"Skill is Now Linked\" push notification be localized?",
+   "url": "https://stackoverflow.com/questions/80023028/can-the-alexa-apps-skill-is-now-linked-push-notification-be-localized",
+   "desc": "My custom Alexa skill uses account linking. After a user enables the skill and links their account, the Amazon Alexa Android app shows this push notification: M…",
+   "heat": "26 浏览 · -2 赞 · 1 回答",
    "source": "Stack Overflow",
    "board": "需求榜",
    "category": "项目需求",
-   "note": "面向不懂技术的用户做登录管理，想弄清怎么让非技术用户也能自己管账号，而不必依赖企业自建后端。",
-   "scene": "给非技术用户做应用的开发者"
+   "note": "自定义 Alexa 技能完成账号绑定后，手机端弹出的绑定成功通知能否改成其他语言，想确认是否支持本地化。",
+   "scene": "做 Alexa 技能本地化的开发者"
   },
   {
    "rank": 4,
-   "title": "中国向联合国近东救济工程处捐款",
-   "url": "https://www.huxiu.com/moment/1305158",
-   "desc": "中国向联合国近东巴勒斯坦难民救济和工程处（近东救济工程处）捐款协议签署仪式14日在约旦首都安曼举行。中国驻约旦大使郭伟和近东救济工程处副总干事纳塔莉·布克利代表双方签字。",
+   "title": "Gemini 智能体可从 Google 应用中获取信息、在美国拨打电话，并通过 Google Pay 购物。目前，该智能体正陆续在美国、澳大利亚、加拿大和韩国推…",
+   "url": "https://www.huxiu.com/moment/1305166",
+   "desc": "虎嗅 24 小时动态",
    "heat": "虎嗅",
    "source": "虎嗅",
    "board": "热榜",
    "category": "热门话题",
-   "note": "中国与联合国近东巴勒斯坦难民救济和工程处在安曼签署捐款协议，中方将继续向该机构提供资金支持。",
-   "scene": "关注中东局势与国际人道援助的媒体从业者"
+   "note": "Gemini智能体能读取谷歌应用信息、在美国打电话并通过Google Pay购物，正在美国、澳大利亚、加拿大和韩国陆续推出。",
+   "scene": "关注AI智能体落地与消费场景的科技从业者"
   },
   {
    "rank": 5,
    "title": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
    "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
    "desc": "AI 模型 · image-text-to-text",
-   "heat": "趋势 934 · 2.1k likes · 4.5m 下载 · gguf / gsq / rco",
+   "heat": "趋势 918 · 2.1k likes · 4.5m 下载 · gguf / gsq / rco",
    "source": "Hugging Face",
    "board": "热榜",
    "category": "热门产品",
@@ -288,10 +300,46 @@
   },
   {
    "rank": 5,
+   "title": "Show HN: An open-source linter for SKILL.md where every rule quotes the docs",
+   "url": "https://github.com/skillland-io/skill-validator",
+   "desc": "Agent skills (SKILL.md for Claude Code, Codex, Cursor) have a loose format and nothing checks them. This is an MIT linter with 61 rules, and each one quotes the spec or v…",
+   "heat": "20 points · 2 comments",
+   "source": "Hacker News",
+   "board": "热榜",
+   "category": "热门产品",
+   "note": "给 AI 编程助手的技能说明文件做检查，格式松散没人管，它用 61 条规则逐条对照规范，每条规则都注明出处。",
+   "scene": "写 SKILL.md 的 AI 编程助手开发者"
+  },
+  {
+   "rank": 5,
+   "title": "Generic to convert all undefined values in object to null",
+   "url": "https://stackoverflow.com/questions/80023023/generic-to-convert-all-undefined-values-in-object-to-null",
+   "desc": "I have a function which converts all undefined values into null values. How can I write a generic which reflects this conversion? type RecordEntriesUndefinedToN…",
+   "heat": "59 浏览 · 1 赞 · 0 回答",
+   "source": "Stack Overflow",
+   "board": "需求榜",
+   "category": "项目需求",
+   "note": "想写一个通用类型，把对象里所有 undefined 值统一转成 null，需要类型层面能反映这种转换。",
+   "scene": "写类型工具库的 TypeScript 开发者"
+  },
+  {
+   "rank": 5,
+   "title": "谷歌新Gemini智能体对标Muse和Instinct",
+   "url": "https://www.huxiu.com/moment/1305165",
+   "desc": "谷歌又推出一款AI智能体，进一步扩充其面向消费者和企业、不断增多的智能体产品线。而这一次，它试图对标Instinct和Muse。这款名为Gemini agent的新品，其思路是提供单一对话线程，可将先前消息中的上下文延续下去。这一功能把用户集中到一个标签页和一条对话线程中，与Instinct或OpenAI的Dot所提供的体验类似。该公司还…",
+   "heat": "虎嗅",
+   "source": "虎嗅",
+   "board": "热榜",
+   "category": "热门话题",
+   "note": "谷歌推出Gemini agent，主打单一对话线程延续上下文，对标Instinct和Muse，继续扩充面向消费者和企业的智能体产品线。",
+   "scene": "跟踪AI智能体产品竞争的科技媒体与产品经理"
+  },
+  {
+   "rank": 6,
    "title": "Show HN: P3dK – a 3D-printing workbench that runs in the browser",
    "url": "https://p3dk.com/",
    "desc": "Show HN 新品首发",
-   "heat": "9 points · 1 comments",
+   "heat": "11 points · 1 comments",
    "source": "Hacker News",
    "board": "热榜",
    "category": "热门产品",
@@ -299,83 +347,23 @@
    "scene": "想随手用浏览器处理 3D 打印的人"
   },
   {
-   "rank": 5,
-   "title": "于立军任全国工商联党组书记",
-   "url": "https://www.toutiao.com/trending/7719154459092156479/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%221%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227719154459092156479%22%2C%22hot_board_impr_id%22%3A%222026121500194156C11F7C327AA7D90857%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E4%BA%8E%E7%AB%8B%E5%86%9B%E4%BB%BB%E5%85%A8%E5%9B%BD%E5%B7%A5%E5%95%86%E8%81%94%E5%85%9A%E7%BB%84%E4%B9%A6%E8%AE%B0%22%7D&rank=&style_id=40132&topic_id=7719154459092156479",
-   "desc": "今日头条热榜事件",
-   "heat": "热度 4685万",
-   "source": "今日头条",
-   "board": "热榜",
-   "category": "热门话题",
-   "note": "于立军出任全国工商联党组书记，这一人事调整涉及工商联领导层。",
-   "scene": "关注政商关系与工商联动态的财经媒体从业者"
-  },
-  {
-   "rank": 5,
-   "title": "我算出了白银之城灰姑娘踩我有多痛？b站第一人",
-   "url": "https://www.bilibili.com/video/BV1jiCtzeEjY",
-   "desc": "最上川下山 · 单机游戏",
-   "heat": "64万 播放 · 2.3万 点赞 · 578 评论",
-   "source": "哔哩哔哩",
-   "board": "热榜",
-   "category": "热门话题",
-   "note": "一位B站UP主用计算方式估算游戏《白银之城》中灰姑娘踩踏造成的疼痛程度，属于单机游戏内容创作。",
-   "scene": "关注游戏二创与趣味科普的B站观众"
-  },
-  {
-   "rank": 5,
-   "title": "Sending mail via ASP.NET C# SmtpClient in a Windows Server 2022 Environment",
-   "url": "https://stackoverflow.com/questions/80023001/sending-mail-via-asp-net-c-smtpclient-in-a-windows-server-2022-environment",
-   "desc": "I'm currently troubleshooting an issue whereby my ASP.NET C# application isn't sending emails using the SmtpClient, when connecting to an external Linux based M…",
-   "heat": "54 浏览 · 0 赞 · 0 回答",
-   "source": "Stack Overflow",
-   "board": "需求榜",
-   "category": "项目需求",
-   "note": "ASP.NET 应用在 Windows Server 上连外部邮件服务器发不出信，需要排查连接和认证环节的问题。",
-   "scene": "维护 Windows 服务器上 .NET 应用的开发者"
-  },
-  {
-   "rank": 5,
-   "title": "美国财政部发布第55G 号俄罗斯相关通用许可证。美国财政部发布与俄罗斯相关的第115E号一般许可。美国允许部分与萨哈林2号项目相关的服务持续至2027年6月18…",
-   "url": "https://www.huxiu.com/moment/1305156",
-   "desc": "虎嗅 24 小时动态",
-   "heat": "虎嗅",
-   "source": "虎嗅",
-   "board": "热榜",
-   "category": "热门话题",
-   "note": "美国财政部发布多项与俄罗斯相关的通用许可证，允许部分与萨哈林2号项目相关的服务持续至2027年6月。",
-   "scene": "关注对俄制裁与能源合规的贸易从业者"
-  },
-  {
    "rank": 6,
-   "title": "Show HN: I built a multiplayer RTS game using GPT-Astra 6.3",
-   "url": "https://www.rtsonline.io/",
-   "desc": "I made this RTS game using GPT-Astra 6.3 and was shocked by how good it is with making 3D games.",
-   "heat": "8 points · 3 comments",
-   "source": "Hacker News",
-   "board": "热榜",
-   "category": "热门产品",
-   "note": "作者用某个大模型做出一款多人即时战略游戏，并惊讶于它在 3D 游戏制作上的表现。",
-   "scene": "关注 AI 生成 3D 游戏可行性的开发者"
-  },
-  {
-   "rank": 6,
-   "title": "Advent of NT4",
-   "url": "https://movq.de/blog/postings/2026-12-12/0/POSTING-en.html",
+   "title": "Service Degradation on Microsoft 365",
+   "url": "https://status.cloud.microsoft/#2026-12-14",
    "desc": "Hacker News 首页",
-   "heat": "77 points · 21 comments",
+   "heat": "180 points · 73 comments",
    "source": "Hacker News",
    "board": "热榜",
    "category": "热门话题",
-   "note": "Hacker News上出现一篇关于NT4的讨论，从标题看与Windows NT 4.0相关。",
-   "scene": "关注老系统与计算史的技术爱好者"
+   "note": "微软365出现服务降级，属于云办公平台可用性事件，具体影响范围与原因从标题看尚不明确。",
+   "scene": "依赖微软365办公的企业IT运维人员"
   },
   {
    "rank": 6,
    "title": "震前政府已为甘肃会宁40.16万人投保",
-   "url": "https://www.toutiao.com/trending/7719111589978423818/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2215%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227719111589978423818%22%2C%22hot_board_impr_id%22%3A%222026121500194156C11F7C327AA7D90857%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E9%9C%87%E5%89%8D%E6%94%BF%E5%BA%9C%E5%B7%B2%E4%B8%BA%E7%94%98%E8%82%83%E4%BC%9A%E5%AE%8140.16%E4%B8%87%E4%BA%BA%E6%8A%95%E4%BF%9D%22%7D&rank=&style_id=40132&topic_id=7719111589978423818",
+   "url": "https://www.toutiao.com/trending/7719111589978423818/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2215%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227719111589978423818%22%2C%22hot_board_impr_id%22%3A%22202612150251435EE12FBA9C06D60FAEFB%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E9%9C%87%E5%89%8D%E6%94%BF%E5%BA%9C%E5%B7%B2%E4%B8%BA%E7%94%98%E8%82%83%E4%BC%9A%E5%AE%8140.16%E4%B8%87%E4%BA%BA%E6%8A%95%E4%BF%9D%22%7D&rank=&style_id=40132&topic_id=7719111589978423818",
    "desc": "今日头条热榜事件",
-   "heat": "热度 4240万",
+   "heat": "热度 4338万",
    "source": "今日头条",
    "board": "热榜",
    "category": "热门话题",
@@ -384,99 +372,207 @@
   },
   {
    "rank": 6,
-   "title": "Why has Azure App Service stopped reporting availability and performance metrics while the app is still running?",
-   "url": "https://stackoverflow.com/questions/80023000/why-has-azure-app-service-stopped-reporting-availability-and-performance-metrics",
-   "desc": "We're hosting a wordpress website using Azure App Service, which has been running without any noticeable issues ( except it has been going down every couple of…",
-   "heat": "35 浏览 · -2 赞 · 0 回答",
-   "source": "Stack Overflow",
-   "board": "需求榜",
-   "category": "项目需求",
-   "note": "WordPress 站点还在跑，但 Azure 应用服务不再上报可用性和性能指标，需要查清监控数据中断的原因。",
-   "scene": "在 Azure 上托管 WordPress 的运维人员"
+   "title": "【真人版】假如绝区零里也有短视频",
+   "url": "https://www.bilibili.com/video/BV1sXC2zvEsN",
+   "desc": "橙絮搅拌机 · 综合",
+   "heat": "78万 播放 · 6.2万 点赞 · 861 评论",
+   "source": "哔哩哔哩",
+   "board": "热榜",
+   "category": "热门话题",
+   "note": "真人版演绎游戏《绝区零》里的短视频内容，属于玩家二创娱乐向作品，适合游戏社区围观。",
+   "scene": "关注游戏二创与社区热点的玩家和内容创作者"
   },
   {
    "rank": 6,
-   "title": "刚果（金）一在建楼房坍塌至少19人死亡，目前仍有多人被埋在废墟下，其中包括多名儿童",
-   "url": "https://www.huxiu.com/moment/1305155",
-   "desc": "刚果（金）反政府政治军事联盟“国家重建阵线”发言人14日对媒体说，该国东部南基伍省首府布卡武13日发生一起在建楼房坍塌事故，造成至少19人死亡。 当地媒体报道说，事发时，施工人员正在浇筑该楼房第五层的混凝土楼板。目前仍有多人被埋在废墟下，其中包括多名儿童。搜救工作仍在进行中，死亡人数可能进一步上升。 2025年2月，刚果（金）反政府武装“…",
-   "heat": "虎嗅",
-   "source": "虎嗅",
+   "title": "What are you doing this week?",
+   "url": "https://lobste.rs/s/mksrel",
+   "desc": "What are you doing this week? Feel free to share! Keep in mind it’s OK to do nothing at all, too.",
+   "heat": "8 points · 4 comments · ask / programming",
+   "source": "Lobsters",
    "board": "热榜",
    "category": "热门话题",
-   "note": "刚果（金）东部布卡武一在建楼房浇筑混凝土时坍塌，至少19人死亡，仍有多人被埋，其中包括多名儿童。",
-   "scene": "关注国际突发事故与人道救援的新闻从业者"
+   "note": "海外技术社区每周的开放式闲聊帖，邀请大家分享本周在做什么，也允许什么都不做。",
+   "scene": "习惯逛海外技术社区的程序员和开发者"
   },
   {
-   "rank": 7,
-   "title": "Strudel Flow: a flow-based musical sequencer",
-   "url": "https://xyflow.com/strudel-flow",
-   "desc": "Hacker News 首页",
-   "heat": "59 points · 14 comments",
-   "source": "Hacker News",
-   "board": "热榜",
-   "category": "热门话题",
-   "note": "Hacker News上出现一个名为Strudel Flow的项目，从标题看是基于流程的音乐音序器。",
-   "scene": "关注音乐编程与创意工具的开发者和爱好者"
-  },
-  {
-   "rank": 7,
-   "title": "《大事件》：刑侦剧又出黑马",
-   "url": "https://www.toutiao.com/trending/7718787634637733929/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%226%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227718787634637733929%22%2C%22hot_board_impr_id%22%3A%222026121500194156C11F7C327AA7D90857%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E3%80%8A%E5%A4%A7%E4%BA%8B%E4%BB%B6%E3%80%8B%EF%BC%9A%E5%88%91%E4%BE%A6%E5%89%A7%E5%8F%88%E5%87%BA%E9%BB%91%E9%A9%AC%22%7D&rank=&style_id=40132&topic_id=7718787634637733929",
-   "desc": "今日头条热榜事件",
-   "heat": "热度 3836万",
-   "source": "今日头条",
-   "board": "热榜",
-   "category": "热门话题",
-   "note": "刑侦剧《大事件》被讨论为近期黑马，属于剧集口碑话题。",
-   "scene": "关注国产剧集动态的影视观众与评论者"
-  },
-  {
-   "rank": 7,
-   "title": "What is the .github/modernize/.runtime/agent-hooks folder, and why is it automatically created in VS Code when using Java?",
-   "url": "https://stackoverflow.com/questions/80022997/what-is-the-github-modernize-runtime-agent-hooks-folder-and-why-is-it-automat",
-   "desc": "I noticed that VS Code automatically created a folder named .github/modernize/.runtime/agent-hooks in my project while I was working with Java. The folder conta…",
-   "heat": "47 浏览 · -4 赞 · 0 回答",
+   "rank": 6,
+   "title": "how to anchor an element with position:absolute under his previous sibling?",
+   "url": "https://stackoverflow.com/questions/80023020/how-to-anchor-an-element-with-positionabsolute-under-his-previous-sibling",
+   "desc": "I am building a sort of UI kit, so the solution needs to be flexible, it must rely solely on CSS without requiring any additions to the HTML, and I would like t…",
+   "heat": "50 浏览 · 0 赞 · 0 回答",
    "source": "Stack Overflow",
    "board": "需求榜",
    "category": "项目需求",
-   "note": "用 Java 时 VS Code 自动生成了一个带钩子的隐藏目录，想知道它是什么、能不能关掉或删掉。",
-   "scene": "在 VS Code 里写 Java 的开发者"
+   "note": "用绝对定位把元素挂到前一个兄弟元素下方，又不想改 HTML 结构，只能靠纯 CSS 找办法。",
+   "scene": "做通用 UI 组件库的前端开发者"
   },
   {
-   "rank": 7,
-   "title": "英国政府向罗尔斯・罗伊斯德比潜艇基地投资6亿英镑",
-   "url": "https://www.huxiu.com/moment/1305154",
-   "desc": "据一份声明，英国政府正向罗尔斯・罗伊斯位于德比的基地投资6亿英镑，以扩大潜艇核反应堆堆芯的生产。这份为期三年的合同是政府60亿英镑持续建造潜艇承诺的一部分。该投资将支撑约650个就业岗位，并创造1000多个技术岗位。",
+   "rank": 6,
+   "title": "欧盟各国就对俄罗斯实施新一轮制裁达成一致，制裁对象包括加密货币和支付企业，以及由俄罗斯政府支持、旨在打造俄版“星链”的Rassvet项目",
+   "url": "https://www.huxiu.com/moment/1305164",
+   "desc": "虎嗅 24 小时动态",
    "heat": "虎嗅",
    "source": "虎嗅",
    "board": "热榜",
    "category": "热门话题",
-   "note": "英国政府向罗尔斯·罗伊斯德比基地投资6亿英镑，用于扩大潜艇核反应堆堆芯生产，将支撑约650个就业岗位。",
-   "scene": "关注国防工业与英国制造业的财经从业者"
+   "note": "欧盟各国就对俄新一轮制裁达成一致，对象包括加密货币和支付企业，以及俄政府支持的Rassvet卫星项目。",
+   "scene": "关注对俄制裁与跨境支付合规的国际业务从业者"
   },
   {
-   "rank": 8,
-   "title": "New Written Message from Helen Keller Found in Montana",
-   "url": "https://www.ktvq.com/news/jaw-dropping-message-from-helen-keller-among-findings-at-roundup-library",
+   "rank": 7,
+   "title": "Show HN: DevBeacon – See which AI coding agents need you, from the Mac notch",
+   "url": "https://www.mjanssen.nl/devbeacon/",
+   "desc": "Show HN 新品首发",
+   "heat": "10 points · 0 comments",
+   "source": "Hacker News",
+   "board": "热榜",
+   "category": "热门产品",
+   "note": "从标题看，这是一个挂在 Mac 刘海上的小工具，用来提示哪些 AI 编程助手正在等你处理。",
+   "scene": "同时开着多个 AI 编程助手的 Mac 开发者"
+  },
+  {
+   "rank": 7,
+   "title": "Algorithmic Wage Experiments Destabilize Nursing",
+   "url": "https://ainowinstitute.org/publications/research/same-gig-different-pay",
    "desc": "Hacker News 首页",
-   "heat": "54 points · 26 comments",
+   "heat": "144 points · 133 comments",
    "source": "Hacker News",
    "board": "热榜",
    "category": "热门话题",
-   "note": "美国蒙大拿州发现海伦·凯勒的一则新书面留言，属于历史文献发现。",
-   "scene": "关注历史文献与人物研究的读者"
+   "note": "Hacker News上出现一篇关于算法化排班与薪酬实验如何影响护理行业的讨论。",
+   "scene": "关注医疗护理用工与算法管理的从业者"
   },
   {
-   "rank": 8,
-   "title": "消费税改革和你的钱包有多大关系",
-   "url": "https://www.toutiao.com/trending/7719170802498670134/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2213%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227719170802498670134%22%2C%22hot_board_impr_id%22%3A%222026121500194156C11F7C327AA7D90857%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E6%B6%88%E8%B4%B9%E7%A8%8E%E6%94%B9%E9%9D%A9%E5%92%8C%E4%BD%A0%E7%9A%84%E9%92%B1%E5%8C%85%E6%9C%89%E5%A4%9A%E5%A4%A7%E5%85%B3%E7%B3%BB%22%7D&rank=&style_id=40132&topic_id=7719170802498670134",
+   "rank": 7,
+   "title": "外交部：中国已成全球“超级买家”",
+   "url": "https://www.toutiao.com/trending/7719060048735912458/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%226%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227719060048735912458%22%2C%22hot_board_impr_id%22%3A%22202612150251435EE12FBA9C06D60FAEFB%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E5%A4%96%E4%BA%A4%E9%83%A8%EF%BC%9A%E4%B8%AD%E5%9B%BD%E5%B7%B2%E6%88%90%E5%85%A8%E7%90%83%E2%80%9C%E8%B6%85%E7%BA%A7%E4%B9%B0%E5%AE%B6%E2%80%9D%22%7D&rank=&style_id=40132&topic_id=7719060048735912458",
    "desc": "今日头条热榜事件",
-   "heat": "热度 3471万",
+   "heat": "热度 3925万",
    "source": "今日头条",
    "board": "热榜",
    "category": "热门话题",
-   "note": "消费税改革话题引发讨论，涉及改革方向与普通人日常消费支出的关系。",
-   "scene": "关注财税政策与个人消费的普通读者"
+   "note": "外交部称中国已成全球“超级买家”，指向中国在全球采购与消费市场中的体量，具体所指领域需看完整表态。",
+   "scene": "关注中国外贸与全球采购格局的媒体和研究者"
+  },
+  {
+   "rank": 7,
+   "title": "赛博朋克：大卫，你太依赖“使俺胃舒坦”了",
+   "url": "https://www.bilibili.com/video/BV1A3yNzjEVt",
+   "desc": "蕾雅if · 短片",
+   "heat": "100万 播放 · 8.5万 点赞 · 4787 评论",
+   "source": "哔哩哔哩",
+   "board": "热榜",
+   "category": "热门话题",
+   "note": "哔哩哔哩上的赛博朋克题材短片，标题借游戏台词玩梗，属于二次创作内容。",
+   "scene": "关注赛博朋克题材与游戏二创的观众"
+  },
+  {
+   "rank": 7,
+   "title": "Cube-root attacks",
+   "url": "https://projectbullrun.org/statements/20261214-cuberoot.html",
+   "desc": "技术社区热帖",
+   "heat": "11 points · 0 comments · cryptography",
+   "source": "Lobsters",
+   "board": "热榜",
+   "category": "热门话题",
+   "note": "技术社区热帖讨论立方根攻击，属于密码学或算法安全方向的话题，具体结论需看原文。",
+   "scene": "关注密码学与算法安全的开发者"
+  },
+  {
+   "rank": 7,
+   "title": "react-native-config returns empty values only on Google Play installs after upgrading to AGP 9 / React Native 0.88, and res/raw/keep.xml is ignored",
+   "url": "https://stackoverflow.com/questions/80023014/react-native-config-returns-empty-values-only-on-google-play-installs-after-upgr",
+   "desc": "After upgrading to React Native 0.88.1 and Android Gradle Plugin (AGP) 9.2.1, QA reported \"can't login on the Android app\" on our Google Play internal-testing b…",
+   "heat": "61 浏览 · 0 赞 · 1 回答",
+   "source": "Stack Overflow",
+   "board": "需求榜",
+   "category": "项目需求",
+   "note": "升级 React Native 和 Android 构建插件后，配置值只在 Google Play 安装的版本里变空，登录因此失败，需要找出打包时配置被裁掉的原因。",
+   "scene": "正在升级 React Native 的 Android 团队"
+  },
+  {
+   "rank": 7,
+   "title": "美股三大指数集体转跌",
+   "url": "https://www.huxiu.com/moment/1305163",
+   "desc": "美股三大指数集体转跌，截至目前，道琼斯指数跌0.43%，标普500指数跌0.20%，纳斯达克综合指数跌0.01%。",
+   "heat": "虎嗅",
+   "source": "虎嗅",
+   "board": "热榜",
+   "category": "热门话题",
+   "note": "美股三大指数集体转跌，道指跌0.43%、标普跌0.20%、纳指跌0.01%，跌幅整体有限。",
+   "scene": "盯盘的美股投资者与财经编辑"
+  },
+  {
+   "rank": 7,
+   "title": "Otto Reels",
+   "url": "https://www.uneed.best/product/otto-reels",
+   "desc": "Your Instagram Reels on autopilot. $29 once.",
+   "heat": "13 票 · Productivity / Social Media · Uneed",
+   "source": "Uneed",
+   "board": "新品榜",
+   "category": "热门产品",
+   "note": "帮用户自动发布 Instagram 短视频，一次性付费，省去手动排期和上传的重复操作。",
+   "scene": "需要持续更新短视频的 Instagram 创作者"
+  },
+  {
+   "rank": 8,
+   "title": "Show HN: I built a multiplayer RTS game using GPT-Astra 6.3",
+   "url": "https://www.rtsonline.io/",
+   "desc": "I made this RTS game using GPT-Astra 6.3 and was shocked by how good it is with making 3D games.",
+   "heat": "8 points · 8 comments",
+   "source": "Hacker News",
+   "board": "热榜",
+   "category": "热门产品",
+   "note": "作者用某个大模型做出一款多人即时战略游戏，并惊讶于它在 3D 游戏制作上的表现。",
+   "scene": "关注 AI 生成 3D 游戏可行性的开发者"
+  },
+  {
+   "rank": 8,
+   "title": "Tell Congress: No ID Checks for Open Models – OSAI Defense",
+   "url": "https://osaidefense.org/campaigns/stop-the-trace-act/",
+   "desc": "Hacker News 首页",
+   "heat": "114 points · 6 comments",
+   "source": "Hacker News",
+   "board": "热榜",
+   "category": "热门话题",
+   "note": "技术社区发起呼吁，要求国会不要对开放模型设置身份验证，涉及开源AI的监管边界。",
+   "scene": "关注开源AI政策与监管动向的开发者"
+  },
+  {
+   "rank": 8,
+   "title": "于立军任全国工商联党组书记",
+   "url": "https://www.toutiao.com/trending/7719154459092156479/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%221%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227719154459092156479%22%2C%22hot_board_impr_id%22%3A%22202612150251435EE12FBA9C06D60FAEFB%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E4%BA%8E%E7%AB%8B%E5%86%9B%E4%BB%BB%E5%85%A8%E5%9B%BD%E5%B7%A5%E5%95%86%E8%81%94%E5%85%9A%E7%BB%84%E4%B9%A6%E8%AE%B0%22%7D&rank=&style_id=40132&topic_id=7719154459092156479",
+   "desc": "今日头条热榜事件",
+   "heat": "热度 3552万",
+   "source": "今日头条",
+   "board": "热榜",
+   "category": "热门话题",
+   "note": "于立军出任全国工商联党组书记，这一人事调整涉及工商联领导层。",
+   "scene": "关注政商关系与工商联动态的财经媒体从业者"
+  },
+  {
+   "rank": 8,
+   "title": "根据本侦探推测，死者背后中了四枪明显是自杀",
+   "url": "https://www.bilibili.com/video/BV1GkCtz8Ed3",
+   "desc": "瓶子君152 · 单机游戏",
+   "heat": "45万 播放 · 3.9万 点赞 · 3710 评论",
+   "source": "哔哩哔哩",
+   "board": "热榜",
+   "category": "热门话题",
+   "note": "哔哩哔哩单机游戏视频，标题用“背后中四枪是自杀”的荒诞推理制造笑点。",
+   "scene": "喜欢单机游戏解说与推理梗的观众"
+  },
+  {
+   "rank": 8,
+   "title": "The case of the linear key: allkeysgenerator",
+   "url": "https://dram.page/p/allkeysgenerator-weak/",
+   "desc": "技术社区热帖",
+   "heat": "8 points · 0 comments · cryptography",
+   "source": "Lobsters",
+   "board": "热榜",
+   "category": "热门话题",
+   "note": "技术社区热帖讨论线性密钥与allkeysgenerator的案例，属于密钥生成相关的安全话题。",
+   "scene": "关注密钥生成与安全漏洞的技术人员"
   },
   {
    "rank": 8,
@@ -492,63 +588,51 @@
   },
   {
    "rank": 8,
-   "title": "PHP Docker Container restarting",
-   "url": "https://stackoverflow.com/questions/80022996/php-docker-container-restarting",
-   "desc": "I am developing modules into a legacy aplication, The aplication do not start in Docker, wich used to happen running this command into the terminal : make up it…",
-   "heat": "40 浏览 · 0 赞 · 1 回答",
+   "title": "How do I fix the mismatch between the sample sheet and the RunInfo.xml?",
+   "url": "https://stackoverflow.com/questions/80023010/how-do-i-fix-the-mismatch-between-the-sample-sheet-and-the-runinfo-xml",
+   "desc": "When I run the bcl-convert pipeline, and it returns the following error: ERROR: Sample Sheet Error: in OverrideCycles: Read # 1 specified does not add up to the…",
+   "heat": "28 浏览 · 0 赞 · 0 回答",
    "source": "Stack Overflow",
    "board": "需求榜",
    "category": "项目需求",
-   "note": "老项目放进 Docker 后容器起不来、反复重启，原本本地能跑，需要定位容器启动失败的原因。",
-   "scene": "给遗留应用做容器化的开发者"
+   "note": "跑测序数据转换流程时报错，样本表里的读段周期设置和运行信息文件对不上，需要把两边配置改一致。",
+   "scene": "做生信测序数据处理的实验或分析人员"
   },
   {
    "rank": 8,
-   "title": "欧洲央行支持德科斯接替拉加德出任行长",
-   "url": "https://www.huxiu.com/moment/1305153",
-   "desc": "欧洲央行管理委员会表示，欧洲央行支持任命巴勃罗·埃尔南德斯·德科斯（Pablo Hernandez de Cos）为下一任行长。该委员会在周一的声明中称，德科斯及另外两名执委会候选人“在货币或银行事务方面均具备所要求的公认声望和专业经验”。德科斯目前担任国际清算银行行长，将在克里斯蒂娜·拉加德2月初离任后接任。预计他将在周三于布鲁塞尔举行…",
-   "heat": "虎嗅",
+   "title": "伊朗称又一油轮在霍尔木兹海峡以东起火，系当日第五艘",
+   "url": "https://www.huxiu.com/moment/1305162",
+   "desc": "当地时间14日，伊朗军队海军表示，又有一艘油轮在试图穿过霍尔木兹海峡以东的禁航区时触雷起火。在本次事件发生后，自当日清晨以来，在霍尔木兹海峡以东触雷起火并被迫停航的油轮总数已达五艘。伊朗军队海军强调，该油轮起火事件揭穿了美国中央司令部所谓“霍尔木兹海峡这一战略水道依然畅通”的谎言。伊朗海军再次提醒各油轮船东认清现实，切勿被美国编造的谎言所…",
+   "heat": "1 赞 · 虎嗅",
    "source": "虎嗅",
    "board": "热榜",
    "category": "热门话题",
-   "note": "欧洲央行管理委员会支持德科斯接替拉加德出任行长，德科斯目前担任国际清算银行行长。",
-   "scene": "关注欧洲货币政策与央行人事的金融从业者"
-  },
-  {
-   "rank": 8,
-   "title": "Otto Reels",
-   "url": "https://www.uneed.best/product/otto-reels",
-   "desc": "Your Instagram Reels on autopilot. $29 once.",
-   "heat": "13 票 · Productivity / Social Media · Uneed",
-   "source": "Uneed",
-   "board": "新品榜",
-   "category": "热门产品",
-   "note": "帮用户自动发布 Instagram 短视频，一次性付费，省去手动排期和上传的重复操作。",
-   "scene": "需要持续更新短视频的 Instagram 创作者"
+   "note": "伊朗称霍尔木兹海峡以东又一油轮触雷起火，当日累计五艘，伊方借此反驳美方关于水道畅通的说法。",
+   "scene": "关注中东局势与油运风险的能源从业者"
   },
   {
    "rank": 9,
-   "title": "Show HN: DevBeacon – See which AI coding agents need you, from the Mac notch",
-   "url": "https://www.mjanssen.nl/devbeacon/",
+   "title": "Show HN: ttsort – fastest constant-time SIMD sort",
+   "url": "https://github.com/sortforge/ttsort",
    "desc": "Show HN 新品首发",
-   "heat": "6 points · 0 comments",
+   "heat": "8 points · 2 comments",
    "source": "Hacker News",
    "board": "热榜",
    "category": "热门产品",
-   "note": "从标题看，这是一个挂在 Mac 刘海上的小工具，用来提示哪些 AI 编程助手正在等你处理。",
-   "scene": "同时开着多个 AI 编程助手的 Mac 开发者"
+   "note": "一个主打恒定时间复杂度的 SIMD 排序实现，从标题看是把排序速度压到极限的底层库。",
+   "scene": "对排序性能敏感的系统开发者"
   },
   {
    "rank": 9,
-   "title": "Algorithmic Wage Experiments Destabilize Nursing",
-   "url": "https://ainowinstitute.org/publications/research/same-gig-different-pay",
+   "title": "Permission received from Arm to keep running this site",
+   "url": "https://arm.jonpalmisc.com/?date=20261214",
    "desc": "Hacker News 首页",
-   "heat": "54 points · 23 comments",
+   "heat": "114 points · 4 comments",
    "source": "Hacker News",
    "board": "热榜",
    "category": "热门话题",
-   "note": "Hacker News上出现一篇关于算法化排班与薪酬实验如何影响护理行业的讨论。",
-   "scene": "关注医疗护理用工与算法管理的从业者"
+   "note": "技术社区站点称已获Arm许可继续运营，涉及Arm相关内容的授权与合规问题。",
+   "scene": "关注芯片架构授权与技术社区运营的人"
   },
   {
    "rank": 9,
@@ -564,82 +648,10 @@
   },
   {
    "rank": 9,
-   "title": "【真人版】假如绝区零里也有短视频",
-   "url": "https://www.bilibili.com/video/BV1sXC2zvEsN",
-   "desc": "橙絮搅拌机 · 综合",
-   "heat": "68万 播放 · 5.5万 点赞 · 789 评论",
-   "source": "哔哩哔哩",
-   "board": "热榜",
-   "category": "热门话题",
-   "note": "真人版演绎游戏《绝区零》里的短视频内容，属于玩家二创娱乐向作品，适合游戏社区围观。",
-   "scene": "关注游戏二创与社区热点的玩家和内容创作者"
-  },
-  {
-   "rank": 9,
-   "title": "What are you doing this week?",
-   "url": "https://lobste.rs/s/mksrel",
-   "desc": "What are you doing this week? Feel free to share! Keep in mind it’s OK to do nothing at all, too.",
-   "heat": "2 points · 1 comments · ask / programming",
-   "source": "Lobsters",
-   "board": "热榜",
-   "category": "热门话题",
-   "note": "海外技术社区每周的开放式闲聊帖，邀请大家分享本周在做什么，也允许什么都不做。",
-   "scene": "习惯逛海外技术社区的程序员和开发者"
-  },
-  {
-   "rank": 9,
-   "title": "Matomo CSRF Security Token Mismatch When Logging into Updated Matomo with Staging Database",
-   "url": "https://stackoverflow.com/questions/80022992/matomo-csrf-security-token-mismatch-when-logging-into-updated-matomo-with-stagin",
-   "desc": "We are upgrading our existing Matomo environment, which currently runs on an older PHP version (PHP 8.1.x). As part of this upgrade, I have completed the follow…",
-   "heat": "27 浏览 · -2 赞 · 0 回答",
-   "source": "Stack Overflow",
-   "board": "需求榜",
-   "category": "项目需求",
-   "note": "升级 Matomo 并接上预发数据库后，登录时 CSRF 令牌校验不通过，需要排查升级后的会话和令牌配置。",
-   "scene": "升级 Matomo 统计系统的运维或开发"
-  },
-  {
-   "rank": 9,
-   "title": "Kling 4.5 Preview正式上线，支持45秒视频直出，新增样片模式",
-   "url": "https://www.huxiu.com/moment/1305151",
-   "desc": "虎嗅获悉，12月14日，可灵AI正式发布全新视频生成模型 Kling 4.5 Preview。模型支持单次最长45秒视频直出，从复杂提示词的理解与执行，到高速运动、大幅动作场景，再到细微的角色表演全面升级；同时新增“样片模式”，用户可先用480p验证创意，再生成1080p正片。 此外，模型可生成多语种对白，支持语种扩展至法语、泰语等数十种…",
-   "heat": "1 赞 · 虎嗅",
-   "source": "虎嗅",
-   "board": "热榜",
-   "category": "热门话题",
-   "note": "可灵AI发布新视频生成模型，单次可直出45秒视频，新增先用低清验证创意再出正片的样片模式。",
-   "scene": "关注AI视频生成工具迭代的内容创作者与产品从业者"
-  },
-  {
-   "rank": 10,
-   "title": "Show HN: Chonk – Work through GitHub PRs faster in a locally synced app",
-   "url": "https://chonk.gg/",
-   "desc": "We use GitHub every day, reviewing a growing number of PRs and larger diffs. We got tired of waiting on every click, so we built Chonk. It brings local sync, instant diff…",
-   "heat": "6 points · 0 comments",
-   "source": "Hacker News",
-   "board": "热榜",
-   "category": "热门产品",
-   "note": "把 GitHub 拉取请求同步到本地应用里处理，省掉每次点击都要等网页加载的时间，让代码评审更快。",
-   "scene": "每天要审大量 PR 的 GitHub 团队"
-  },
-  {
-   "rank": 10,
-   "title": "Soddy's Hexlet",
-   "url": "https://www.futilitycloset.com/2026/11/23/soddys-hexlet/",
-   "desc": "Hacker News 首页",
-   "heat": "52 points · 3 comments",
-   "source": "Hacker News",
-   "board": "热榜",
-   "category": "热门话题",
-   "note": "Hacker News首页出现的一个数学话题，从标题看与索迪六球链这一几何构型有关。",
-   "scene": "对数学与几何话题感兴趣的海外技术社区读者"
-  },
-  {
-   "rank": 10,
    "title": "Shop: Track, Pay, Discover",
    "url": "https://apps.apple.com/us/app/shop-track-pay-discover/id1223471316",
    "desc": "Shopify Inc.",
-   "heat": "免费榜 第 10 名",
+   "heat": "免费榜 第 9 名",
    "source": "App Store",
    "board": "免费榜（美国）",
    "category": "热门产品",
@@ -647,11 +659,95 @@
    "scene": "习惯用手机逛店下单的网购用户"
   },
   {
+   "rank": 9,
+   "title": "奶龙：给豆包买瓜子儿去！",
+   "url": "https://www.bilibili.com/video/BV19RC1z5EYf",
+   "desc": "是蒋先生哇 · 影视杂谈",
+   "heat": "44万 播放 · 2.6万 点赞 · 876 评论",
+   "source": "哔哩哔哩",
+   "board": "热榜",
+   "category": "热门话题",
+   "note": "哔哩哔哩影视杂谈视频，标题借“奶龙”和“豆包”玩梗，内容指向影视话题。",
+   "scene": "喜欢影视杂谈与网络梗的观众"
+  },
+  {
+   "rank": 9,
+   "title": "Sending mail via ASP.NET C# SmtpClient in a Windows Server 2022 Environment",
+   "url": "https://stackoverflow.com/questions/80023001/sending-mail-via-asp-net-c-smtpclient-in-a-windows-server-2022-environment",
+   "desc": "I'm currently troubleshooting an issue whereby my ASP.NET C# application isn't sending emails using the SmtpClient, when connecting to an external Linux based M…",
+   "heat": "80 浏览 · 0 赞 · 0 回答",
+   "source": "Stack Overflow",
+   "board": "需求榜",
+   "category": "项目需求",
+   "note": "ASP.NET 应用在 Windows Server 上连外部邮件服务器发不出信，需要排查连接和认证环节的问题。",
+   "scene": "维护 Windows 服务器上 .NET 应用的开发者"
+  },
+  {
+   "rank": 9,
+   "title": "哈尔滨一停车场堆满渣土与垃圾月余无人清理，记者采访被工作人员呵斥“你什么身份”，多部门推诿",
+   "url": "https://www.huxiu.com/moment/1305161",
+   "desc": "近日，哈尔滨市民朱先生反映，哈尔滨国际会展体育中心F馆东门一处约1000平方米的停车场，被渣土与生活垃圾堆满，一个多月没人清理。记者实地探访发现，该停车场近八成区域堆满渣土碎砖，混杂塑料袋等生活垃圾，堆高度达四五米，现场无围栏及防尘措施。会展中心表示对此不知情，“跟我们没关系，已经是租出去的地方。” 随后，记者到南岗区城管执法新春中队采访…",
+   "heat": "2 赞 · 虎嗅",
+   "source": "虎嗅",
+   "board": "热榜",
+   "category": "热门话题",
+   "note": "哈尔滨一处约千平方米停车场堆满渣土垃圾一个多月无人清理，记者探访被工作人员呵斥，多部门相互推诿。",
+   "scene": "关注城市治理与舆论监督的媒体从业者"
+  },
+  {
+   "rank": 10,
+   "title": "Show HN: LionSQL, SQL Server and PostgreSQL compatible single binary server",
+   "url": "https://lionsql.com/",
+   "desc": "Show HN 新品首发",
+   "heat": "8 points · 0 comments",
+   "source": "Hacker News",
+   "board": "热榜",
+   "category": "热门产品",
+   "note": "单个二进制文件就能跑起兼容 SQL Server 和 PostgreSQL 的数据库服务，省去多套环境部署的麻烦。",
+   "scene": "需要同时兼容两种数据库的团队"
+  },
+  {
+   "rank": 10,
+   "title": "GPUI Kit 1.0",
+   "url": "https://github.com/longbridge/gpui-kit/releases/tag/v1.0.0",
+   "desc": "Hacker News 首页",
+   "heat": "108 points · 27 comments",
+   "source": "Hacker News",
+   "board": "热榜",
+   "category": "热门话题",
+   "note": "技术社区发布GPUI Kit 1.0，从标题看是一个界面开发工具包的正式版本发布。",
+   "scene": "关注桌面端UI开发工具的前端开发者"
+  },
+  {
+   "rank": 10,
+   "title": "BlinkDrama - HD Short Dramas",
+   "url": "https://apps.apple.com/us/app/blinkdrama-hd-short-dramas/id6768593043",
+   "desc": "Atlas Ventures Culture & Technology Limited",
+   "heat": "免费榜 第 10 名",
+   "source": "App Store",
+   "board": "免费榜（美国）",
+   "category": "热门产品",
+   "note": "一款主打高清短剧的移动应用，从标题看是提供竖屏短剧内容的视频类产品。",
+   "scene": "通勤路上刷短剧的观众"
+  },
+  {
+   "rank": 10,
+   "title": "突发：DeepSeek 正式发布新模型 DeepSeek-V4.1-Flash-1214",
+   "url": "https://www.bilibili.com/video/BV1fqCRzmE6u",
+   "desc": "橘鸦Juya · 日常",
+   "heat": "51万 播放 · 1.3万 点赞 · 8651 评论",
+   "source": "哔哩哔哩",
+   "board": "热榜",
+   "category": "热门话题",
+   "note": "哔哩哔哩视频称DeepSeek发布新模型DeepSeek-V4.1-Flash-1214，具体能力与官方口径需以正式信息为准。",
+   "scene": "关注国产大模型动态的AI从业者"
+  },
+  {
    "rank": 10,
    "title": "AI 都能写代码了，我们真的还需要自己敲、还需要学那一大堆技术吗？",
    "url": "https://juejin.cn/post/7718214018808774666",
    "desc": "掘金技术热文",
-   "heat": "热度 144 · 221 阅读 · 4 赞",
+   "heat": "热度 144 · 228 阅读 · 4 赞",
    "source": "掘金",
    "board": "热榜",
    "category": "热门话题",
@@ -660,27 +756,39 @@
   },
   {
    "rank": 10,
-   "title": "Why Python doesn’t recognize modules which have been imported by an imported module?",
-   "url": "https://stackoverflow.com/questions/80022990/why-python-doesn-t-recognize-modules-which-have-been-imported-by-an-imported-mod",
-   "desc": "As represented in the following codes, assuming I have a file “a.py” and a file “b.py” and “b.py” has imported successfully “c.py”. Why when importing “a.py” in…",
-   "heat": "92 浏览 · -2 赞 · 0 回答",
+   "title": "Why has Azure App Service stopped reporting availability and performance metrics while the app is still running?",
+   "url": "https://stackoverflow.com/questions/80023000/why-has-azure-app-service-stopped-reporting-availability-and-performance-metrics",
+   "desc": "We're hosting a wordpress website using Azure App Service, which has been running without any noticeable issues ( except it has been going down every couple of…",
+   "heat": "51 浏览 · -3 赞 · 0 回答",
    "source": "Stack Overflow",
    "board": "需求榜",
    "category": "项目需求",
-   "note": "被导入的模块里已经导入了另一个模块，但主文件却用不了它，想弄明白 Python 的导入作用域规则。",
-   "scene": "刚接触 Python 模块导入的开发者"
+   "note": "WordPress 站点还在跑，但 Azure 应用服务不再上报可用性和性能指标，需要查清监控数据中断的原因。",
+   "scene": "在 Azure 上托管 WordPress 的运维人员"
   },
   {
    "rank": 10,
-   "title": "美国最高法院拒绝受理苹果公司的上诉。苹果与丹纳赫旗下的 Masimo 长期存在纠纷，此次上诉旨在挑战美国国际贸易委员会（ITC）于2023年12月发布的 App…",
-   "url": "https://www.huxiu.com/moment/1305152",
-   "desc": "虎嗅 24 小时动态",
+   "title": "可灵AI，发布全新视频生成模型",
+   "url": "https://www.huxiu.com/moment/1305160",
+   "desc": "可灵AI正式发布全新视频生成模型 Kling 4.5Preview。该模型支持单次最长45秒视频直出，并新增“样片模式”，允许用户先以480p快速验证创意，再生成1080p正片。 音频方面，模型支持多语种对白生成，覆盖语种扩展至法语、泰语等数十种，同时新增国内外多种方言口音。 目前，该模型仅面向会员开放体验，Kling 4.5正式版将于后…",
    "heat": "虎嗅",
    "source": "虎嗅",
    "board": "热榜",
    "category": "热门话题",
-   "note": "美国最高法院拒绝受理苹果上诉，苹果与Masimo的专利纠纷仍未了结，涉及ITC此前的裁定。",
-   "scene": "关注苹果专利纠纷与可穿戴设备行业的科技从业者"
+   "note": "可灵AI发布新视频生成模型，单次可直出最长45秒视频，并新增先低清验证再出正片的样片模式，支持多语种对白与方言口音。",
+   "scene": "关注AI视频生成工具的内容创作者与产品经理"
+  },
+  {
+   "rank": 10,
+   "title": "VladZ.ai Launch Readiness",
+   "url": "https://www.uneed.best/product/vladz-ai-launch-readiness",
+   "desc": "Free 5-area launch scanner for solo and AI-built apps",
+   "heat": "9 票 · SEO / Conversion · Uneed",
+   "source": "Uneed",
+   "board": "新品榜",
+   "category": "热门产品",
+   "note": "面向个人开发者和 AI 生成应用的免费发布前扫描工具，覆盖五个方面的上线检查。",
+   "scene": "准备上线的独立开发者"
   }
  ]
 }
