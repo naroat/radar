@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-16T20:52:33+08:00",
+ "updated_at": "2026-12-16T22:08:22+08:00",
  "window_days": 30,
  "since": "2026-11-17",
  "switches": {
@@ -687,7 +687,7 @@
    "last_date": null,
    "last_count": 0,
    "recent": [],
-   "last_error": "抓取失败 https://greasyfork.org/en/scripts?sort=hot (HTTP 403 (len=5513))",
+   "last_error": "抓取失败 https://greasyfork.org/en/scripts?sort=hot (HTTP 403 (len=5511))",
    "last_error_date": "2026-12-16",
    "error_count": 38,
    "carried": 0
