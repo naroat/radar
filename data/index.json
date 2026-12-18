@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-18T15:09:43+08:00",
+ "updated_at": "2026-12-18T17:20:18+08:00",
  "days": [
   {
    "date": "2026-12-18",
@@ -7,9 +7,9 @@
     "daily"
    ],
    "counts": {
-    "daily": 121
+    "daily": 138
    },
-   "total": 121
+   "total": 138
   },
   {
    "date": "2026-12-17",
@@ -58,8 +58,8 @@
     "weekly"
    ],
    "counts": {
-    "daily": 132,
-    "weekly": 2
+    "weekly": 2,
+    "daily": 132
    },
    "total": 134
   },
@@ -70,8 +70,8 @@
     "weekly"
    ],
    "counts": {
-    "daily": 166,
-    "weekly": 8
+    "weekly": 8,
+    "daily": 166
    },
    "total": 174
   },
@@ -132,8 +132,8 @@
     "weekly"
    ],
    "counts": {
-    "weekly": 3,
-    "daily": 118
+    "daily": 118,
+    "weekly": 3
    },
    "total": 121
   },
@@ -284,8 +284,8 @@
     "weekly"
    ],
    "counts": {
-    "daily": 121,
-    "weekly": 8
+    "weekly": 8,
+    "daily": 121
    },
    "total": 129
   },
@@ -420,8 +420,8 @@
     "weekly"
    ],
    "counts": {
-    "weekly": 2,
-    "daily": 85
+    "daily": 85,
+    "weekly": 2
    },
    "total": 87
   },
@@ -432,8 +432,8 @@
     "weekly"
    ],
    "counts": {
-    "daily": 89,
-    "weekly": 6
+    "weekly": 6,
+    "daily": 89
    },
    "total": 95
   },
@@ -507,9 +507,9 @@
     "monthly"
    ],
    "counts": {
-    "weekly": 10,
     "daily": 92,
-    "monthly": 10
+    "monthly": 10,
+    "weekly": 10
    },
    "total": 112
   },

@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-18T15:09:27+08:00",
+ "updated_at": "2026-12-18T17:19:59+08:00",
  "window_days": 30,
  "since": "2026-11-19",
  "switches": {
@@ -29,7 +29,7 @@
  "totals": {
   "sources": 22,
   "enabled": 22,
-  "collected": 3571,
+  "collected": 3586,
   "error_sources": 3
  },
  "sources": [
@@ -150,14 +150,14 @@
    "name": "Product Hunt",
    "category": "热门产品",
    "enabled": true,
-   "collected": 239,
+   "collected": 244,
    "days_active": 28,
    "last_date": "2026-12-18",
-   "last_count": 5,
+   "last_count": 10,
    "recent": [
     {
      "date": "2026-12-18",
-     "count": 5
+     "count": 10
     },
     {
      "date": "2026-12-17",
@@ -691,7 +691,7 @@
    "last_date": null,
    "last_count": 0,
    "recent": [],
-   "last_error": "抓取失败 https://greasyfork.org/en/scripts?sort=hot (HTTP 403 (len=5515))",
+   "last_error": "抓取失败 https://greasyfork.org/en/scripts?sort=hot (HTTP 403 (len=5533))",
    "last_error_date": "2026-12-18",
    "error_count": 38,
    "carried": 0
@@ -829,14 +829,14 @@
    "name": "少数派",
    "category": "热门产品",
    "enabled": true,
-   "collected": 101,
+   "collected": 102,
    "days_active": 28,
    "last_date": "2026-12-18",
-   "last_count": 3,
+   "last_count": 4,
    "recent": [
     {
      "date": "2026-12-18",
-     "count": 3
+     "count": 4
     },
     {
      "date": "2026-12-17",
@@ -1117,14 +1117,14 @@
    "name": "哔哩哔哩",
    "category": "热门话题",
    "enabled": true,
-   "collected": 275,
+   "collected": 274,
    "days_active": 29,
    "last_date": "2026-12-18",
-   "last_count": 10,
+   "last_count": 9,
    "recent": [
     {
      "date": "2026-12-18",
-     "count": 10
+     "count": 9
     },
     {
      "date": "2026-12-17",
@@ -1381,14 +1381,14 @@
    "name": "Lobsters",
    "category": "热门话题",
    "enabled": true,
-   "collected": 242,
+   "collected": 243,
    "days_active": 29,
    "last_date": "2026-12-18",
-   "last_count": 6,
+   "last_count": 7,
    "recent": [
     {
      "date": "2026-12-18",
-     "count": 6
+     "count": 7
     },
     {
      "date": "2026-12-17",
@@ -1513,14 +1513,14 @@
    "name": "V2EX",
    "category": "热门话题",
    "enabled": true,
-   "collected": 246,
+   "collected": 247,
    "days_active": 29,
    "last_date": "2026-12-18",
-   "last_count": 9,
+   "last_count": 10,
    "recent": [
     {
      "date": "2026-12-18",
-     "count": 9
+     "count": 10
     },
     {
      "date": "2026-12-17",
@@ -2349,14 +2349,14 @@
    "name": "Uneed",
    "category": "热门产品",
    "enabled": true,
-   "collected": 274,
+   "collected": 282,
    "days_active": 29,
    "last_date": "2026-12-18",
-   "last_count": 2,
+   "last_count": 10,
    "recent": [
     {
      "date": "2026-12-18",
-     "count": 2
+     "count": 10
     },
     {
      "date": "2026-12-17",
