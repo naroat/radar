@@ -1,7 +1,7 @@
 {
  "date": "2026-12-19",
  "period": "weekly",
- "generated_at": "2026-12-19T13:18:31+08:00",
+ "generated_at": "2026-12-19T14:55:04+08:00",
  "count": 6,
  "sources": {
   "GitHub": 6
@@ -12,20 +12,20 @@
   "removed": 4
  },
  "errors": [
-  "GreasyFork: 抓取失败 https://greasyfork.org/en/scripts?sort=hot (HTTP 403 (len=5508))"
+  "GreasyFork: 抓取失败 https://greasyfork.org/en/scripts?sort=hot (HTTP 403 (len=5519))"
  ],
  "summaries": [
   {
    "category": "热门产品",
    "source": "GitHub",
    "count": 6,
-   "text": "6 条 · 榜首「twobirdsfly/Hentai-Park」+12361 this week · 总计 19,986★ · TypeScript · 高频：gpui(2)、openai(2)、plugins(2)"
+   "text": "6 条 · 榜首「twobirdsfly/Hentai-Park」+12361 this week · 总计 20,027★ · TypeScript · 高频：gpui(2)、openai(2)、plugins(2)"
   },
   {
    "category": "热门产品",
    "source": "全部",
    "count": 6,
-   "text": "6 条 · 榜首「twobirdsfly/Hentai-Park」+12361 this week · 总计 19,986★ · TypeScript · 高频：gpui(2)、openai(2)、plugins(2) · 覆盖 GitHub"
+   "text": "6 条 · 榜首「twobirdsfly/Hentai-Park」+12361 this week · 总计 20,027★ · TypeScript · 高频：gpui(2)、openai(2)、plugins(2) · 覆盖 GitHub"
   }
  ],
  "items": [
@@ -34,7 +34,7 @@
    "title": "twobirdsfly/Hentai-Park",
    "url": "https://github.com/twobirdsfly/Hentai-Park",
    "desc": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
-   "heat": "+12361 this week · 总计 19,986★ · TypeScript",
+   "heat": "+12361 this week · 总计 20,027★ · TypeScript",
    "source": "GitHub",
    "board": "周榜",
    "category": "热门产品",
@@ -46,7 +46,7 @@
    "title": "openai/plugins",
    "url": "https://github.com/openai/plugins",
    "desc": "OpenAI Plugins",
-   "heat": "+3250 this week · 总计 12,078★ · JavaScript",
+   "heat": "+3250 this week · 总计 12,103★ · JavaScript",
    "source": "GitHub",
    "board": "周榜",
    "category": "热门产品",
@@ -58,7 +58,7 @@
    "title": "Ray-lea/Argus",
    "url": "https://github.com/Ray-lea/Argus",
    "desc": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
-   "heat": "+11510 this week · 总计 26,407★ · Rust",
+   "heat": "+11510 this week · 总计 26,519★ · Rust",
    "source": "GitHub",
    "board": "周榜",
    "category": "热门产品",
@@ -70,7 +70,7 @@
    "title": "zed-industries/gpui",
    "url": "https://github.com/zed-industries/gpui",
    "desc": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
-   "heat": "+2593 this week · 总计 7,806★ · Rust",
+   "heat": "+2593 this week · 总计 7,823★ · Rust",
    "source": "GitHub",
    "board": "周榜",
    "category": "热门产品",
@@ -82,7 +82,7 @@
    "title": "shanraisshan/claude-code-best-practice",
    "url": "https://github.com/shanraisshan/claude-code-best-practice",
    "desc": "from vibe coding to agentic engineering - practice makes claude perfect",
-   "heat": "+3360 this week · 总计 73,716★ · HTML",
+   "heat": "+3360 this week · 总计 73,761★ · HTML",
    "source": "GitHub",
    "board": "周榜",
    "category": "热门产品",
@@ -94,7 +94,7 @@
    "title": "PathOfBuildingCommunity/PathOfBuilding-PoE2",
    "url": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2",
    "desc": "",
-   "heat": "+293 this week · 总计 2,344★ · Lua",
+   "heat": "+293 this week · 总计 2,348★ · Lua",
    "source": "GitHub",
    "board": "周榜",
    "category": "热门产品",
