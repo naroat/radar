@@ -1,0 +1,105 @@
+{
+ "date": "2026-12-19",
+ "period": "weekly",
+ "generated_at": "2026-12-19T13:18:31+08:00",
+ "count": 6,
+ "sources": {
+  "GitHub": 6
+ },
+ "dedupe": {
+  "window_days": 28,
+  "checked": 30,
+  "removed": 4
+ },
+ "errors": [
+  "GreasyFork: 抓取失败 https://greasyfork.org/en/scripts?sort=hot (HTTP 403 (len=5508))"
+ ],
+ "summaries": [
+  {
+   "category": "热门产品",
+   "source": "GitHub",
+   "count": 6,
+   "text": "6 条 · 榜首「twobirdsfly/Hentai-Park」+12361 this week · 总计 19,986★ · TypeScript · 高频：gpui(2)、openai(2)、plugins(2)"
+  },
+  {
+   "category": "热门产品",
+   "source": "全部",
+   "count": 6,
+   "text": "6 条 · 榜首「twobirdsfly/Hentai-Park」+12361 this week · 总计 19,986★ · TypeScript · 高频：gpui(2)、openai(2)、plugins(2) · 覆盖 GitHub"
+  }
+ ],
+ "items": [
+  {
+   "rank": 2,
+   "title": "twobirdsfly/Hentai-Park",
+   "url": "https://github.com/twobirdsfly/Hentai-Park",
+   "desc": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+   "heat": "+12361 this week · 总计 19,986★ · TypeScript",
+   "source": "GitHub",
+   "board": "周榜",
+   "category": "热门产品",
+   "note": "跨平台成人内容聚合客户端，支持搜索、排行榜、播放、订阅和离线下载，并带隐私保护。相比零散站点，它把多类资源整合到一起。",
+   "scene": "使用成人内容聚合工具的成年用户"
+  },
+  {
+   "rank": 4,
+   "title": "openai/plugins",
+   "url": "https://github.com/openai/plugins",
+   "desc": "OpenAI Plugins",
+   "heat": "+3250 this week · 总计 12,078★ · JavaScript",
+   "source": "GitHub",
+   "board": "周榜",
+   "category": "热门产品",
+   "note": "OpenAI 的插件相关仓库，从简介看信息有限，具体内容需查看仓库说明。",
+   "scene": "开发 OpenAI 插件扩展的开发者"
+  },
+  {
+   "rank": 6,
+   "title": "Ray-lea/Argus",
+   "url": "https://github.com/Ray-lea/Argus",
+   "desc": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+   "heat": "+11510 this week · 总计 26,407★ · Rust",
+   "source": "GitHub",
+   "board": "周榜",
+   "category": "热门产品",
+   "note": "用 Rust 和 GPUI 写的现代 Windows 任务管理器，界面和性能是卖点。相比系统自带工具，它更强调现代感和轻量。",
+   "scene": "想换掉系统任务管理器的 Windows 用户"
+  },
+  {
+   "rank": 7,
+   "title": "zed-industries/gpui",
+   "url": "https://github.com/zed-industries/gpui",
+   "desc": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
+   "heat": "+2593 this week · 总计 7,806★ · Rust",
+   "source": "GitHub",
+   "board": "周榜",
+   "category": "热门产品",
+   "note": "Rust 的 GPU 加速开源 UI 框架，同时支持即时和保留两种模式。相比单一模式框架，它试图兼顾两种开发风格。",
+   "scene": "用 Rust 写桌面界面的开发者"
+  },
+  {
+   "rank": 8,
+   "title": "shanraisshan/claude-code-best-practice",
+   "url": "https://github.com/shanraisshan/claude-code-best-practice",
+   "desc": "from vibe coding to agentic engineering - practice makes claude perfect",
+   "heat": "+3360 this week · 总计 73,716★ · HTML",
+   "source": "GitHub",
+   "board": "周榜",
+   "category": "热门产品",
+   "note": "一份关于 Claude Code 的实践合集，讲怎么从随手写代码过渡到代理式工程。相比零散教程，它更像经验沉淀。",
+   "scene": "用 Claude Code 做开发的程序员"
+  },
+  {
+   "rank": 9,
+   "title": "PathOfBuildingCommunity/PathOfBuilding-PoE2",
+   "url": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2",
+   "desc": "",
+   "heat": "+293 this week · 总计 2,344★ · Lua",
+   "source": "GitHub",
+   "board": "周榜",
+   "category": "热门产品",
+   "note": "从标题看，这是面向《流放之路2》的社区版角色构筑规划工具，帮玩家在游戏外推演天赋与装备搭配，和官方工具相比更依赖社区维护。",
+   "scene": "《流放之路2》玩家、喜欢研究天赋与装备搭配的构筑党"
+  }
+ ]
+}
