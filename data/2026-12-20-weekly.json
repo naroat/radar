@@ -1,7 +1,7 @@
 {
  "date": "2026-12-20",
  "period": "weekly",
- "generated_at": "2026-12-20T15:03:21+08:00",
+ "generated_at": "2026-12-20T17:10:51+08:00",
  "count": 2,
  "sources": {
   "GitHub": 2
@@ -19,13 +19,13 @@
    "category": "热门产品",
    "source": "GitHub",
    "count": 2,
-   "text": "2 条 · 榜首「NousResearch/hermes-agent」+3944 this week · 总计 274,659★ · Python · 高频：agent(1)、financial(1)、foundation(1)"
+   "text": "2 条 · 榜首「NousResearch/hermes-agent」+3944 this week · 总计 274,679★ · Python · 高频：agent(1)、financial(1)、foundation(1)"
   },
   {
    "category": "热门产品",
    "source": "全部",
    "count": 2,
-   "text": "2 条 · 榜首「NousResearch/hermes-agent」+3944 this week · 总计 274,659★ · Python · 高频：agent(1)、financial(1)、foundation(1) · 覆盖 GitHub"
+   "text": "2 条 · 榜首「NousResearch/hermes-agent」+3944 this week · 总计 274,679★ · Python · 高频：agent(1)、financial(1)、foundation(1) · 覆盖 GitHub"
   }
  ],
  "items": [
@@ -34,7 +34,7 @@
    "title": "NousResearch/hermes-agent",
    "url": "https://github.com/NousResearch/hermes-agent",
    "desc": "The agent that grows with you",
-   "heat": "+3944 this week · 总计 274,659★ · Python",
+   "heat": "+3944 this week · 总计 274,679★ · Python",
    "source": "GitHub",
    "board": "周榜",
    "category": "热门产品",
@@ -46,7 +46,7 @@
    "title": "shiyu-coder/Kronos",
    "url": "https://github.com/shiyu-coder/Kronos",
    "desc": "Kronos: A Foundation Model for the Language of Financial Markets",
-   "heat": "+1443 this week · 总计 50,327★ · Python",
+   "heat": "+1443 this week · 总计 50,334★ · Python",
    "source": "GitHub",
    "board": "周榜",
    "category": "热门产品",

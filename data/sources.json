@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-20T15:03:21+08:00",
+ "updated_at": "2026-12-20T17:10:51+08:00",
  "window_days": 30,
  "since": "2026-11-21",
  "switches": {
@@ -29,7 +29,7 @@
  "totals": {
   "sources": 22,
   "enabled": 22,
-  "collected": 3589,
+  "collected": 3601,
   "error_sources": 3
  },
  "sources": [
@@ -705,14 +705,14 @@
    "name": "App Store",
    "category": "热门产品",
    "enabled": true,
-   "collected": 107,
+   "collected": 108,
    "days_active": 28,
    "last_date": "2026-12-20",
-   "last_count": 10,
+   "last_count": 11,
    "recent": [
     {
      "date": "2026-12-20",
-     "count": 10
+     "count": 11
     },
     {
      "date": "2026-12-19",
@@ -1521,14 +1521,14 @@
    "name": "V2EX",
    "category": "热门话题",
    "enabled": true,
-   "collected": 246,
+   "collected": 248,
    "days_active": 29,
    "last_date": "2026-12-20",
-   "last_count": 8,
+   "last_count": 10,
    "recent": [
     {
      "date": "2026-12-20",
-     "count": 8
+     "count": 10
     },
     {
      "date": "2026-12-19",
@@ -1865,14 +1865,14 @@
    "name": "w2solo",
    "category": "热门话题",
    "enabled": true,
-   "collected": 61,
+   "collected": 62,
    "days_active": 23,
    "last_date": "2026-12-20",
-   "last_count": 2,
+   "last_count": 3,
    "recent": [
     {
      "date": "2026-12-20",
-     "count": 2
+     "count": 3
     },
     {
      "date": "2026-12-19",
@@ -2361,14 +2361,14 @@
    "name": "Uneed",
    "category": "热门产品",
    "enabled": true,
-   "collected": 274,
+   "collected": 282,
    "days_active": 29,
    "last_date": "2026-12-20",
-   "last_count": 2,
+   "last_count": 10,
    "recent": [
     {
      "date": "2026-12-20",
-     "count": 2
+     "count": 10
     },
     {
      "date": "2026-12-19",
