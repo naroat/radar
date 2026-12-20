@@ -1,7 +1,7 @@
 {
  "date": "2026-12-20",
  "period": "weekly",
- "generated_at": "2026-12-20T13:08:33+08:00",
+ "generated_at": "2026-12-20T15:03:21+08:00",
  "count": 2,
  "sources": {
   "GitHub": 2
@@ -12,21 +12,20 @@
   "removed": 8
  },
  "errors": [
-  "GreasyFork: 抓取失败 https://greasyfork.org/en/scripts?sort=hot (HTTP 403 (len=5516))",
-  "Betalist: 抓取失败 https://betalist.com/ (HTTP 403 (len=5404))"
+  "GreasyFork: 抓取失败 https://greasyfork.org/en/scripts?sort=hot (HTTP 403 (len=5517))"
  ],
  "summaries": [
   {
    "category": "热门产品",
    "source": "GitHub",
    "count": 2,
-   "text": "2 条 · 榜首「NousResearch/hermes-agent」+3944 this week · 总计 274,641★ · Python · 高频：agent(1)、financial(1)、foundation(1)"
+   "text": "2 条 · 榜首「NousResearch/hermes-agent」+3944 this week · 总计 274,659★ · Python · 高频：agent(1)、financial(1)、foundation(1)"
   },
   {
    "category": "热门产品",
    "source": "全部",
    "count": 2,
-   "text": "2 条 · 榜首「NousResearch/hermes-agent」+3944 this week · 总计 274,641★ · Python · 高频：agent(1)、financial(1)、foundation(1) · 覆盖 GitHub"
+   "text": "2 条 · 榜首「NousResearch/hermes-agent」+3944 this week · 总计 274,659★ · Python · 高频：agent(1)、financial(1)、foundation(1) · 覆盖 GitHub"
   }
  ],
  "items": [
@@ -35,7 +34,7 @@
    "title": "NousResearch/hermes-agent",
    "url": "https://github.com/NousResearch/hermes-agent",
    "desc": "The agent that grows with you",
-   "heat": "+3944 this week · 总计 274,641★ · Python",
+   "heat": "+3944 this week · 总计 274,659★ · Python",
    "source": "GitHub",
    "board": "周榜",
    "category": "热门产品",
@@ -47,7 +46,7 @@
    "title": "shiyu-coder/Kronos",
    "url": "https://github.com/shiyu-coder/Kronos",
    "desc": "Kronos: A Foundation Model for the Language of Financial Markets",
-   "heat": "+1443 this week · 总计 50,316★ · Python",
+   "heat": "+1443 this week · 总计 50,327★ · Python",
    "source": "GitHub",
    "board": "周榜",
    "category": "热门产品",

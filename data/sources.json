@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-20T13:08:33+08:00",
+ "updated_at": "2026-12-20T15:03:21+08:00",
  "window_days": 30,
  "since": "2026-11-21",
  "switches": {
@@ -29,7 +29,7 @@
  "totals": {
   "sources": 22,
   "enabled": 22,
-  "collected": 3580,
+  "collected": 3589,
   "error_sources": 3
  },
  "sources": [
@@ -150,14 +150,14 @@
    "name": "Product Hunt",
    "category": "热门产品",
    "enabled": true,
-   "collected": 227,
+   "collected": 230,
    "days_active": 28,
    "last_date": "2026-12-20",
-   "last_count": 1,
+   "last_count": 4,
    "recent": [
     {
      "date": "2026-12-20",
-     "count": 1
+     "count": 4
     },
     {
      "date": "2026-12-19",
@@ -695,7 +695,7 @@
    "last_date": null,
    "last_count": 0,
    "recent": [],
-   "last_error": "抓取失败 https://greasyfork.org/en/scripts?sort=hot (HTTP 403 (len=5516))",
+   "last_error": "抓取失败 https://greasyfork.org/en/scripts?sort=hot (HTTP 403 (len=5517))",
    "last_error_date": "2026-12-20",
    "error_count": 40,
    "carried": 0
@@ -1521,14 +1521,14 @@
    "name": "V2EX",
    "category": "热门话题",
    "enabled": true,
-   "collected": 244,
+   "collected": 246,
    "days_active": 29,
    "last_date": "2026-12-20",
-   "last_count": 6,
+   "last_count": 8,
    "recent": [
     {
      "date": "2026-12-20",
-     "count": 6
+     "count": 8
     },
     {
      "date": "2026-12-19",
@@ -1653,11 +1653,15 @@
    "name": "V2EX",
    "category": "项目需求",
    "enabled": true,
-   "collected": 20,
-   "days_active": 15,
-   "last_date": "2026-12-19",
+   "collected": 21,
+   "days_active": 16,
+   "last_date": "2026-12-20",
    "last_count": 1,
    "recent": [
+    {
+     "date": "2026-12-20",
+     "count": 1
+    },
     {
      "date": "2026-12-19",
      "count": 1
@@ -2229,11 +2233,15 @@
    "name": "Betalist",
    "category": "热门产品",
    "enabled": true,
-   "collected": 77,
-   "days_active": 27,
-   "last_date": "2026-12-19",
+   "collected": 80,
+   "days_active": 28,
+   "last_date": "2026-12-20",
    "last_count": 3,
    "recent": [
+    {
+     "date": "2026-12-20",
+     "count": 3
+    },
     {
      "date": "2026-12-19",
      "count": 3
@@ -2343,9 +2351,9 @@
      "count": 3
     }
    ],
-   "last_error": "抓取失败 https://betalist.com/ (HTTP 403 (len=5404))",
-   "last_error_date": "2026-12-20",
-   "error_count": 8,
+   "last_error": "抓取失败 https://betalist.com/ (HTTP 403 (len=5408))",
+   "last_error_date": "2026-12-17",
+   "error_count": 6,
    "carried": 0
   },
   {
