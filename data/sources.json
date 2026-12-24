@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-24T14:12:20+08:00",
+ "updated_at": "2026-12-24T15:50:37+08:00",
  "window_days": 30,
  "since": "2026-11-25",
  "switches": {
@@ -29,7 +29,7 @@
  "totals": {
   "sources": 22,
   "enabled": 22,
-  "collected": 3625,
+  "collected": 3627,
   "error_sources": 3
  },
  "sources": [
@@ -602,14 +602,14 @@
    "name": "Firefox 插件",
    "category": "热门产品",
    "enabled": true,
-   "collected": 70,
+   "collected": 71,
    "days_active": 23,
    "last_date": "2026-12-24",
-   "last_count": 1,
+   "last_count": 2,
    "recent": [
     {
      "date": "2026-12-24",
-     "count": 1
+     "count": 2
     },
     {
      "date": "2026-12-23",
@@ -715,7 +715,7 @@
    "last_date": null,
    "last_count": 0,
    "recent": [],
-   "last_error": "抓取失败 https://greasyfork.org/en/scripts?sort=hot (HTTP 403 (len=5527))",
+   "last_error": "抓取失败 https://greasyfork.org/en/scripts?sort=hot (HTTP 403 (len=5515))",
    "last_error_date": "2026-12-24",
    "error_count": 38,
    "carried": 0
@@ -853,14 +853,14 @@
    "name": "少数派",
    "category": "热门产品",
    "enabled": true,
-   "collected": 100,
+   "collected": 101,
    "days_active": 28,
    "last_date": "2026-12-24",
-   "last_count": 2,
+   "last_count": 3,
    "recent": [
     {
      "date": "2026-12-24",
-     "count": 2
+     "count": 3
     },
     {
      "date": "2026-12-23",
@@ -1277,14 +1277,14 @@
    "name": "掘金",
    "category": "热门话题",
    "enabled": true,
-   "collected": 189,
+   "collected": 190,
    "days_active": 29,
    "last_date": "2026-12-24",
-   "last_count": 6,
+   "last_count": 7,
    "recent": [
     {
      "date": "2026-12-24",
-     "count": 6
+     "count": 7
     },
     {
      "date": "2026-12-23",
@@ -2261,14 +2261,14 @@
    "name": "Betalist",
    "category": "热门产品",
    "enabled": true,
-   "collected": 84,
+   "collected": 83,
    "days_active": 28,
    "last_date": "2026-12-24",
-   "last_count": 3,
+   "last_count": 2,
    "recent": [
     {
      "date": "2026-12-24",
-     "count": 3
+     "count": 2
     },
     {
      "date": "2026-12-23",
