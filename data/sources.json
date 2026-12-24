@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-24T15:50:37+08:00",
+ "updated_at": "2026-12-24T17:59:40+08:00",
  "window_days": 30,
  "since": "2026-11-25",
  "switches": {
@@ -29,7 +29,7 @@
  "totals": {
   "sources": 22,
   "enabled": 22,
-  "collected": 3627,
+  "collected": 3649,
   "error_sources": 3
  },
  "sources": [
@@ -158,14 +158,14 @@
    "name": "Product Hunt",
    "category": "热门产品",
    "enabled": true,
-   "collected": 228,
+   "collected": 237,
    "days_active": 28,
    "last_date": "2026-12-24",
-   "last_count": 1,
+   "last_count": 10,
    "recent": [
     {
      "date": "2026-12-24",
-     "count": 1
+     "count": 10
     },
     {
      "date": "2026-12-23",
@@ -853,14 +853,14 @@
    "name": "少数派",
    "category": "热门产品",
    "enabled": true,
-   "collected": 101,
+   "collected": 102,
    "days_active": 28,
    "last_date": "2026-12-24",
-   "last_count": 3,
+   "last_count": 4,
    "recent": [
     {
      "date": "2026-12-24",
-     "count": 3
+     "count": 4
     },
     {
      "date": "2026-12-23",
@@ -1277,14 +1277,14 @@
    "name": "掘金",
    "category": "热门话题",
    "enabled": true,
-   "collected": 190,
+   "collected": 191,
    "days_active": 29,
    "last_date": "2026-12-24",
-   "last_count": 7,
+   "last_count": 8,
    "recent": [
     {
      "date": "2026-12-24",
-     "count": 7
+     "count": 8
     },
     {
      "date": "2026-12-23",
@@ -1541,14 +1541,14 @@
    "name": "V2EX",
    "category": "热门话题",
    "enabled": true,
-   "collected": 250,
+   "collected": 251,
    "days_active": 29,
    "last_date": "2026-12-24",
-   "last_count": 9,
+   "last_count": 10,
    "recent": [
     {
      "date": "2026-12-24",
-     "count": 9
+     "count": 10
     },
     {
      "date": "2026-12-23",
@@ -2001,14 +2001,14 @@
    "name": "36氪",
    "category": "热门话题",
    "enabled": true,
-   "collected": 279,
+   "collected": 280,
    "days_active": 28,
    "last_date": "2026-12-24",
-   "last_count": 9,
+   "last_count": 10,
    "recent": [
     {
      "date": "2026-12-24",
-     "count": 9
+     "count": 10
     },
     {
      "date": "2026-12-23",
@@ -2261,14 +2261,14 @@
    "name": "Betalist",
    "category": "热门产品",
    "enabled": true,
-   "collected": 83,
+   "collected": 84,
    "days_active": 28,
    "last_date": "2026-12-24",
-   "last_count": 2,
+   "last_count": 3,
    "recent": [
     {
      "date": "2026-12-24",
-     "count": 2
+     "count": 3
     },
     {
      "date": "2026-12-23",
@@ -2389,14 +2389,14 @@
    "name": "Uneed",
    "category": "热门产品",
    "enabled": true,
-   "collected": 274,
+   "collected": 282,
    "days_active": 29,
    "last_date": "2026-12-24",
-   "last_count": 2,
+   "last_count": 10,
    "recent": [
     {
      "date": "2026-12-24",
-     "count": 2
+     "count": 10
     },
     {
      "date": "2026-12-23",
