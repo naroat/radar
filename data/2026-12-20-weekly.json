@@ -1,0 +1,57 @@
+{
+ "date": "2026-12-20",
+ "period": "weekly",
+ "generated_at": "2026-12-20T17:10:51+08:00",
+ "count": 2,
+ "sources": {
+  "GitHub": 2
+ },
+ "dedupe": {
+  "window_days": 28,
+  "checked": 28,
+  "removed": 8
+ },
+ "errors": [
+  "GreasyFork: 抓取失败 https://greasyfork.org/en/scripts?sort=hot (HTTP 403 (len=5517))"
+ ],
+ "summaries": [
+  {
+   "category": "热门产品",
+   "source": "GitHub",
+   "count": 2,
+   "text": "2 条 · 榜首「NousResearch/hermes-agent」+3944 this week · 总计 274,679★ · Python · 高频：agent(1)、financial(1)、foundation(1)"
+  },
+  {
+   "category": "热门产品",
+   "source": "全部",
+   "count": 2,
+   "text": "2 条 · 榜首「NousResearch/hermes-agent」+3944 this week · 总计 274,679★ · Python · 高频：agent(1)、financial(1)、foundation(1) · 覆盖 GitHub"
+  }
+ ],
+ "items": [
+  {
+   "rank": 9,
+   "title": "NousResearch/hermes-agent",
+   "url": "https://github.com/NousResearch/hermes-agent",
+   "desc": "The agent that grows with you",
+   "heat": "+3944 this week · 总计 274,679★ · Python",
+   "source": "GitHub",
+   "board": "周榜",
+   "category": "热门产品",
+   "note": "Nous Research 推出的代理项目，主打随使用逐步成长，强调可扩展的代理能力。",
+   "scene": "想搭建可长期演进的 AI 代理的开发者"
+  },
+  {
+   "rank": 10,
+   "title": "shiyu-coder/Kronos",
+   "url": "https://github.com/shiyu-coder/Kronos",
+   "desc": "Kronos: A Foundation Model for the Language of Financial Markets",
+   "heat": "+1443 this week · 总计 50,334★ · Python",
+   "source": "GitHub",
+   "board": "周榜",
+   "category": "热门产品",
+   "note": "从标题和简介看，这是把金融市场当作一种语言来建模的基础模型，用来理解和预测行情走势，思路区别于常见的单任务量化模型。",
+   "scene": "做金融量化研究、想用基础模型分析行情的人"
+  }
+ ]
+}

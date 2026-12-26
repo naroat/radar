@@ -1,0 +1,130 @@
+{
+ "date": "2026-12-26",
+ "period": "weekly",
+ "generated_at": "2026-12-26T17:37:44+08:00",
+ "count": 8,
+ "sources": {
+  "GitHub": 8
+ },
+ "dedupe": {
+  "window_days": 28,
+  "checked": 30,
+  "removed": 2
+ },
+ "errors": [
+  "GreasyFork: 抓取失败 https://greasyfork.org/en/scripts?sort=hot (HTTP 403 (len=5513))",
+  "Betalist: 抓取失败 https://betalist.com/ (HTTP 403 (len=5402))"
+ ],
+ "summaries": [
+  {
+   "category": "热门产品",
+   "source": "GitHub",
+   "count": 8,
+   "text": "8 条 · 榜首「Leonxlnx/cinetic」+9306 this week · 总计 13,258★ · TypeScript · 高频：code(3)、agent(2)、claude(2)"
+  },
+  {
+   "category": "热门产品",
+   "source": "全部",
+   "count": 8,
+   "text": "8 条 · 榜首「Leonxlnx/cinetic」+9306 this week · 总计 13,258★ · TypeScript · 高频：code(3)、agent(2)、claude(2) · 覆盖 GitHub"
+  }
+ ],
+ "items": [
+  {
+   "rank": 1,
+   "title": "Leonxlnx/cinetic",
+   "url": "https://github.com/Leonxlnx/cinetic",
+   "desc": "Cinematic launch films and motion design from code, directed by your coding agent.",
+   "heat": "+9306 this week · 总计 13,258★ · TypeScript",
+   "source": "GitHub",
+   "board": "周榜",
+   "category": "热门产品",
+   "note": "用代码生成电影感的产品发布片和动态设计，由编程助手来当导演，把动效做成可复现的代码。",
+   "scene": "要做产品发布视频的独立开发者"
+  },
+  {
+   "rank": 2,
+   "title": "deepseek-ai/3FS",
+   "url": "https://github.com/deepseek-ai/3FS",
+   "desc": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
+   "heat": "+2137 this week · 总计 12,837★ · C++",
+   "source": "GitHub",
+   "board": "周榜",
+   "category": "热门产品",
+   "note": "面向 AI 训练和推理场景的高性能分布式文件系统，解决大模型读写数据时的存储瓶颈。",
+   "scene": "搭建 AI 训练集群的运维和工程师"
+  },
+  {
+   "rank": 3,
+   "title": "kalil0321/reverse-api-engineer",
+   "url": "https://github.com/kalil0321/reverse-api-engineer",
+   "desc": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+   "heat": "+4978 this week · 总计 12,015★ · Python",
+   "source": "GitHub",
+   "board": "周榜",
+   "category": "热门产品",
+   "note": "把任意网站逆向成带类型定义的 API 客户端，能接进 Claude Code、Cursor 等编程助手一起用。",
+   "scene": "要调别人网站接口的开发者"
+  },
+  {
+   "rank": 4,
+   "title": "fastrepl/anarlog",
+   "url": "https://github.com/fastrepl/anarlog",
+   "desc": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+   "heat": "+4169 this week · 总计 14,557★ · Rust",
+   "source": "GitHub",
+   "board": "周榜",
+   "category": "热门产品",
+   "note": "本地优先的开源 AI 会议笔记，不用机器人入会，数据存在本地 SQLite，自带密钥，对标 Granola。",
+   "scene": "在意会议隐私的团队和个人"
+  },
+  {
+   "rank": 6,
+   "title": "NVIDIA/garak",
+   "url": "https://github.com/NVIDIA/garak",
+   "desc": "the LLM vulnerability scanner",
+   "heat": "+2675 this week · 总计 13,288★ · Python",
+   "source": "GitHub",
+   "board": "周榜",
+   "category": "热门产品",
+   "note": "英伟达开源的 LLM 漏洞扫描器，用来检测大模型可能被绕过或攻击的地方。",
+   "scene": "做模型安全评估的工程师"
+  },
+  {
+   "rank": 7,
+   "title": "HKUDS/Vibe-Trading",
+   "url": "https://github.com/HKUDS/Vibe-Trading",
+   "desc": "\"Vibe-Trading: Your Personal Trading Agent\"",
+   "heat": "+3482 this week · 总计 43,803★ · Python",
+   "source": "GitHub",
+   "board": "周榜",
+   "category": "热门产品",
+   "note": "一个个人交易代理，从标题看是让 AI 帮你盯盘和做交易决策，具体策略和风控简介没展开。",
+   "scene": "想用 AI 辅助交易的个人投资者"
+  },
+  {
+   "rank": 8,
+   "title": "sickn33/agentic-awesome-skills",
+   "url": "https://github.com/sickn33/agentic-awesome-skills",
+   "desc": "3,967+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+   "heat": "+3351 this week · 总计 55,116★ · Python",
+   "source": "GitHub",
+   "board": "周榜",
+   "category": "热门产品",
+   "note": "给 Claude Code、Cursor 等编程助手用的可复用技能库，近四千个技能，还带本地目录检索和计划预览。",
+   "scene": "重度使用编程助手的开发者"
+  },
+  {
+   "rank": 10,
+   "title": "immich-app/immich",
+   "url": "https://github.com/immich-app/immich",
+   "desc": "High performance self-hosted photo and video management solution.",
+   "heat": "+2295 this week · 总计 124,173★ · TypeScript",
+   "source": "GitHub",
+   "board": "周榜",
+   "category": "热门产品",
+   "note": "把照片和视频存在自己服务器上的管理工具，主打高性能，适合不想把相册交给第三方云服务的人。",
+   "scene": "想自己掌控照片存储的摄影爱好者和家庭用户"
+  }
+ ]
+}
