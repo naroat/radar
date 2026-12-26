@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-26T15:48:35+08:00",
+ "updated_at": "2026-12-26T17:37:44+08:00",
  "window_days": 30,
  "since": "2026-11-27",
  "switches": {
@@ -29,7 +29,7 @@
  "totals": {
   "sources": 22,
   "enabled": 22,
-  "collected": 3615,
+  "collected": 3630,
   "error_sources": 3
  },
  "sources": [
@@ -158,14 +158,14 @@
    "name": "Product Hunt",
    "category": "热门产品",
    "enabled": true,
-   "collected": 227,
+   "collected": 230,
    "days_active": 28,
    "last_date": "2026-12-26",
-   "last_count": 1,
+   "last_count": 4,
    "recent": [
     {
      "date": "2026-12-26",
-     "count": 1
+     "count": 4
     },
     {
      "date": "2026-12-25",
@@ -711,7 +711,7 @@
    "last_date": null,
    "last_count": 0,
    "recent": [],
-   "last_error": "抓取失败 https://greasyfork.org/en/scripts?sort=hot (HTTP 403 (len=5512))",
+   "last_error": "抓取失败 https://greasyfork.org/en/scripts?sort=hot (HTTP 403 (len=5513))",
    "last_error_date": "2026-12-26",
    "error_count": 39,
    "carried": 0
@@ -1269,14 +1269,14 @@
    "name": "掘金",
    "category": "热门话题",
    "enabled": true,
-   "collected": 190,
+   "collected": 191,
    "days_active": 29,
    "last_date": "2026-12-26",
-   "last_count": 1,
+   "last_count": 2,
    "recent": [
     {
      "date": "2026-12-26",
-     "count": 1
+     "count": 2
     },
     {
      "date": "2026-12-25",
@@ -1401,14 +1401,14 @@
    "name": "Lobsters",
    "category": "热门话题",
    "enabled": true,
-   "collected": 239,
+   "collected": 240,
    "days_active": 29,
    "last_date": "2026-12-26",
-   "last_count": 6,
+   "last_count": 7,
    "recent": [
     {
      "date": "2026-12-26",
-     "count": 6
+     "count": 7
     },
     {
      "date": "2026-12-25",
@@ -1533,14 +1533,14 @@
    "name": "V2EX",
    "category": "热门话题",
    "enabled": true,
-   "collected": 249,
+   "collected": 250,
    "days_active": 29,
    "last_date": "2026-12-26",
-   "last_count": 9,
+   "last_count": 10,
    "recent": [
     {
      "date": "2026-12-26",
-     "count": 9
+     "count": 10
     },
     {
      "date": "2026-12-25",
@@ -1873,14 +1873,14 @@
    "name": "w2solo",
    "category": "热门话题",
    "enabled": true,
-   "collected": 74,
+   "collected": 76,
    "days_active": 24,
    "last_date": "2026-12-26",
-   "last_count": 5,
+   "last_count": 7,
    "recent": [
     {
      "date": "2026-12-26",
-     "count": 5
+     "count": 7
     },
     {
      "date": "2026-12-25",
@@ -2359,7 +2359,7 @@
      "count": 6
     }
    ],
-   "last_error": "抓取失败 https://betalist.com/ (HTTP 403 (len=5401))",
+   "last_error": "抓取失败 https://betalist.com/ (HTTP 403 (len=5402))",
    "last_error_date": "2026-12-26",
    "error_count": 9,
    "carried": 0
@@ -2369,14 +2369,14 @@
    "name": "Uneed",
    "category": "热门产品",
    "enabled": true,
-   "collected": 275,
+   "collected": 282,
    "days_active": 29,
    "last_date": "2026-12-26",
-   "last_count": 3,
+   "last_count": 10,
    "recent": [
     {
      "date": "2026-12-26",
-     "count": 3
+     "count": 10
     },
     {
      "date": "2026-12-25",
