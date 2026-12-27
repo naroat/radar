@@ -1,0 +1,57 @@
+{
+ "date": "2026-12-27",
+ "period": "weekly",
+ "generated_at": "2026-12-27T13:51:34+08:00",
+ "count": 2,
+ "sources": {
+  "GitHub": 2
+ },
+ "dedupe": {
+  "window_days": 28,
+  "checked": 37,
+  "removed": 8
+ },
+ "errors": [
+  "GreasyFork: 抓取失败 https://greasyfork.org/en/scripts?sort=hot (HTTP 403 (len=5525))"
+ ],
+ "summaries": [
+  {
+   "category": "热门产品",
+   "source": "GitHub",
+   "count": 2,
+   "text": "2 条 · 榜首「google/GNM」+7764 this week · 总计 10,261★ · Python · 高频：ai-powered(1)、briefings(1)、chinese.(1)"
+  },
+  {
+   "category": "热门产品",
+   "source": "全部",
+   "count": 2,
+   "text": "2 条 · 榜首「google/GNM」+7764 this week · 总计 10,261★ · Python · 高频：ai-powered(1)、briefings(1)、chinese.(1) · 覆盖 GitHub"
+  }
+ ],
+ "items": [
+  {
+   "rank": 1,
+   "title": "google/GNM",
+   "url": "https://github.com/google/GNM",
+   "desc": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+   "heat": "+7764 this week · 总计 10,261★ · Python",
+   "source": "GitHub",
+   "board": "周榜",
+   "category": "热门产品",
+   "note": "谷歌开源的参数化人体模型与感知栈生态，先从头部模型 GNM Head 做起。",
+   "scene": "做人形建模和人体感知研究的开发者"
+  },
+  {
+   "rank": 9,
+   "title": "Thysrael/Horizon",
+   "url": "https://github.com/Thysrael/Horizon",
+   "desc": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
+   "heat": "+2691 this week · 总计 19,900★ · Python",
+   "source": "GitHub",
+   "board": "周榜",
+   "category": "热门产品",
+   "note": "用 AI 搭的个人新闻雷达，每天生成中英文简报，把信息筛选自动化。",
+   "scene": "想每天快速掌握行业动态的信息工作者"
+  }
+ ]
+}
