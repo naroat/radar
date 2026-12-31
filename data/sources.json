@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-31T16:33:51+08:00",
+ "updated_at": "2026-12-31T18:27:23+08:00",
  "window_days": 30,
  "since": "2026-12-02",
  "switches": {
@@ -29,7 +29,7 @@
  "totals": {
   "sources": 22,
   "enabled": 22,
-  "collected": 3805,
+  "collected": 3809,
   "error_sources": 3
  },
  "sources": [
@@ -38,14 +38,14 @@
    "name": "GitHub",
    "category": "热门产品",
    "enabled": true,
-   "collected": 184,
+   "collected": 187,
    "days_active": 28,
    "last_date": "2026-12-31",
-   "last_count": 13,
+   "last_count": 16,
    "recent": [
     {
      "date": "2026-12-31",
-     "count": 13
+     "count": 16
     },
     {
      "date": "2026-12-29",
@@ -430,14 +430,14 @@
    "name": "Hacker News",
    "category": "热门产品",
    "enabled": true,
-   "collected": 290,
+   "collected": 291,
    "days_active": 30,
    "last_date": "2026-12-31",
-   "last_count": 8,
+   "last_count": 9,
    "recent": [
     {
      "date": "2026-12-31",
-     "count": 8
+     "count": 9
     },
     {
      "date": "2026-12-30",
@@ -743,7 +743,7 @@
    "last_date": null,
    "last_count": 0,
    "recent": [],
-   "last_error": "抓取失败 https://greasyfork.org/en/scripts?sort=hot (HTTP 403 (len=5512))",
+   "last_error": "抓取失败 https://greasyfork.org/en/scripts?sort=hot (HTTP 403 (len=5515))",
    "last_error_date": "2026-12-31",
    "error_count": 39,
    "carried": 0
@@ -753,14 +753,14 @@
    "name": "App Store",
    "category": "热门产品",
    "enabled": true,
-   "collected": 108,
+   "collected": 109,
    "days_active": 29,
    "last_date": "2026-12-31",
-   "last_count": 1,
+   "last_count": 2,
    "recent": [
     {
      "date": "2026-12-31",
-     "count": 1
+     "count": 2
     },
     {
      "date": "2026-12-30",
@@ -1185,14 +1185,14 @@
    "name": "哔哩哔哩",
    "category": "热门话题",
    "enabled": true,
-   "collected": 284,
+   "collected": 285,
    "days_active": 30,
    "last_date": "2026-12-31",
-   "last_count": 9,
+   "last_count": 10,
    "recent": [
     {
      "date": "2026-12-31",
-     "count": 9
+     "count": 10
     },
     {
      "date": "2026-12-30",
@@ -2337,14 +2337,14 @@
    "name": "Betalist",
    "category": "热门产品",
    "enabled": true,
-   "collected": 79,
+   "collected": 77,
    "days_active": 28,
    "last_date": "2026-12-31",
-   "last_count": 4,
+   "last_count": 2,
    "recent": [
     {
      "date": "2026-12-31",
-     "count": 4
+     "count": 2
     },
     {
      "date": "2026-12-30",
@@ -2455,9 +2455,9 @@
      "count": 4
     }
    ],
-   "last_error": "抓取失败 https://betalist.com/ (HTTP 403 (len=5404))",
-   "last_error_date": "2026-12-31",
-   "error_count": 9,
+   "last_error": "抓取失败 https://betalist.com/ (HTTP 403 (len=5402))",
+   "last_error_date": "2026-12-29",
+   "error_count": 7,
    "carried": 0
   },
   {
