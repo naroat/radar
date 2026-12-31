@@ -1,7 +1,7 @@
 {
  "date": "2026-12-31",
  "period": "monthly",
- "generated_at": "2026-12-31T14:30:21+08:00",
+ "generated_at": "2026-12-31T16:33:51+08:00",
  "count": 10,
  "sources": {
   "GitHub": 10
@@ -12,20 +12,21 @@
   "removed": 0
  },
  "errors": [
-  "GreasyFork: 抓取失败 https://greasyfork.org/en/scripts?sort=hot (HTTP 403 (len=5521))"
+  "GreasyFork: 抓取失败 https://greasyfork.org/en/scripts?sort=hot (HTTP 403 (len=5512))",
+  "Betalist: 抓取失败 https://betalist.com/ (HTTP 403 (len=5404))"
  ],
  "summaries": [
   {
    "category": "热门产品",
    "source": "GitHub",
    "count": 10,
-   "text": "10 条 · 榜首「BitterSecurity/Decepticon」+24528 this month · 总计 32,444★ · Python · 高频：agent(3)、artex(3)、plugins(3)"
+   "text": "10 条 · 榜首「BitterSecurity/Decepticon」+24528 this month · 总计 32,544★ · Python · 高频：agent(3)、artex(3)、plugins(3)"
   },
   {
    "category": "热门产品",
    "source": "全部",
    "count": 10,
-   "text": "10 条 · 榜首「BitterSecurity/Decepticon」+24528 this month · 总计 32,444★ · Python · 高频：agent(3)、artex(3)、plugins(3) · 覆盖 GitHub"
+   "text": "10 条 · 榜首「BitterSecurity/Decepticon」+24528 this month · 总计 32,544★ · Python · 高频：agent(3)、artex(3)、plugins(3) · 覆盖 GitHub"
   }
  ],
  "items": [
@@ -34,7 +35,7 @@
    "title": "BitterSecurity/Decepticon",
    "url": "https://github.com/BitterSecurity/Decepticon",
    "desc": "Autonomous Hacking Agent for Red Team",
-   "heat": "+24528 this month · 总计 32,444★ · Python",
+   "heat": "+24528 this month · 总计 32,544★ · Python",
    "source": "GitHub",
    "board": "月榜",
    "category": "热门产品",
@@ -46,7 +47,7 @@
    "title": "Leonxlnx/cinetic",
    "url": "https://github.com/Leonxlnx/cinetic",
    "desc": "Cinematic launch films and motion design from code, directed by your coding agent.",
-   "heat": "+14739 this month · 总计 16,530★ · TypeScript",
+   "heat": "+14739 this month · 总计 16,588★ · TypeScript",
    "source": "GitHub",
    "board": "月榜",
    "category": "热门产品",
@@ -58,7 +59,7 @@
    "title": "google-gemini/demolab",
    "url": "https://github.com/google-gemini/demolab",
    "desc": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
-   "heat": "+9640 this month · 总计 12,154★ · JavaScript",
+   "heat": "+9640 this month · 总计 12,169★ · JavaScript",
    "source": "GitHub",
    "board": "月榜",
    "category": "热门产品",
@@ -70,7 +71,7 @@
    "title": "jesdga95/basalt",
    "url": "https://github.com/jesdga95/basalt",
    "desc": "Local inference engine optimized for NVIDIA Blackwell",
-   "heat": "+8831 this month · 总计 11,285★ · C++",
+   "heat": "+8831 this month · 总计 11,300★ · C++",
    "source": "GitHub",
    "board": "月榜",
    "category": "热门产品",
@@ -82,7 +83,7 @@
    "title": "BaaRai/ARTEX",
    "url": "https://github.com/BaaRai/ARTEX",
    "desc": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
-   "heat": "+34314 this month · 总计 60,140★ · Go",
+   "heat": "+34314 this month · 总计 60,244★ · Go",
    "source": "GitHub",
    "board": "月榜",
    "category": "热门产品",
@@ -94,7 +95,7 @@
    "title": "langbot-app/LangBot",
    "url": "https://github.com/langbot-app/LangBot",
    "desc": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
-   "heat": "+8916 this month · 总计 28,170★ · Python",
+   "heat": "+8916 this month · 总计 28,195★ · Python",
    "source": "GitHub",
    "board": "月榜",
    "category": "热门产品",
@@ -106,7 +107,7 @@
    "title": "stablyai/orca",
    "url": "https://github.com/stablyai/orca",
    "desc": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
-   "heat": "+81784 this month · 总计 226,808★ · TypeScript",
+   "heat": "+81784 this month · 总计 227,163★ · TypeScript",
    "source": "GitHub",
    "board": "月榜",
    "category": "热门产品",
@@ -118,7 +119,7 @@
    "title": "openai/plugins",
    "url": "https://github.com/openai/plugins",
    "desc": "OpenAI Plugins",
-   "heat": "+5336 this month · 总计 13,681★ · JavaScript",
+   "heat": "+5336 this month · 总计 13,692★ · JavaScript",
    "source": "GitHub",
    "board": "月榜",
    "category": "热门产品",
@@ -130,7 +131,7 @@
    "title": "VoltAgent/awesome-design-md",
    "url": "https://github.com/VoltAgent/awesome-design-md",
    "desc": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
-   "heat": "+20045 this month · 总计 149,502★",
+   "heat": "+20045 this month · 总计 149,548★",
    "source": "GitHub",
    "board": "月榜",
    "category": "热门产品",
@@ -142,7 +143,7 @@
    "title": "Thysrael/Horizon",
    "url": "https://github.com/Thysrael/Horizon",
    "desc": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
-   "heat": "+9290 this month · 总计 24,692★ · Python",
+   "heat": "+9290 this month · 总计 24,743★ · Python",
    "source": "GitHub",
    "board": "月榜",
    "category": "热门产品",
