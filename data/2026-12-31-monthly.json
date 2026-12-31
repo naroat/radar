@@ -1,0 +1,153 @@
+{
+ "date": "2026-12-31",
+ "period": "monthly",
+ "generated_at": "2026-12-31T14:30:21+08:00",
+ "count": 10,
+ "sources": {
+  "GitHub": 10
+ },
+ "dedupe": {
+  "window_days": 84,
+  "checked": 17,
+  "removed": 0
+ },
+ "errors": [
+  "GreasyFork: 抓取失败 https://greasyfork.org/en/scripts?sort=hot (HTTP 403 (len=5521))"
+ ],
+ "summaries": [
+  {
+   "category": "热门产品",
+   "source": "GitHub",
+   "count": 10,
+   "text": "10 条 · 榜首「BitterSecurity/Decepticon」+24528 this month · 总计 32,444★ · Python · 高频：agent(3)、artex(3)、plugins(3)"
+  },
+  {
+   "category": "热门产品",
+   "source": "全部",
+   "count": 10,
+   "text": "10 条 · 榜首「BitterSecurity/Decepticon」+24528 this month · 总计 32,444★ · Python · 高频：agent(3)、artex(3)、plugins(3) · 覆盖 GitHub"
+  }
+ ],
+ "items": [
+  {
+   "rank": 1,
+   "title": "BitterSecurity/Decepticon",
+   "url": "https://github.com/BitterSecurity/Decepticon",
+   "desc": "Autonomous Hacking Agent for Red Team",
+   "heat": "+24528 this month · 总计 32,444★ · Python",
+   "source": "GitHub",
+   "board": "月榜",
+   "category": "热门产品",
+   "note": "面向红队的自主攻击代理，从标题看是让 AI 自己完成渗透测试流程，具体实现和效果需看代码。",
+   "scene": "做渗透测试和安全评估的红队人员"
+  },
+  {
+   "rank": 2,
+   "title": "Leonxlnx/cinetic",
+   "url": "https://github.com/Leonxlnx/cinetic",
+   "desc": "Cinematic launch films and motion design from code, directed by your coding agent.",
+   "heat": "+14739 this month · 总计 16,530★ · TypeScript",
+   "source": "GitHub",
+   "board": "月榜",
+   "category": "热门产品",
+   "note": "用代码生成电影级发布短片和动态设计，由编码代理来当导演，把视频制作交给模型编排。",
+   "scene": "需要快速产出产品发布视频的团队"
+  },
+  {
+   "rank": 3,
+   "title": "google-gemini/demolab",
+   "url": "https://github.com/google-gemini/demolab",
+   "desc": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+   "heat": "+9640 this month · 总计 12,154★ · JavaScript",
+   "source": "GitHub",
+   "board": "月榜",
+   "category": "热门产品",
+   "note": "谷歌官方放出的演示构建材料，包含技能、提示词和脚本，用来复现 Gemini 模型的各类演示。",
+   "scene": "想复现 Gemini 演示效果的开发者"
+  },
+  {
+   "rank": 4,
+   "title": "jesdga95/basalt",
+   "url": "https://github.com/jesdga95/basalt",
+   "desc": "Local inference engine optimized for NVIDIA Blackwell",
+   "heat": "+8831 this month · 总计 11,285★ · C++",
+   "source": "GitHub",
+   "board": "月榜",
+   "category": "热门产品",
+   "note": "针对 NVIDIA Blackwell 显卡优化的本地推理引擎，从标题看主打在本地跑模型。",
+   "scene": "用 Blackwell 显卡做本地模型推理的用户"
+  },
+  {
+   "rank": 5,
+   "title": "BaaRai/ARTEX",
+   "url": "https://github.com/BaaRai/ARTEX",
+   "desc": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+   "heat": "+34314 this month · 总计 60,140★ · Go",
+   "source": "GitHub",
+   "board": "月榜",
+   "category": "热门产品",
+   "note": "自托管、不绑定特定模型的自主渗透测试系统，结论附带证据，是原项目的社区延续版本。",
+   "scene": "需要自建安全测试平台的安全团队"
+  },
+  {
+   "rank": 6,
+   "title": "langbot-app/LangBot",
+   "url": "https://github.com/langbot-app/LangBot",
+   "desc": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+   "heat": "+8916 this month · 总计 28,170★ · Python",
+   "source": "GitHub",
+   "board": "月榜",
+   "category": "热门产品",
+   "note": "让 AI 代理在聊天软件里干活，支持工作流、知识库和插件，可接入多种主流模型与机器人平台。",
+   "scene": "想把 AI 助手接进企业聊天工具的团队"
+  },
+  {
+   "rank": 7,
+   "title": "stablyai/orca",
+   "url": "https://github.com/stablyai/orca",
+   "desc": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+   "heat": "+81784 this month · 总计 226,808★ · TypeScript",
+   "source": "GitHub",
+   "board": "月榜",
+   "category": "热门产品",
+   "note": "用自己的订阅账号批量运行多个机器人，覆盖桌面、移动端和远程运行时，省去单独买额度。",
+   "scene": "想用现有订阅跑多个 AI 代理的用户"
+  },
+  {
+   "rank": 8,
+   "title": "openai/plugins",
+   "url": "https://github.com/openai/plugins",
+   "desc": "OpenAI Plugins",
+   "heat": "+5336 this month · 总计 13,681★ · JavaScript",
+   "source": "GitHub",
+   "board": "月榜",
+   "category": "热门产品",
+   "note": "OpenAI 官方插件仓库，从标题看是插件相关代码和资源的集合，具体内容需查看仓库。",
+   "scene": "开发 OpenAI 插件应用的工程师"
+  },
+  {
+   "rank": 9,
+   "title": "VoltAgent/awesome-design-md",
+   "url": "https://github.com/VoltAgent/awesome-design-md",
+   "desc": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+   "heat": "+20045 this month · 总计 149,502★",
+   "source": "GitHub",
+   "board": "月榜",
+   "category": "热门产品",
+   "note": "收集各大品牌设计系统的 DESIGN.md 分析文件，放进项目里就能让编码代理生成风格一致的界面。",
+   "scene": "希望 AI 生成的界面贴合品牌风格的开发者"
+  },
+  {
+   "rank": 10,
+   "title": "Thysrael/Horizon",
+   "url": "https://github.com/Thysrael/Horizon",
+   "desc": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
+   "heat": "+9290 this month · 总计 24,692★ · Python",
+   "source": "GitHub",
+   "board": "月榜",
+   "category": "热门产品",
+   "note": "用 AI 搭建的个人新闻雷达，从标题看是帮你筛选信息、减少噪音，只留下真正值得看的内容。",
+   "scene": "每天被信息流淹没、想高效获取资讯的人"
+  }
+ ]
+}
