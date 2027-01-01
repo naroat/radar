@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-01T16:54:07+08:00",
+ "updated_at": "2027-01-01T18:51:32+08:00",
  "window_days": 30,
  "since": "2026-12-03",
  "switches": {
@@ -29,7 +29,7 @@
  "totals": {
   "sources": 22,
   "enabled": 22,
-  "collected": 3803,
+  "collected": 3812,
   "error_sources": 3
  },
  "sources": [
@@ -38,11 +38,15 @@
    "name": "GitHub",
    "category": "热门产品",
    "enabled": true,
-   "collected": 186,
-   "days_active": 27,
-   "last_date": "2026-12-31",
-   "last_count": 16,
+   "collected": 191,
+   "days_active": 28,
+   "last_date": "2027-01-01",
+   "last_count": 5,
    "recent": [
+    {
+     "date": "2027-01-01",
+     "count": 5
+    },
     {
      "date": "2026-12-31",
      "count": 16
@@ -743,7 +747,7 @@
    "last_date": null,
    "last_count": 0,
    "recent": [],
-   "last_error": "抓取失败 https://greasyfork.org/en/scripts?sort=hot (HTTP 403 (len=5507))",
+   "last_error": "抓取失败 https://greasyfork.org/en/scripts?sort=hot (HTTP 403 (len=5509))",
    "last_error_date": "2027-01-01",
    "error_count": 39,
    "carried": 0
@@ -885,14 +889,14 @@
    "name": "少数派",
    "category": "热门产品",
    "enabled": true,
-   "collected": 102,
+   "collected": 103,
    "days_active": 29,
    "last_date": "2027-01-01",
-   "last_count": 1,
+   "last_count": 2,
    "recent": [
     {
      "date": "2027-01-01",
-     "count": 1
+     "count": 2
     },
     {
      "date": "2026-12-31",
@@ -1185,14 +1189,14 @@
    "name": "哔哩哔哩",
    "category": "热门话题",
    "enabled": true,
-   "collected": 284,
+   "collected": 285,
    "days_active": 30,
    "last_date": "2027-01-01",
-   "last_count": 9,
+   "last_count": 10,
    "recent": [
     {
      "date": "2027-01-01",
-     "count": 9
+     "count": 10
     },
     {
      "date": "2026-12-31",
@@ -1321,14 +1325,14 @@
    "name": "掘金",
    "category": "热门话题",
    "enabled": true,
-   "collected": 195,
+   "collected": 197,
    "days_active": 30,
    "last_date": "2027-01-01",
-   "last_count": 7,
+   "last_count": 9,
    "recent": [
     {
      "date": "2027-01-01",
-     "count": 7
+     "count": 9
     },
     {
      "date": "2026-12-31",
@@ -2451,9 +2455,9 @@
      "count": 1
     }
    ],
-   "last_error": "抓取失败 https://betalist.com/ (HTTP 403 (len=5397))",
-   "last_error_date": "2027-01-01",
-   "error_count": 8,
+   "last_error": "抓取失败 https://betalist.com/ (HTTP 403 (len=5402))",
+   "last_error_date": "2026-12-29",
+   "error_count": 7,
    "carried": 0
   },
   {
