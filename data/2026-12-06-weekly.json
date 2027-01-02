@@ -1,0 +1,70 @@
+{
+ "date": "2026-12-06",
+ "period": "weekly",
+ "generated_at": "2026-12-06T19:40:19+08:00",
+ "count": 3,
+ "sources": {
+  "GitHub": 3
+ },
+ "dedupe": {
+  "window_days": 28,
+  "checked": 29,
+  "removed": 7
+ },
+ "errors": [
+  "GreasyFork: 抓取失败 https://greasyfork.org/en/scripts?sort=hot (HTTP 403 (len=5518))",
+  "w2solo: 抓取失败 https://w2solo.com/api/v3/topics.json?limit=15&node_id=9 (HTTP 000 (len=0))"
+ ],
+ "summaries": [
+  {
+   "category": "热门产品",
+   "source": "GitHub",
+   "count": 3,
+   "text": "3 条 · 榜首「thesysdev/openui」+2111 this week · 总计 18,699★ · TypeScript · 高频：web(2)"
+  },
+  {
+   "category": "热门产品",
+   "source": "全部",
+   "count": 3,
+   "text": "3 条 · 榜首「thesysdev/openui」+2111 this week · 总计 18,699★ · TypeScript · 高频：web(2) · 覆盖 GitHub"
+  }
+ ],
+ "items": [
+  {
+   "rank": 7,
+   "title": "thesysdev/openui",
+   "url": "https://github.com/thesysdev/openui",
+   "desc": "The Open Standard for Generative UI",
+   "heat": "+2111 this week · 总计 18,699★ · TypeScript",
+   "source": "GitHub",
+   "board": "周榜",
+   "category": "热门产品",
+   "note": "面向生成式界面的开放标准，让 AI 输出的界面有统一规范可循，方便不同工具之间互通。",
+   "scene": "做 AI 生成界面产品的开发者"
+  },
+  {
+   "rank": 8,
+   "title": "elementalsouls/Claude-BugHunter",
+   "url": "https://github.com/elementalsouls/Claude-BugHunter",
+   "desc": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+   "heat": "+8163 this week · 总计 35,689★ · Python",
+   "source": "GitHub",
+   "board": "周榜",
+   "category": "热门产品",
+   "note": "给Claude Code用的漏洞挖掘技能包，打包了成套技能、命令和真实报告模式，覆盖常见漏洞类型。",
+   "scene": "做外部红队和漏洞挖掘的安全研究员"
+  },
+  {
+   "rank": 9,
+   "title": "kunkundi/crossdesk",
+   "url": "https://github.com/kunkundi/crossdesk",
+   "desc": "A lightweight, cross-platform remote desktop software with support for Web Client access | 一款支持 Web 客户端访问的轻量级跨平台远程桌面软件。",
+   "heat": "+2930 this week · 总计 11,943★ · C++",
+   "source": "GitHub",
+   "board": "周榜",
+   "category": "热门产品",
+   "note": "轻量级跨平台远程桌面工具，支持通过网页浏览器直接访问，不用在每台设备上装客户端。",
+   "scene": "需要远程控制电脑、又不想装客户端的用户"
+  }
+ ]
+}
