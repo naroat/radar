@@ -1,7 +1,7 @@
 {
  "date": "2027-01-02",
  "period": "weekly",
- "generated_at": "2027-01-02T16:27:05+08:00",
+ "generated_at": "2027-01-02T18:03:59+08:00",
  "count": 7,
  "sources": {
   "GitHub": 7
@@ -12,20 +12,20 @@
   "removed": 3
  },
  "errors": [
-  "GreasyFork: 抓取失败 https://greasyfork.org/en/scripts?sort=hot (HTTP 403 (len=5514))"
+  "GreasyFork: 抓取失败 https://greasyfork.org/en/scripts?sort=hot (HTTP 403 (len=5510))"
  ],
  "summaries": [
   {
    "category": "热门产品",
    "source": "GitHub",
    "count": 7,
-   "text": "7 条 · 榜首「0x0funky/agent-sprite-forge」+9273 this week · 总计 16,866★ · Python · 高频：character(3)、claude(3)、skills(3)"
+   "text": "7 条 · 榜首「0x0funky/agent-sprite-forge」+9273 this week · 总计 16,900★ · Python · 高频：character(3)、claude(3)、skills(3)"
   },
   {
    "category": "热门产品",
    "source": "全部",
    "count": 7,
-   "text": "7 条 · 榜首「0x0funky/agent-sprite-forge」+9273 this week · 总计 16,866★ · Python · 高频：character(3)、claude(3)、skills(3) · 覆盖 GitHub"
+   "text": "7 条 · 榜首「0x0funky/agent-sprite-forge」+9273 this week · 总计 16,900★ · Python · 高频：character(3)、claude(3)、skills(3) · 覆盖 GitHub"
   }
  ],
  "items": [
@@ -34,7 +34,7 @@
    "title": "0x0funky/agent-sprite-forge",
    "url": "https://github.com/0x0funky/agent-sprite-forge",
    "desc": "Agent skills that make 2D game assets: pixel art characters, spritesheets, character animation, tilemaps, effects and whole games you can play in the browser. An AI sprite generator for Claude Code, Codex, Grok and Antigravity, with export to Godot, Unity and Tiled.",
-   "heat": "+9273 this week · 总计 16,866★ · Python",
+   "heat": "+9273 this week · 总计 16,900★ · Python",
    "source": "GitHub",
    "board": "周榜",
    "category": "热门产品",
@@ -46,7 +46,7 @@
    "title": "opendatalab/MinerU",
    "url": "https://github.com/opendatalab/MinerU",
    "desc": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
-   "heat": "+5320 this week · 总计 91,116★ · Python",
+   "heat": "+5320 this week · 总计 91,130★ · Python",
    "source": "GitHub",
    "board": "周榜",
    "category": "热门产品",
@@ -58,7 +58,7 @@
    "title": "Panniantong/Agent-Reach",
    "url": "https://github.com/Panniantong/Agent-Reach",
    "desc": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
-   "heat": "+8655 this week · 总计 132,367★ · Python",
+   "heat": "+8655 this week · 总计 132,406★ · Python",
    "source": "GitHub",
    "board": "周榜",
    "category": "热门产品",
@@ -70,7 +70,7 @@
    "title": "anhao/ai-pose-gallery-zh",
    "url": "https://github.com/anhao/ai-pose-gallery-zh",
    "desc": "Open-source AI Character Reference Workbench & ComfyUI Plugin — 4-in-1 gallery with 1,000 Original Character Sheets (3-view + outfit breakdown), Pose (Depth), Costume & Portrait + GPT Image, Gemini, Qwen, Doubao, PixAI & ComfyUI Studio (中文 / EN / ไทย)",
-   "heat": "+2851 this week · 总计 14,073★ · TypeScript",
+   "heat": "+2851 this week · 总计 14,093★ · TypeScript",
    "source": "GitHub",
    "board": "周榜",
    "category": "热门产品",
@@ -82,7 +82,7 @@
    "title": "nextlevelbuilder/ui-ux-pro-max-skill",
    "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
    "desc": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
-   "heat": "+6816 this week · 总计 178,172★ · Python",
+   "heat": "+6816 this week · 总计 178,223★ · Python",
    "source": "GitHub",
    "board": "周榜",
    "category": "热门产品",
@@ -94,7 +94,7 @@
    "title": "shinyobjectz/raea",
    "url": "https://github.com/shinyobjectz/raea",
    "desc": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
-   "heat": "+3557 this week · 总计 10,427★ · TypeScript",
+   "heat": "+3557 this week · 总计 10,452★ · TypeScript",
    "source": "GitHub",
    "board": "周榜",
    "category": "热门产品",
@@ -106,7 +106,7 @@
    "title": "sergebulaev/linkedin-skills",
    "url": "https://github.com/sergebulaev/linkedin-skills",
    "desc": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
-   "heat": "+3072 this week · 总计 10,012★ · Python",
+   "heat": "+3072 this week · 总计 10,018★ · Python",
    "source": "GitHub",
    "board": "周榜",
    "category": "热门产品",
