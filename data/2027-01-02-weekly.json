@@ -1,0 +1,118 @@
+{
+ "date": "2027-01-02",
+ "period": "weekly",
+ "generated_at": "2027-01-02T14:30:03+08:00",
+ "count": 7,
+ "sources": {
+  "GitHub": 7
+ },
+ "dedupe": {
+  "window_days": 28,
+  "checked": 39,
+  "removed": 3
+ },
+ "errors": [
+  "GreasyFork: 抓取失败 https://greasyfork.org/en/scripts?sort=hot (HTTP 403 (len=5504))",
+  "Betalist: 抓取失败 https://betalist.com/ (HTTP 403 (len=5395))"
+ ],
+ "summaries": [
+  {
+   "category": "热门产品",
+   "source": "GitHub",
+   "count": 7,
+   "text": "7 条 · 榜首「0x0funky/agent-sprite-forge」+9273 this week · 总计 16,829★ · Python · 高频：character(3)、claude(3)、skills(3)"
+  },
+  {
+   "category": "热门产品",
+   "source": "全部",
+   "count": 7,
+   "text": "7 条 · 榜首「0x0funky/agent-sprite-forge」+9273 this week · 总计 16,829★ · Python · 高频：character(3)、claude(3)、skills(3) · 覆盖 GitHub"
+  }
+ ],
+ "items": [
+  {
+   "rank": 1,
+   "title": "0x0funky/agent-sprite-forge",
+   "url": "https://github.com/0x0funky/agent-sprite-forge",
+   "desc": "Agent skills that make 2D game assets: pixel art characters, spritesheets, character animation, tilemaps, effects and whole games you can play in the browser. An AI sprite generator for Claude Code, Codex, Grok and Antigravity, with export to Godot, Unity and Tiled.",
+   "heat": "+9273 this week · 总计 16,829★ · Python",
+   "source": "GitHub",
+   "board": "周榜",
+   "category": "热门产品",
+   "note": "给 AI 编程助手加一组技能，用来生成像素角色、精灵图、动画和瓦片地图，还能导出到 Godot、Unity 等引擎。",
+   "scene": "做 2D 游戏的独立开发者和美术资源紧缺的小团队"
+  },
+  {
+   "rank": 3,
+   "title": "opendatalab/MinerU",
+   "url": "https://github.com/opendatalab/MinerU",
+   "desc": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+   "heat": "+5320 this week · 总计 91,083★ · Python",
+   "source": "GitHub",
+   "board": "周榜",
+   "category": "热门产品",
+   "note": "把 PDF、Office 这类复杂文档转成适合大模型读取的 Markdown 或 JSON，方便接进 Agent 工作流。",
+   "scene": "要给 AI 喂文档的 RAG 与 Agent 开发者"
+  },
+  {
+   "rank": 6,
+   "title": "Panniantong/Agent-Reach",
+   "url": "https://github.com/Panniantong/Agent-Reach",
+   "desc": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+   "heat": "+8655 this week · 总计 132,327★ · Python",
+   "source": "GitHub",
+   "board": "周榜",
+   "category": "热门产品",
+   "note": "给 AI Agent 装上能读能搜全网的眼睛，一个命令行工具覆盖多个社交和代码平台，不用付 API 费用。",
+   "scene": "想让 Agent 抓取社交平台内容的开发者"
+  },
+  {
+   "rank": 7,
+   "title": "anhao/ai-pose-gallery-zh",
+   "url": "https://github.com/anhao/ai-pose-gallery-zh",
+   "desc": "Open-source AI Character Reference Workbench & ComfyUI Plugin — 4-in-1 gallery with 1,000 Original Character Sheets (3-view + outfit breakdown), Pose (Depth), Costume & Portrait + GPT Image, Gemini, Qwen, Doubao, PixAI & ComfyUI Studio (中文 / EN / ไทย)",
+   "heat": "+2851 this week · 总计 14,054★ · TypeScript",
+   "source": "GitHub",
+   "board": "周榜",
+   "category": "热门产品",
+   "note": "开源的 AI 角色参考工作台和 ComfyUI 插件，内置上千张原创角色设定图，覆盖三视图、姿势、服装和头像。",
+   "scene": "做 AI 绘画角色设定和姿势参考的创作者"
+  },
+  {
+   "rank": 8,
+   "title": "nextlevelbuilder/ui-ux-pro-max-skill",
+   "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+   "desc": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+   "heat": "+6816 this week · 总计 178,110★ · Python",
+   "source": "GitHub",
+   "board": "周榜",
+   "category": "热门产品",
+   "note": "一个给 AI 补设计能力的技能包，帮它在多个平台上做出更专业的界面和交互。",
+   "scene": "用 AI 写前端但苦于界面不好看的开发者"
+  },
+  {
+   "rank": 9,
+   "title": "shinyobjectz/raea",
+   "url": "https://github.com/shinyobjectz/raea",
+   "desc": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
+   "heat": "+3557 this week · 总计 10,399★ · TypeScript",
+   "source": "GitHub",
+   "board": "周榜",
+   "category": "热门产品",
+   "note": "用自然语言让 AI 生成视频、动效、3D 和游戏，代码是 TypeScript，渲染跑在自己的显卡上。",
+   "scene": "想在本机做动效和 3D 内容的创作者"
+  },
+  {
+   "rank": 10,
+   "title": "sergebulaev/linkedin-skills",
+   "url": "https://github.com/sergebulaev/linkedin-skills",
+   "desc": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
+   "heat": "+3072 this week · 总计 10,000★ · Python",
+   "source": "GitHub",
+   "board": "周榜",
+   "category": "热门产品",
+   "note": "一组面向领英的 Claude 技能，能写像人写的帖子、写容易被人注意到的评论，还能分析信息流并安排发布节奏。",
+   "scene": "在领英上做个人品牌和内容运营的人"
+  }
+ ]
+}
